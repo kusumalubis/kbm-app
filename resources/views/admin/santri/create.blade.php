@@ -1,0 +1,137 @@
+@extends('layouts.app')
+
+@section('title', 'Tambah Generus Baru')
+
+@section('content')
+<div class="mb-3">
+    <a href="{{ route('admin.generus.index') }}" class="btn btn-sm btn-secondary">
+        <i class="bx bx-arrow-back me-1"></i> Kembali
+    </a>
+</div>
+
+<div class="card">
+    <div class="card-header border-bottom">
+        <h5 class="card-title mb-0">Form Tambah Generus Baru</h5>
+        <small class="text-muted">Masukkan identitas generus, penempatan jenjang silabus kurikulum, serta akun orang tua / wali.</small>
+    </div>
+    <div class="card-body pt-4">
+        @if ($errors->any())
+            <div class="alert alert-danger alert-dismissible" role="alert">
+                <h6 class="alert-heading fw-bold mb-1"><i class="bx bx-error-circle me-1"></i> Terjadi Kesalahan</h6>
+                <ul class="mb-0 ps-3">
+                    @foreach ($errors->all() as $error)
+                        <li>{{ $error }}</li>
+                    @endforeach
+                </ul>
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        @endif
+
+        <form action="{{ route('admin.generus.store') }}" method="POST">
+            @csrf
+            <div class="row g-3">
+                <!-- Nama Lengkap -->
+                <div class="col-md-6">
+                    <label class="form-label fw-bold">Nama Lengkap Generus <span class="text-danger">*</span></label>
+                    <input type="text" name="nama_lengkap" class="form-control @error('nama_lengkap') is-invalid @enderror" value="{{ old('nama_lengkap') }}" placeholder="Contoh: Muhammad Zaid" required>
+                    @error('nama_lengkap')
+                        <div class="invalid-feedback">{{ $message }}</div>
+                    @enderror
+                </div>
+
+                <!-- NISN -->
+                <div class="col-md-6">
+                    <label class="form-label fw-bold">NISN / Nomor Induk Generus</label>
+                    <input type="text" name="nisn" class="form-control @error('nisn') is-invalid @enderror" value="{{ old('nisn') }}" placeholder="Contoh: G001 (opsional)">
+                    <small class="text-muted">Dapat dikosongkan jika generus belum memiliki nomor induk resmi.</small>
+                    @error('nisn')
+                        <div class="invalid-feedback">{{ $message }}</div>
+                    @enderror
+                </div>
+
+                <!-- Jenis Kelamin -->
+                <div class="col-md-3">
+                    <label class="form-label fw-bold d-block">Jenis Kelamin <span class="text-danger">*</span></label>
+                    <div class="form-check form-check-inline mt-2">
+                        <input class="form-check-input" type="radio" name="jenis_kelamin" id="gender_l" value="L" {{ old('jenis_kelamin', 'L') == 'L' ? 'checked' : '' }} required>
+                        <label class="form-check-label" for="gender_l"><i class="bx bx-male text-info me-1"></i> Laki-laki</label>
+                    </div>
+                    <div class="form-check form-check-inline mt-2">
+                        <input class="form-check-input" type="radio" name="jenis_kelamin" id="gender_p" value="P" {{ old('jenis_kelamin') == 'P' ? 'checked' : '' }} required>
+                        <label class="form-check-label" for="gender_p"><i class="bx bx-female text-danger me-1"></i> Perempuan</label>
+                    </div>
+                </div>
+
+                <!-- Tingkat Kelas Masuk Pertama Kali -->
+                <div class="col-md-3">
+                    <label class="form-label fw-bold">Jenjang Awal Masuk</label>
+                    <select name="tingkat_kelas_awal_id" class="form-select @error('tingkat_kelas_awal_id') is-invalid @enderror">
+                        <option value="">-- Sama dgn Saat Ini --</option>
+                        @foreach($tingkatKelasList as $kelas)
+                            <option value="{{ $kelas->id }}" {{ old('tingkat_kelas_awal_id') == $kelas->id ? 'selected' : '' }}>
+                                {{ $kelas->nama }}
+                            </option>
+                        @endforeach
+                    </select>
+                    <small class="text-muted">Jenjang saat pertama daftar (opsional).</small>
+                    @error('tingkat_kelas_awal_id')
+                        <div class="invalid-feedback">{{ $message }}</div>
+                    @enderror
+                </div>
+
+                <!-- Tingkat Kelas / Jenjang Silabus Saat Ini -->
+                <div class="col-md-3">
+                    <label class="form-label fw-bold">Jenjang Saat Ini <span class="text-danger">*</span></label>
+                    <select name="tingkat_kelas_id" class="form-select @error('tingkat_kelas_id') is-invalid @enderror" required>
+                        <option value="">-- Pilih Jenjang Kelas --</option>
+                        @foreach($tingkatKelasList as $kelas)
+                            <option value="{{ $kelas->id }}" {{ old('tingkat_kelas_id') == $kelas->id ? 'selected' : '' }}>
+                                {{ $kelas->nama }} ({{ $kelas->kategori }})
+                            </option>
+                        @endforeach
+                    </select>
+                    <small class="text-muted">Jenjang kurikulum yang aktif.</small>
+                    @error('tingkat_kelas_id')
+                        <div class="invalid-feedback">{{ $message }}</div>
+                    @enderror
+                </div>
+
+                <!-- Tautan Akun Orang Tua / Wali -->
+                <div class="col-md-3">
+                    <label class="form-label fw-bold">Akun Wali Generus</label>
+                    <select name="wali_id" class="form-select @error('wali_id') is-invalid @enderror">
+                        <option value="">-- Belum Ditautkan --</option>
+                        @foreach($waliList as $wali)
+                            <option value="{{ $wali->id }}" {{ old('wali_id') == $wali->id ? 'selected' : '' }}>
+                                {{ $wali->nama_gelar ?? $wali->nama }} ({{ $wali->email }})
+                            </option>
+                        @endforeach
+                    </select>
+                    <small class="text-muted">Tautan akun portal wali.</small>
+                    @error('wali_id')
+                        <div class="invalid-feedback">{{ $message }}</div>
+                    @enderror
+                </div>
+
+                <!-- Status Aktif -->
+                <div class="col-12 mt-4">
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" name="is_active" value="1" id="is_active" {{ old('is_active', '1') == '1' ? 'checked' : '' }}>
+                        <label class="form-check-label fw-bold" for="is_active">Status Generus Aktif Mengikuti KBM</label>
+                    </div>
+                    <small class="text-muted">Generus aktif akan muncul dalam pemilihan anggota Paket Kelas presensi.</small>
+                </div>
+            </div>
+
+            <div class="mt-4 pt-2 border-top d-flex gap-2">
+                <button type="submit" class="btn btn-primary">
+                    <i class="bx bx-save me-1"></i> Simpan Data Generus
+                </button>
+                <a href="{{ route('admin.generus.index') }}" class="btn btn-outline-secondary">
+                    Batal
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+@endsection

@@ -1,0 +1,1209 @@
+{
+    "PAUD Semester 1": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tilawaty PAUD: Melafalkan Huruf Hijaiyah",
+            "deskripsi": "Melafalkan huruf hijaiyah dan mengucapkan dua huruf hijaiyah berharokat fathah.",
+            "teks_arab": "اَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ زَ سَ شَ صَ ضَ طَ ظَ عَ غَ فَ قَ كَ لَ مَ نَ وَ هـَ يَ",
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tulis Huruf Arab: Huruf Tunggal & Angka",
+            "deskripsi": "Menulis huruf tunggal hijaiyah dan menulis angka Arab (1-10).",
+            "teks_arab": "١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩ ١٠",
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Fatihah",
+            "deskripsi": "Hafal lancar surat Al-Fatihah ayat 1-7.",
+            "teks_arab": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝١ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۝٢ الرَّحْمَٰنِ الرَّحِيمِ ۝٣ مَالِكِ يَوْمِ الدِّينِ ۝٤ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ۝٥ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ۝٦ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ۝٧",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat An-Nas",
+            "deskripsi": "Hafal lancar surat An-Nas ayat 1-6.",
+            "teks_arab": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝١ مَلِكِ النَّاسِ ۝٢ إِلَٰهِ النَّاسِ ۝٣ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝٤ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝٥ مِنَ الْجِنَّةِ وَالنَّاسِ ۝٦",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Falaq",
+            "deskripsi": "Hafal lancar surat Al-Falaq ayat 1-5.",
+            "teks_arab": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝١ مِنْ شَرِّ مَا خَلَقَ ۝٢ وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝٣ وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝٤ وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ ۝٥",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Ikhlas",
+            "deskripsi": "Hafal lancar surat Al-Ikhlas ayat 1-4.",
+            "teks_arab": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝١ اللَّهُ الصَّمَدُ ۝٢ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝٣ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ ۝٤",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Asmaul Husna (1 s/d 10)",
+            "deskripsi": "Hafal Asmaul Husna nomor 1 s/d 10.",
+            "teks_arab": "يَا اللَّهُ الَّذِي لَا إِلَهَ إِلَّا أَنْتَ ، يَا رَحْمَنُ ، يَا رَحِيمُ ، يَا مَلِكُ ، يَا قُدُّوسُ ، يَا سَلَامُ ، يَا مُؤْمِنُ ، يَا مُهَيْمِنُ ، يَا عَزِيزُ ، يَا جَبَّارُ",
+            "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Ketika Akan Tidur",
+            "deskripsi": "Hafal do'a sebelum tidur (HR. Bukhari).",
+            "teks_arab": "اللَّهُمَّ بِاسْمِكَ أَمُوْتُ وَأَحْيَا",
+            "urutan": 8
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Setelah Bangun Tidur",
+            "deskripsi": "Hafal do'a bangun tidur (HR. Bukhari).",
+            "teks_arab": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُوْرُ",
+            "urutan": 9
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Akan Makan",
+            "deskripsi": "Hafal do'a sebelum makan.",
+            "teks_arab": "بِسْمِ اللهِ",
+            "urutan": 10
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Selesai Makan",
+            "deskripsi": "Hafal do'a sesudah makan (HR. Tirmidzi).",
+            "teks_arab": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَجَعَلْنَا مُسْلِمِينَ",
+            "urutan": 11
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "PRAKTIK",
+            "judul": "Praktik Do'a Sebelum & Sesudah Wudhu",
+            "deskripsi": "Mempraktikkan wudhu dan membaca do'a sebelum serta sesudahnya (HR. Bukhari).",
+            "teks_arab": "بِسْمِ اللهِ\n\nأَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+            "urutan": 12
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "PRAKTIK",
+            "judul": "Praktik Do'a Iftitah",
+            "deskripsi": "Hafal bacaan do'a iftitah saat sholat (HR. Nasa'i).",
+            "teks_arab": "اللهُ أَكْبَرُ كَبِيرًا وَالْحَمْدُ لِلَّهِ كَثِيرًا وَسُبْحَانَ اللهِ بُكْرَةً وَأَصِيلاً",
+            "urutan": 13
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "PRAKTIK",
+            "judul": "Praktik Do'a Ruku' & I'tidal",
+            "deskripsi": "Hafal do'a ruku dan iktidal.",
+            "teks_arab": "سُبْحَانَ رَبِّيَ الْعَظِيمِ (٣×)\n\nسَمِعَ اللَّهُ لِمَنْ حَمِدَهُ ، رَبَّنَا وَلَكَ الْحَمْدُ",
+            "urutan": 14
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "PRAKTIK",
+            "judul": "Praktik Do'a Sujud & Duduk Antara Dua Sujud",
+            "deskripsi": "Hafal do'a sujud dan duduk antara dua sujud.",
+            "teks_arab": "سُبْحَانَ رَبِّيَ الْأَعْلَى (٣×)\n\nرَبِّ اغْفِرْ لِي (٣×)",
+            "urutan": 15
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "PRAKTIK",
+            "judul": "Praktik Do'a Tasyahud & Sholawat",
+            "deskripsi": "Hafal bacaan tasyahud dan sholawat (HR. Bukhari & Muslim).",
+            "teks_arab": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللهِ الصَّالِحِينَ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ\n\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى آلِ إِبْرَاهِيمَ فِي الْعَالَمِينَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+            "urutan": 16
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "PRAKTIK",
+            "judul": "Praktik Do'a Terjaga Dari Siksa Kubur",
+            "deskripsi": "Hafal do'a perlindungan sebelum salam (HR. Bukhari).",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَفِتْنَةِ الْمَمَاتِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْمَأْثَمِ وَالْمَغْرَمِ",
+            "urutan": 17
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Ta'dzim Kepada Orang Tua",
+            "deskripsi": "Mengucapkan salam, mencium tangan, bertutur kata sopan (boso), berjalan membungkuk, tidak sak-dek-sak-nyet.",
+            "teks_arab": null,
+            "urutan": 18
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi Harian",
+            "deskripsi": "Makan-minum mandiri, mandi mandiri, buang air mandiri, memakai pakaian dengan benar.",
+            "teks_arab": null,
+            "urutan": 19
+        }
+    ],
+    "PAUD Semester 2": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Lahab",
+            "deskripsi": "Hafal lancar surat Al-Lahab ayat 1-5.",
+            "teks_arab": "تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ ۝١ مَا أَغْنَىٰ عَنْهُ مَالُهُ وَمَا كَسَبَ ۝٢ سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ ۝٣ وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ ۝٤ فِي جِيدِهَا حَبْلٌ مِنْ مَسَدٍ ۝٥",
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat An-Nashr",
+            "deskripsi": "Hafal lancar surat An-Nashr ayat 1-3.",
+            "teks_arab": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ ۝١ وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا ۝٢ فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ إِنَّهُ كَانَ تَوَّابًا ۝٣",
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Asmaul Husna (11 s/d 20)",
+            "deskripsi": "Tambah Hafalan Asmaul Husna nomor 11 sampai 20 (sampai Ya 'Alim).",
+            "teks_arab": "يَا خَالِقُ ، يَا بَارِئُ ، يَا مُصَوِّرُ ، يَا غَفَّارُ ، يَا قَهَّارُ ، يَا وَهَّابُ ، يَا رَزَّاقُ ، يَا فَتَّاحُ ، يَا عَلِيمُ ، يَا قَابِضُ",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Kebaikan Dunia & Akhirat",
+            "deskripsi": "Hafal do'a sapu jagad (QS. Al-Baqarah).",
+            "teks_arab": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Untuk Kedua Orang Tua",
+            "deskripsi": "Hafal do'a ampunan dan kasih sayang untuk orang tua.",
+            "teks_arab": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Masuk Kamar Mandi (WC)",
+            "deskripsi": "Hafal do'a masuk WC (HR. Tirmidzi).",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَعُوْذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Keluar Kamar Mandi (WC)",
+            "deskripsi": "Hafal do'a keluar WC (HR. Tirmidzi).",
+            "teks_arab": "غُفْرَانَكَ",
+            "urutan": 7
+        }
+    ],
+    "Kelas 1 Semester 1": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tilawaty 1: Membaca Huruf Fathah & Angka Arab",
+            "deskripsi": "Membaca huruf hijaiyah berharokat fathah dan membaca angka Arab.",
+            "teks_arab": null,
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tulis Huruf Arab Sambung",
+            "deskripsi": "Menulis huruf sambung di posisi depan, tengah, dan belakang.",
+            "teks_arab": null,
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Kautsar",
+            "deskripsi": "Hafal lancar surat Al-Kautsar ayat 1-3.",
+            "teks_arab": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ ۝١ فَصَلِّ لِرَبِّكَ وَانْحَرْ ۝٢ إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ ۝٣",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Ma'un",
+            "deskripsi": "Hafal lancar surat Al-Ma'un ayat 1-7.",
+            "teks_arab": "أَرَأَيْتَ الَّذِي يُكَذِّبُ بِالدِّينِ ۝١ فَذَٰلِكَ الَّذِي يَدُعُّ الْيَتِيمَ ۝٢ وَلَا يَحُضُّ عَلَىٰ طَعَامِ الْمِسْكِينِ ۝٣ فَوَيْلٌ لِلْمُصَلِّينَ ۝٤ الَّذِينَ هُمْ عَنْ صَلَاتِهِمْ سَاهُونَ ۝٥ الَّذِينَ هُمْ يُرَاءُونَ ۝٦ وَيَمْنَعُونَ الْمَاعُونَ ۝٧",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Quraisy",
+            "deskripsi": "Hafal lancar surat Al-Quraisy ayat 1-4.",
+            "teks_arab": "لِإِيلَافِ قُرَيْشٍ ۝١ إِيلَافِهِمْ رِحْلَةَ الشِّتَاءِ وَالصَّيْفِ ۝٢ فَلْيَعْبُدُوا رَبَّ هَٰذَا الْبَيْتِ ۝٣ الَّذِي أَطْعَمَهُمْ مِنْ جُوعٍ وَآمَنَهُمْ مِنْ خَوْفٍ ۝٤",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Asmaul Husna (21 s/d 30)",
+            "deskripsi": "Tambah Hafalan Asmaul Husna nomor 21 sampai 30 (sampai Ya 'Adlu).",
+            "teks_arab": "يَا بَاسِطُ ، يَا خَافِضُ ، يَا رَافِعُ ، يَا مُعِزُّ ، يَا مُذِلُّ ، يَا سَمِيعُ ، يَا بَصِيرُ ، يَا حَكَمُ ، يَا عَدْلُ ، يَا لَطِيفُ",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Dzikir Sesudah Sholat Fardhu 1",
+            "deskripsi": "Dzikir sesudah sholat fardhu formasi 10x (HR. Nasa'i).",
+            "teks_arab": "أَسْتَغْفِرُ اللَّهَ (٣×)\n\nاللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ\n\nسُبْحَانَ اللهِ (١٠×) ، الْحَمْدُ لِلَّهِ (١٠×) ، اللهُ أَكْبَرُ (١٠×)\n\nلَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+            "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Dzikir Sesudah Sholat Fardhu 2",
+            "deskripsi": "Dzikir sesudah sholat fardhu formasi 33x (HR. Nasa'i).",
+            "teks_arab": "سُبْحَانَ اللهِ (٣٣×) ، الْحَمْدُ لِلَّهِ (٣٣×) ، اللهُ أَكْبَرُ (٣٣×)\n\nلَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+            "urutan": 8
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Ketetapan Iman",
+            "deskripsi": "Do'a ketetapan iman dan hati (HR. Tirmidzi).",
+            "teks_arab": "اللَّهُمَّ يَا مُقَلِّبَ الْقُلُوْبِ ثَبِّتْ قَلْبِي عَلَى دِيْنِكَ",
+            "urutan": 9
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Mencari Ilmu 1",
+            "deskripsi": "Do'a minta ilmu yang bermanfaat, rezeki baik, dan amal diterima (HR. Ibnu Majah).",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا",
+            "urutan": 10
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Mencari Ilmu 2",
+            "deskripsi": "Do'a memohon manfaat dari ilmu (HR. Ibnu Majah).",
+            "teks_arab": "اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي وَعَلِّمْنِي مَا يَنْفَعُنِي وَزِدْنِي عِلْمًا وَالْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ وَأَعُوْذُ بِاللَّهِ مِنْ عَذَابِ النَّارِ",
+            "urutan": 11
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Meminta Ilham Yang Baik",
+            "deskripsi": "Do'a minta ilham kebaikan diri (HR. Bukhari).",
+            "teks_arab": "اللَّهُمَّ أَلْهِمْنِي رُشْدِي وَأَعِذْنِي مِنْ شَرِّ نَفْسِي",
+            "urutan": 12
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Masuk Rumah",
+            "deskripsi": "Hafal do'a masuk rumah (HR. Abu Dawud).",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ الْمَوْلَجِ وَخَيْرَ الْمَخْرَجِ بِسْمِ اللَّهِ وَلَجْنَا وَبِسْمِ اللَّهِ خَرَجْنَا وَعَلَى اللَّهِ رَبِّنَا تَوَكَّلْنَا",
+            "urutan": 13
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Keluar Rumah",
+            "deskripsi": "Hafal do'a keluar rumah (HR. Tirmidzi).",
+            "teks_arab": "بِسْمِ اللَّهِ تَوَكَّلْنَا عَلَى اللَّهِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+            "urutan": 14
+        }
+    ],
+    "Kelas 1 Semester 2": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tilawaty 2: Harokat Kasroh, Dhomah, Tanwin & Mad 1 Alif",
+            "deskripsi": "Membaca kata berharokat kasroh, dhomah, tanwin, dan panjang 1 alif.",
+            "teks_arab": null,
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Fiil",
+            "deskripsi": "Hafal lancar surat Al-Fiil ayat 1-5.",
+            "teks_arab": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ ۝١ أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ ۝٢ وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ ۝٣ تَرْمِيهِمْ بِحِجَارَةٍ مِنْ سِجِّيلٍ ۝٤ فَجَعَلَهُمْ كَعَصْفٍ مَأْكُولٍ ۝٥",
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Asmaul Husna (31 s/d 40)",
+            "deskripsi": "Tambah Hafalan Asmaul Husna nomor 31 sampai 40 (sampai Ya Muqith).",
+            "teks_arab": "يَا خَبِيرُ ، يَا حَلِيمُ ، يَا عَظِيمُ ، يَا غَفُورُ ، يَا شَكُورُ ، يَا عَلِيُّ ، يَا كَبِيرُ ، يَا حَفِيظُ ، يَا مُقِيتُ ، يَا حَسِيبُ",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Pagi dan Sore",
+            "deskripsi": "Hafal do'a perlindungan pagi dan sore (dibaca 3x).",
+            "teks_arab": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ (٣×)",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Masuk Masjid",
+            "deskripsi": "Hafal do'a masuk masjid (HR. Ibnu Majah).",
+            "teks_arab": "بِسْمِ اللَّهِ وَالسَّلَامُ عَلَى رَسُوْلِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، اللَّهُمَّ اغْفِرْ لِي ذُنُوبِي وَافْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Keluar Masjid",
+            "deskripsi": "Hafal do'a keluar masjid (HR. Ibnu Majah).",
+            "teks_arab": "بِسْمِ اللَّهِ وَالسَّلَامُ عَلَى رَسُوْلِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، اللَّهُمَّ اغْفِرْ لِي ذُنُوبِي وَافْتَحْ لِي أَبْوَابَ فَضْلِكَ",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Memakai Pakaian",
+            "deskripsi": "Hafal do'a berpakaian (HR. Abu Dawud).",
+            "teks_arab": "الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+            "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Berbuka Puasa",
+            "deskripsi": "Hafal do'a buka puasa (HR. Abu Dawud).",
+            "teks_arab": "اللَّهُمَّ لَكَ صُمْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ",
+            "urutan": 8
+        }
+    ],
+    "Kelas 2 Semester 1": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tilawaty 3: Membaca Huruf Sukun",
+            "deskripsi": "Kaidah cara membaca huruf-huruf hijaiyah yang bersukun.",
+            "teks_arab": null,
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tulis Huruf Arab: Rangkaian Kata & Potongan Ayat",
+            "deskripsi": "Menulis rangkaian kata arab dan potongan ayat.",
+            "teks_arab": null,
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat At-Takatsur",
+            "deskripsi": "Hafalan surat At-Takatsur ayat 1-8.",
+            "teks_arab": "أَلْهَاكُمُ التَّكَاثُرُ ۝١ حَتَّىٰ زُرْتُمُ الْمَقَابِرَ ۝٢ كَلَّا سَوْفَ تَعْلَمُونَ ۝٣ ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ ۝٤ كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ ۝٥ لَتَرَوُنَّ الْجَحِيمَ ۝٦ ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِينِ ۝٧ ثُمَّ لَتُسْأَلُنَّ يَوْمَئِذٍ عَنِ النَّعِيمِ ۝٨",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Qari'ah",
+            "deskripsi": "Hafalan surat Al-Qari'ah ayat 1-11.",
+            "teks_arab": "الْقَارِعَةُ ۝١ مَا الْقَارِعَةُ ۝٢ وَمَا أَدْرَاكَ مَا الْقَارِعَةُ ۝٣ يَوْمَ يَكُونُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوثِ ۝٤ وَتَكُونُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوشِ ۝٥ فَأَمَّا مَنْ ثَقُلَتْ مَوَازِينُهُ ۝٦ فَهُوَ فِي عِيشَةٍ رَاضِيَةٍ ۝٧ وَأَمَّا مَنْ خَفَّتْ مَوَازِينُهُ ۝٨ فَأُمُّهُ هَاوِيَةٌ ۝٩ وَمَا أَدْرَاكَ مَا هِيَهْ ۝١٠ نَارٌ حَامِيَةٌ ۝١١",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Asmaul Husna (41 s/d 50)",
+            "deskripsi": "Tambah Hafalan Asmaul Husna nomor 41 sampai 50.",
+            "teks_arab": "يَا جَلِيلُ ، يَا كَرِيمُ ، يَا رَقِيبُ ، يَا مُجِيبُ ، يَا وَاسِعُ ، يَا حَكِيمُ ، يَا وَدُودُ ، يَا مَجِيدُ ، يَا بَاعِثُ ، يَا شَهِيدُ",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Mohon Kesabaran 1",
+            "deskripsi": "Do'a mohon kesabaran & ketetapan langkah (QS. Al-Baqarah: 250).",
+            "teks_arab": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Mohon Kesabaran 2",
+            "deskripsi": "Do'a mohon kesabaran & diwafatkan muslim (QS. Al-A'raf: 126).",
+            "teks_arab": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ",
+            "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Mohon Kesehatan",
+            "deskripsi": "Do'a mohon kesehatan, iffah, amanah, budi luhur & ridho qodar (HR. Bukhari).",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الصِّحَّةَ وَالْعِفَّةَ وَالْأَمَانَةَ وَحُسْنَ الْخُلُقِ وَالرِّضَا بِالْقَدَرِ",
+            "urutan": 8
+        }
+    ],
+    "Kelas 2 Semester 2": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tilawaty 4: Tasydid, Idghom Bighunnah, Ikhfa, Mad Wajib/Jaiz",
+            "deskripsi": "Tajwid bacaan bertasydid, idghom bighunnah, ikhfa', mad wajib dan mad jaiz.",
+            "teks_arab": null,
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-'Adiyat",
+            "deskripsi": "Hafal lancar surat Al-'Adiyat ayat 1-11.",
+            "teks_arab": "وَالْعَادِيَاتِ ضَبْحًا ۝١ فَالْمُورِيَاتِ قَدْحًا ۝٢ فَالْمُغِيرَاتِ صُبْحًا ۝٣ فَأَثَرْنَ بِهِ نَقْعًا ۝٤ فَوَسَطْنَ بِهِ جَمْعًا ۝٥ إِنَّ الْإِنْسَانَ لِرَبِّهِ لَكَنُودٌ ۝٦ وَإِنَّهُ عَلَىٰ ذَٰلِكَ لَشَهِيدٌ ۝٧ وَإِنَّهُ لِحُبِّ الْخَيْرِ لَشَدِيدٌ ۝٨ أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِي الْقُبُورِ ۝٩ وَحُصِّلَ مَا فِي الصُّدُورِ ۝١٠ إِنَّ رَبَّهُمْ بِهِمْ يَوْمَئِذٍ لَخَبِيرٌ ۝١١",
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Zalzalah",
+            "deskripsi": "Hafal lancar surat Al-Zalzalah ayat 1-8.",
+            "teks_arab": "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا ۝١ وَأَخْرَجَتِ الْأَرْضُ أَثْقَالَهَا ۝٢ وَقَالَ الْإِنْسَانُ مَا لَهَا ۝٣ يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا ۝٤ بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا ۝٥ يَوْمَئِذٍ يَصْدُرُ النَّاسُ أَشْتَاتًا لِيُرَوْا أَعْمَالَهُمْ ۝٦ فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝٧ وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ ۝٨",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Asmaul Husna (51 s/d 60)",
+            "deskripsi": "Tambah Hafalan Asmaul Husna nomor 51 sampai 60 (sampai Ya Mu'id).",
+            "teks_arab": "يَا حَقُّ ، يَا وَكِيلُ ، يَا قَوِيُّ ، يَا مَتِينُ ، يَا وَلِيُّ ، يَا حَمِيدُ ، يَا مُحْصِي ، يَا مُبْدِئُ ، يَا مُعِيدُ ، يَا مُحْيِي",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Tatakrama & Do'a Bersin",
+            "deskripsi": "Menutup mulut saat bersin dan melafalkan do'a bersin beserta jawabannya.",
+            "teks_arab": "الْحَمْدُ لِلَّهِ\n\nيَرْحَمُكَ اللَّهُ / يَرْحَمُكِ اللَّهُ\n\nيَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Ketika Ada Angin Kencang",
+            "deskripsi": "Do'a memohon kebaikan angin dan perlindungan dari keburukannya (HR. Tirmidzi).",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِهَا وَخَيْرِ مَا فِيْهَا وَخَيْرِ مَا أُرْسِلَتْ بِهِ وَأَعُوْذُ بِكَ مِنْ شَرِّهَا وَشَرِّ مَا فِيْهَا وَشَرِّ مَا أُرْسِلَتْ بِهِ",
+            "urutan": 6
+        }
+    ],
+    "Kelas 3 Semester 1": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tilawaty 5: Qolqolah, Iqlab, Idhar, Idghom Bila Ghunnah, Waqof",
+            "deskripsi": "Kaidah membaca hukum tajwid lanjutan dan pengenalan tanda waqof.",
+            "teks_arab": null,
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tulis Huruf Arab: Abjad Pegon Lengkap",
+            "deskripsi": "Menulis seluruh huruf pegon sambung (depan, tengah, belakang).",
+            "teks_arab": null,
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Bayyinah",
+            "deskripsi": "Hafalan surat Al-Bayyinah ayat 1-8.",
+            "teks_arab": "لَمْ يَكُنِ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ وَالْمُشْرِكِينَ مُنْفَكِّينَ حَتَّىٰ تَأْتِيَهُمُ الْبَيِّنَةُ ۝١ رَسُولٌ مِنَ اللَّهِ يَتْلُو صُحُفًا مُطَهَّرَةً ۝٢ فِيهَا كُتُبٌ قَيِّمَةٌ ۝٣ وَمَا تَفَرَّقَ الَّذِينَ أُوتُوا الْكِتَابَ إِلَّا مِنْ بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَةُ ۝٤ وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ وَيُقِيمُوا الصَّلَاةَ وَيُؤْتُوا الزَّكَاةَ وَذَٰلِكَ دِينُ الْقَيِّمَةِ ۝٥ إِنَّ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ وَالْمُشْرِكِينَ فِي نَارِ جَهَنَّمَ خَالِدِينَ فِيهَا أُولَٰئِكَ هُمْ شَرُّ الْبَرِيَّةِ ۝٦ إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ أُولَٰئِكَ هُمْ خَيْرُ الْبَرِيَّةِ ۝٧ جَزَاؤُهُمْ عِنْدَ رَبِّهِمْ جَنَّاتُ عَدْنٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا أَبَدًا رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ ذَٰلِكَ لِمَنْ خَشِيَ رَبَّهُ ۝٨",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Asmaul Husna (61 s/d 70)",
+            "deskripsi": "Tambah Hafalan Asmaul Husna nomor 61 sampai 70 (sampai Ya Muqtadir).",
+            "teks_arab": "يَا مُمِيتُ ، يَا حَيُّ ، يَا قَيُّومُ ، يَا وَاجِدُ ، يَا مَاجِدُ ، يَا وَاحِدُ ، يَا صَمَدُ ، يَا قَادِرُ ، يَا مُقْتَدِرُ ، يَا مُقَدِّمُ",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Menjenguk Orang Sakit 1",
+            "deskripsi": "Do'a memohon kesembuhan di dekat orang sakit (HR. Tirmidzi).",
+            "teks_arab": "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Menjenguk Orang Sakit 2",
+            "deskripsi": "Do'a penghilang penyakit (HR. Tirmidzi).",
+            "teks_arab": "اللَّهُمَّ أَذْهِبِ الْبَأْسَ رَبَّ النَّاسِ وَاشْفِ فَأَنْتَ الشَّافِي لَا شِفَاءَ إِلَّا شَفَاؤُكَ شِفَاءً لَا يُغَادِرُ سَقَمًا",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Memakai Pakaian Baru",
+            "deskripsi": "Hafal do'a bersyukur atas pakaian baru (HR. Tirmidzi).",
+            "teks_arab": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ أَسْأَلُكَ خَيْرَهُ وَخَيْرَ مَا صُنِعَ لَهُ وَأَعُوْذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ",
+            "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Naik Kendaraan",
+            "deskripsi": "Hafal do'a naik kendaraan darat/laut/udara (HR. Tirmidzi).",
+            "teks_arab": "بِسْمِ اللَّهِ (٣×) الْحَمْدُ لِلَّهِ ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ\n\nالْحَمْدُ لِلَّهِ (٣×) ، اللَّهُ أَكْبَرُ (٣×) ، سُبْحَانَكَ إِنِّي قَدْ ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوْبَ إِلَّا أَنْتَ",
+            "urutan": 8
+        }
+    ],
+    "Kelas 3 Semester 2": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tilawaty 6: Ayat Pilihan, Musykilat & Ghorib",
+            "deskripsi": "Membaca surat pendek ad-Dhuha s/d an-Nas, ayat pilihan, serta bacaan musykilat & ghorib.",
+            "teks_arab": null,
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tulis Huruf Arab: Kata Arab Baku (Pegon Baku)",
+            "deskripsi": "Menulis kosakata baku istilah agama: Adab, Adil, Baiat, Barokah, Dalil, Faqih, Hadits, Ibadah, Jamaah, Manqul, dll.",
+            "teks_arab": "أَدَبٌ ، عَدْلٌ ، عَذَابٌ ، أَذَانٌ ، أَغْنِيَاءُ ، بَيْعَةٌ ، بَرَكَةٌ ، بِدْعَةٌ ، دَلِيلٌ ، حَدِيثٌ ، إِجْتِهَادٌ ، إِخْلَاصٌ ، جَمَاعَةٌ ، مَنْقُولٌ",
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Qadr",
+            "deskripsi": "Hafalan surat Al-Qadr ayat 1-5.",
+            "teks_arab": "إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ ۝١ وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ ۝٢ لَيْلَةُ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ ۝٣ تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا بِإِذْنِ رَبِّهِمْ مِنْ كُلِّ أَمْرٍ ۝٤ سَلَامٌ هِيَ حَتَّىٰ مَطْلَعِ الْفَجْرِ ۝٥",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Asmaul Husna (71 s/d 80)",
+            "deskripsi": "Tambah Hafalan Asmaul Husna nomor 71 sampai 80.",
+            "teks_arab": "يَا مُؤَخِّرُ ، يَا أَوَّلُ ، يَا آخِرُ ، يَا ظَاهِرُ ، يَا بَاطِنُ ، يَا وَالِي ، يَا مُتَعَالِي ، يَا بَرُّ ، يَا تَوَّابُ ، يَا مُنْتَقِمُ",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Lailatul Qadr",
+            "deskripsi": "Do'a malam lailatul qadr memohon ampunan (HR. Tirmidzi).",
+            "teks_arab": "اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Ketika Masuk Pasar",
+            "deskripsi": "Do'a berdzikir saat masuk pasar (HR. Tirmidzi).",
+            "teks_arab": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ حَيٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Berlindung Dari Syirik",
+            "deskripsi": "Do'a memohon perlindungan dari perbuatan syirik (HR. Ahmad).",
+            "teks_arab": "اللَّهُمَّ إِنَّا نَعُوْذُ بِكَ مِنْ أَنْ نُشْرِكَ بِكَ شَيْئًا نَعْلَمُهُ وَنَسْتَغْفِرُكَ لِمَا لَا نَعْلَمُهُ",
+            "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Berlindung Dari Siksa Kubur",
+            "deskripsi": "Do'a perlindungan siksa kubur dan fitnah Dajjal (HR. Bukhari).",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَفِتْنَةِ الْمَمَاتِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْمَأْثَمِ وَالْمَغْرَمِ",
+            "urutan": 8
+        }
+    ],
+    "Kelas 4 Semester 1": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Hukum Mad Ashli (Mad Thobi'i)",
+            "deskripsi": "Memahami dan mempraktikkan huruf mad (wau sukun jatuh setelah dhomah, ya sukun setelah kasroh, alif setelah fathah panjang 2 harokat).",
+            "teks_arab": "يَقُولُ ، قِيلَ ، قَالَ",
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Hukum Al-Ma'rifat (Al-Qomariyah & Al-Syamsiyah)",
+            "deskripsi": "Membaca jelas pada huruf Qomariyah dan idghom pada huruf Syamsiyah.",
+            "teks_arab": "الْأَنْعَامِ ، الْبِرِّ ، الْغَمَامِ ۝ الطَّيِّبُونَ ، الثَّوَابُ ، الصَّلَاةُ",
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Hukum Mim & Nun Bertasydid (Ghunnah)",
+            "deskripsi": "Membaca dengung sepanjang 1.5 alif (3 harokat) pada mim dan nun bertasydid.",
+            "teks_arab": "عَمَّ ، ثُمَّ ، وَالنَّاسِ ، مِنَ الْجَنَّةِ",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-'Alaq",
+            "deskripsi": "Hafalan surat Al-'Alaq ayat 1-19.",
+            "teks_arab": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝١ خَلَقَ الْإِنْسَانَ مِنْ عَلَقٍ ۝٢ اقْرَأْ وَرَبُّكَ الْأَكْرَمُ ۝٣ الَّذِي عَلَّمَ بِالْقَلَمِ ۝٤ عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ ۝٥ كَلَّا إِنَّ الْإِنْسَانَ لَيَطْغَىٰ ۝٦ أَنْ رَآهُ اسْتَغْنَىٰ ۝٧ إِنَّ إِلَىٰ رَبِّكَ الرُّجْعَىٰ ۝٨ أَرَأَيْتَ الَّذِي يَنْهَىٰ ۝٩ عَبْدًا إِذَا صَلَّىٰ ۝١٠ أَرَأَيْتَ إِنْ كَانَ عَلَى الْهُدَىٰ ۝١١ أَوْ أَمَرَ بِالتَّقْوَىٰ ۝١٢ أَرَأَيْتَ إِنْ كَذَّبَ وَتَوَلَّىٰ ۝١٣ أَلَمْ يَعْلَمْ بِأَنَّ اللَّهَ يَرَىٰ ۝١٤ كَلَّا لَئِنْ لَمْ يَنْتَهِ لَنَسْفَعًا بِالنَّاصِيَةِ ۝١٥ نَاصِيَةٍ كَاذِبَةٍ خَاطِئَةٍ ۝١٦ فَلْيَدْعُ نَادِيَهُ ۝١٧ سَنَدْعُ الزَّبَانِيَةَ ۝١٨ كَلَّا لَا تُطِعْهُ وَاسْجُدْ وَاقْتَرِبْ ۝١٩",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Asmaul Husna (81 s/d 90)",
+            "deskripsi": "Tambah Hafalan Asmaul Husna nomor 81 sampai 90 (sampai Ya Mani').",
+            "teks_arab": "يَا عَفُوُّ ، يَا رَءُوفُ ، يَا مَالِكَ الْمُلْكِ ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ ، يَا مُقْسِطُ ، يَا جَامِعُ ، يَا غَنِيُّ ، يَا مُغْنِي ، يَا مَانِعُ ، يَا ضَارُّ",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Sujud Tilawah Al-Qur'an",
+            "deskripsi": "Hafal do'a sujud tilawah (HR. Tirmidzi).",
+            "teks_arab": "سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ بِحَوْلِهِ وَقُوَّتِهِ",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Kumpulan Do'a Nabi Muhammad SAW",
+            "deskripsi": "Do'a memohon segala kebaikan yang dimohonkan Rasulullah (HR. Tirmidzi).",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ مِنْهُ نَبِيُّكَ مُحَمَّدٌ وَأَعُوْذُ بِكَ مِنْ شَرِّ مَا اسْتَعَاذَ بِكَ مِنْهُ نَبِيُّكَ مُحَمَّدٌ وَأَنْتَ الْمُسْتَعَانُ وَعَلَيْكَ الْبَلَاغُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+            "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Berlindung Dari Sifat Munafiq & Sempit Rezeki",
+            "deskripsi": "Hafal do'a perlindungan nifaq, akhlak buruk, dan sempitnya rezeki.",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَعُوْذُ بِكَ مِنَ النِّفَاقِ وَسُوءِ الْأَخْلَاقِ وَضَيْقِ الْأَرْزَاقِ",
+            "urutan": 8
+        }
+    ],
+    "Kelas 4 Semester 2": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tajwid: Hukum Idhar Halqi",
+            "deskripsi": "Membaca jelas nun sukun/tanwin bertemu hamzah, ha, kho, 'ain, ghoin, ha'.",
+            "teks_arab": "مَنْ عَمِلَ ، كَلِمَةٍ خَبِيثَةٍ ، مِنْ حَدِيدٍ ، رَسُولٌ أَمِينٌ",
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tajwid: Hukum Idghom Bighunnah & Bilaghunnah",
+            "deskripsi": "Membaca lebur berdegung (ya, nun, mim, wau) dan lebur tanpa dengung (lam, ro).",
+            "teks_arab": "وَمَنْ يَعْمَلْ ، وَمَنْ وَرَائِهِ ۝ مِنْ رَبِّكُمْ ، هُدًى لِلْمُتَّقِينَ",
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tajwid: Hukum Iqlab & Ikhfa' Hakiki",
+            "deskripsi": "Membalik suara nun/tanwin menjadi mim saat bertemu ba, dan membaca samar pada 15 huruf ikhfa.",
+            "teks_arab": "مِنْ بَعْدِ ۝ مِنْ قَبْلِكُمْ ، كِتَابٌ كَرِيمٌ",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tajwid: Hukum Mim Sukun",
+            "deskripsi": "Idghom mutamatsilain/mimi, Ikhfa syafawi (bertemu ba), dan Idhar syafawi.",
+            "teks_arab": "لَكُمْ مَا كَسَبْتُمْ ۝ رَبَّهُمْ بِهِمْ ۝ ذَلِكُمْ خَيْرٌ لَكُمْ",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat At-Tiin",
+            "deskripsi": "Hafal lancar surat At-Tiin ayat 1-8.",
+            "teks_arab": "وَالتِّينِ وَالزَّيْتُونِ ۝١ وَطُورِ سِينِينَ ۝٢ وَهَذَا الْبَلَدِ الْأَمِينِ ۝٣ لَقَدْ خَلَقْنَا الْإِنْسَانَ فِي أَحْسَنِ تَقْوِيمٍ ۝٤ ثُمَّ رَدَدْنَاهُ أَسْفَلَ سَافِلِينَ ۝٥ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ ۝٦ فَمَا يُكَذِّبُكَ بَعْدُ بِالدِّينِ ۝٧ أَلَيْسَ اللَّهُ بِأَحْكَمِ الْحَاكِمِينَ ۝٨",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Asy-Syarh (Al-Insyirah)",
+            "deskripsi": "Hafal lancar surat Asy-Syarh ayat 1-8.",
+            "teks_arab": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ ۝١ وَوَضَعْنَا عَنْكَ وِزْرَكَ ۝٢ الَّذِي أَنْقَضَ ظَهْرَكَ ۝٣ وَرَفَعْنَا لَكَ ذِكْرَكَ ۝٤ فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝٥ إِنَّ مَعَ الْعُسْرِ يُسْرًا ۝٦ فَإِذَا فَرَغْتَ فَانْصَبْ ۝٧ وَإِلَى رَبِّكَ فَارْغَبْ ۝٨",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Asmaul Husna (91 s/d 99 Khatam)",
+            "deskripsi": "Tambah Hafalan Asmaul Husna nomor 91 sampai 99 khatam.",
+            "teks_arab": "يَا نَافِعُ ، يَا نُورُ ، يَا هَادِي ، يَا بَدِيعُ ، يَا بَاقِي ، يَا وَارِثُ ، يَا رَشِيدُ ، يَا صَبُورُ",
+            "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Agar Senantiasa Bersyukur",
+            "deskripsi": "Do'a memohon bimbingan mensyukuri nikmat dan sholeh (QS. Al-Ahqaf: 15).",
+            "teks_arab": "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَى وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَصْلِحْ لِي فِي ذُرِّيَّتِي إِنِّي تُبْتُ إِلَيْكَ وَإِنِّي مِنَ الْمُسْلِمِينَ",
+            "urutan": 8
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Berlindung Dari Kejelekan Pendengaran, Penglihatan & Hati",
+            "deskripsi": "Hafal do'a perlindungan pancaindra dan nafsu (HR. Tirmidzi).",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَعُوْذُ بِكَ مِنْ شَرِّ سَمْعِي وَمِنْ شَرِّ بَصَرِي وَمِنْ لِسَانِي وَمِنْ شَرِّ قَلْبِي وَمِنْ شَرِّ مَنِيِّي",
+            "urutan": 9
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Berlindung Dari Sifat Pelit, Penakut & Hutang",
+            "deskripsi": "Hafal do'a perlindungan duka, malas, bakhil, dan lilitan hutang (HR. Bukhari).",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَالْعَجْزِ وَالْكَسَلِ وَالْبُخْلِ وَالْجُبْنِ وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
+            "urutan": 10
+        }
+    ],
+    "Kelas 5 Semester 1": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tajwid: Hukum Idghom Mutamatsilain",
+            "deskripsi": "Huruf sukun bertemu huruf berharokat yang sama sifat dan makhrojnya.",
+            "teks_arab": "وَقَدْ دَخَلُوا ۝ الَّتِي كَانَتْ تَعْمَلُ",
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tajwid: Hukum Idghom Mutaqoribain",
+            "deskripsi": "Huruf sukun bertemu huruf yang berdekatan makhroj dan sifatnya.",
+            "teks_arab": "وَقُلْ رَبِّ ۝ أَلَمْ نَخْلُقْكُمْ",
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tajwid: Hukum Idghom Mutajanisain",
+            "deskripsi": "Huruf sukun bertemu huruf yang sejenis makhrojnya namun beda sifatnya.",
+            "teks_arab": "لَئِنْ بَسَطْتَ ۝ وَإِنْ عُدْتُمْ عُدْنَا ۝ قَدْ أُجِيبَتْ دَعْوَتُكُمَا ۝ وَكَفَرَتْ طَائِفَةٌ",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Ad-Dhuha",
+            "deskripsi": "Hafal lancar surat Ad-Dhuha ayat 1-11.",
+            "teks_arab": "وَالضُّحَىٰ ۝١ وَاللَّيْلِ إِذَا سَجَىٰ ۝٢ مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ ۝٣ وَلَلْآخِرَةُ خَيْرٌ لَكَ مِنَ الْأُولَىٰ ۝٤ وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ ۝٥ أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ ۝٦ وَوَجَدَكَ ضَالًّا فَهَدَىٰ ۝٧ وَوَجَدَكَ عَائِلًا فَأَغْنَىٰ ۝٨ فَأَمَّا الْيَتِيمَ فَلَا تَقْهَرْ ۝٩ وَأَمَّا السَّائِلَ فَلَا تَنْهَرْ ۝١٠ وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ ۝١١",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Lail",
+            "deskripsi": "Hafal lancar surat Al-Lail ayat 1-21.",
+            "teks_arab": "وَاللَّيْلِ إِذَا يَغْشَىٰ ۝١ وَالنَّهَارِ إِذَا تَجَلَّىٰ ۝٢ وَمَا خَلَقَ الذَّكَرَ وَالْأُنْثَىٰ ۝٣ إِنَّ سَعْيَكُمْ لَشَتَّىٰ ۝٤ فَأَمَّا مَنْ أَعْطَىٰ وَاتَّقَىٰ ۝٥ وَصَدَّقَ بِالْحُسْنَىٰ ۝٦ فَسَنُيَسِّرُهُ لِلْيُسْرَىٰ ۝٧ وَأَمَّا مَنْ بَخِلَ وَاسْتَغْنَىٰ ۝٨ وَكَذَّبَ بِالْحُسْنَىٰ ۝٩ فَسَنُيَسِّرُهُ لِلْعُسْرَىٰ ۝١٠ وَمَا يُغْنِي عَنْهُ مَالُهُ إِذَا تَرَدَّىٰ ۝١١ إِنَّ عَلَيْنَا لَلْهُدَىٰ ۝١٢ وَإِنَّ لَنَا لَلْآخِرَةَ وَالْأُولَىٰ ۝١٣ فَأَنْذَرْتُكُمْ نَارًا تَلَظَّىٰ ۝١٤ لَا يَصْلَاهَا إِلَّا الْأَشْقَى ۝١٥ الَّذِي كَذَّبَ وَتَوَلَّىٰ ۝١٦ وَسَيُجَنَّبُهَا الْأَتْقَى ۝١٧ الَّذِي يُؤْتِي مَالَهُ يَتَزَكَّىٰ ۝١٨ وَمَا لِأَحَدٍ عِنْدَهُ مِنْ نِعْمَةٍ تُجْزَىٰ ۝١٩ إِلَّا ابْتِغَاءَ وَجْهِ رَبِّهِ الْأَعْلَىٰ ۝٢٠ وَلَسَوْفَ يَرْضَىٰ ۝٢١",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Minta Dimudahkan Dalam Segala Urusan",
+            "deskripsi": "Hafal do'a kemudahan urusan (HR. Ibnu Hibban).",
+            "teks_arab": "اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Minta Dipilihkan Sesuatu Yang Baik",
+            "deskripsi": "Do'a istikharah ringkas memohon pilihan terbaik (HR. Tirmidzi).",
+            "teks_arab": "اللَّهُمَّ خِرْ لِي وَاخْتَرْ لِي",
+            "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Meminta 10 Kebaikan ('Afiyah Sempurna)",
+            "deskripsi": "Do'a iman langgeng, khusyu', ilmu manfaat, dan kecukupan (HR. Al-Hakim Tirmidzi).",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ إِيْمَانًا دَائِمًا وَأَسْأَلُكَ قَلْبًا خَاشِعًا وَأَسْأَلُكَ عِلْمًا نَافِعًا وَأَسْأَلُكَ يَقِيْنًا صَادِقًا وَأَسْأَلُكَ دِيْنًا قَيِّمًا وَأَسْأَلُكَ الْعَافِيَةَ مِنْ كُلِّ بَلِيَّةٍ وَأَسْأَلُكَ تَمَامَ الْعَافِيَةِ وَأَسْأَلُكَ دَوَامَ الْعَافِيَةِ وَأَسْأَلُكَ الشُّكْرَ عَلَى الْعَافِيَةِ وَأَسْأَلُكَ الْغِنَى عَنِ النَّاسِ",
+            "urutan": 8
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Wajibnya Beribadah Kepada Allah",
+            "deskripsi": "Hafal dalil tujuan penciptaan jin & manusia (QS. Adz-Dzariyat: 56).",
+            "teks_arab": "وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ",
+            "urutan": 9
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Menetapi Agama Islam",
+            "deskripsi": "Hafal dalil agama yang diridhoi di sisi Allah (QS. Ali Imran: 19).",
+            "teks_arab": "إِنَّ الدِّينَ عِنْدَ اللَّهِ الْإِسْلَامُ",
+            "urutan": 10
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Wajib Menetapi Al-Qur'an, Hadits & Jama'ah",
+            "deskripsi": "Hafal dalil jalan lurus dan larangan berpecah (QS. Al-An'am: 153 & Ali Imran: 103).",
+            "teks_arab": "وَأَنَّ هَذَا صِرَاطِي مُسْتَقِيمًا فَاتَّبِعُوهُ وَلَا تَتَّبِعُوا السُّبُلَ فَتَفَرَّقَ بِكُمْ عَنْ سَبِيلِهِ ذَلِكُمْ وَصَّاكُمْ بِهِ لَعَلَّكُمْ تَتَّقُونَ ۝ وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا",
+            "urutan": 11
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Lima Bab: Mengaji",
+            "deskripsi": "Dalil kewajiban menuntut ilmu (QS. Muhammad: 19 & HR. Ibnu Majah).",
+            "teks_arab": "فَاعْلَمْ أَنَّهُ لَا إِلَهَ إِلَّا اللَّهُ ۝ طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ",
+            "urutan": 12
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Lima Bab: Mengamal",
+            "deskripsi": "Dalil warisan surga karena amal sholih (QS. Az-Zukhruf: 72).",
+            "teks_arab": "وَتِلْكَ الْجَنَّةُ الَّتِي أُورِثْتُمُوهَا بِمَا كُنْتُمْ تَعْمَلُونَ",
+            "urutan": 13
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Lima Bab: Membela",
+            "deskripsi": "Dalil jihad dengan harta dan diri (QS. At-Taubah: 41 & HR. Nasa'i).",
+            "teks_arab": "انْفِرُوا خِفَافًا وَثِقَالًا وَجَاهِدُوا بِأَمْوَالِكُمْ وَأَنْفُسِكُمْ فِي سَبِيلِ اللَّهِ ذَلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ ۝ جَاهِدُوا بِأَيْدِيكُمْ وَأَلْسِنَتِكُمْ وَأَمْوَالِكُمْ",
+            "urutan": 14
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Lima Bab: Jama'ah",
+            "deskripsi": "Dalil keharusan menetapi jama'ah (HR. Tirmidzi).",
+            "teks_arab": "عَلَيْكُمْ بِالْجَمَاعَةِ وَإِيَّاكُمْ وَالْفِرْقَةَ",
+            "urutan": 15
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Lima Bab: Tho'at",
+            "deskripsi": "Dalil taat kepada Allah, Rasul, dan Ulil Amri (QS. An-Nisa: 59).",
+            "teks_arab": "يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنْكُمْ",
+            "urutan": 16
+        }
+    ],
+
+    "Kelas 5 Semester 2": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tajwid: Mad Wajib Muttashil & Mad Jaiz Munfashil",
+            "deskripsi": "Mad thobi'i bertemu hamzah dalam satu kata (panjang 5 harokat) dan di lain kata (2 sampai 5 harokat).",
+            "teks_arab": "جَاءَ ، السَّمَاءَ ۝ بِمَا أُنْزِلَ ، أَمْرُهُ إِلَى اللَّهِ",
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tajwid: Mad 'Aridh Lissukun, Mad Badal, & Mad 'Iwadh",
+            "deskripsi": "Kaidah membaca mad sukun waqof, mad pengganti hamzah, dan tanwin fathah waqof.",
+            "teks_arab": "الرَّحِيمِ ۝ آمَنَ ، إِيمَانًا ۝ عَلِيمًا حَكِيمًا",
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tajwid: Mad Lazim (Kalimi & Harfi)",
+            "deskripsi": "Mad lazim mutsaqqol/mukhaffaf kalimi & mad lazim mutsaqqol/mukhaffaf harfi (panjang 6 harokat).",
+            "teks_arab": "الضَّالِّينَ ۝ آلْآنَ ۝ الم ۝ ق ، ن",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Tajwid: Mad Liin, Mad Shilah, Mad Farqi & Mad Tamkin",
+            "deskripsi": "Mad wau/ya layyin, mad hak dhomir qoshiroh/thowilah, mad pembeda istifham, dan mad ya tasydid.",
+            "teks_arab": "خَوْفٍ ، بَيْتٍ ۝ إِنَّهُ كَانَ ، عِنْدَهُ إِلَّا ۝ آلذَّكَرَيْنِ ۝ النَّبِيِّينَ",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Asy-Syams",
+            "deskripsi": "Hafal lancar surat Asy-Syams ayat 1-15.",
+            "teks_arab": "وَالشَّمْسِ وَضُحَاهَا ۝١ وَالْقَمَرِ إِذَا تَلَاهَا ۝٢ وَالنَّهَارِ إِذَا جَلَّاهَا ۝٣ وَاللَّيْلِ إِذَا يَغْشَاهَا ۝٤ وَالسَّمَاءِ وَمَا بَنَاهَا ۝٥ وَالْأَرْضِ وَمَا طَحَاهَا ۝٦ وَنَفْسٍ وَمَا سَوَّاهَا ۝٧ فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَاهَا ۝٨ قَدْ أَفْلَحَ مَنْ زَكَّاهَا ۝٩ وَقَدْ خَابَ مَنْ دَسَّاهَا ۝١٠ كَذَّبَتْ ثَمُودُ بِطَغْوَاهَا ۝١١ إِذِ انْبَعَثَ أَشْقَاهَا ۝١٢ فَقَالَ لَهُمْ رَسُولُ اللَّهِ نَاقَةَ اللَّهِ وَسُقْيَاهَا ۝١٣ فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمْدَمَ عَلَيْهِمْ رَبُّهُمْ بِذَنْبِهِمْ فَسَوَّاهَا ۝١٤ وَلَا يَخَافُ عُقْبَاهَا ۝١٥",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Balad",
+            "deskripsi": "Hafal lancar surat Al-Balad ayat 1-20.",
+            "teks_arab": "لَا أُقْسِمُ بِهَٰذَا الْبَلَدِ ۝١ وَأَنْتَ حِلٌّ بِهَٰذَا الْبَلَدِ ۝٢ وَوَالِدٍ وَمَا وَلَدَ ۝٣ لَقَدْ خَلَقْنَا الْإِنْسَانَ فِي كَبَدٍ ۝٤ أَيَحْسَبُ أَنْ لَنْ يَقْدِرَ عَلَيْهِ أَحَدٌ ۝٥ يَقُولُ أَهْلَكْتُ مَالًا لُبَدًا ۝٦ أَيَحْسَبُ أَنْ لَمْ يَرَهُ أَحَدٌ ۝٧ أَلَمْ نَجْعَلْ لَهُ عَيْنَيْنِ ۝٨ وَلِسَانًا وَشَفَتَيْنِ ۝٩ وَهَدَيْنَاهُ النَّجْدَيْنِ ۝١٠ فَلَا اقْتَحَمَ الْعَقَبَةَ ۝١١ وَمَا أَدْرَاكَ مَا الْعَقَبَةُ ۝١٢ فَكُّ رَقَبَةٍ ۝١٣ أَوْ إِطْعَامٌ فِي يَوْمٍ ذِي مَسْغَبَةٍ ۝١٤ يَتِيمًا ذَا مَقْرَبَةٍ ۝١٥ أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ ۝١٦ ثُمَّ كَانَ مِنَ الَّذِينَ آمَنُوا وَتَوَاصَوْا بِالصَّبْرِ وَتَوَاصَوْا بِالْمَرْحَمَةِ ۝١٧ أُولَٰئِكَ أَصْحَابُ الْمَيْمَنَةِ ۝١٨ وَالَّذِينَ كَفَرُوا بِآيَاتِنَا هُمْ أَصْحَابُ الْمَشْأَمَةِ ۝١٩ عَلَيْهِمْ نَارٌ مُؤْصَدَةٌ ۝٢٠",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Ketika Ada Petir",
+            "deskripsi": "Do'a perlindungan dari murka dan azab petir (HR. Tirmidzi).",
+            "teks_arab": "اللَّهُمَّ لَا تَقْتُلْنَا بِغَضَبِكَ وَلَا تُهْلِكْنَا بِعَذَابِكَ وَعَافِنَا قَبْلَ ذَلِكَ",
+            "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Perlindungan Dari Bencana & Takdir Buruk",
+            "deskripsi": "Do'a terhindar dari bala berat, takdir buruk, dan hinaan musuh (HR. Bukhari).",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَهْدِ الْبَلَاءِ وَدَرَكِ الشَّقَاءِ وَسُوءِ الْقَضَاءِ وَشَمَاتَةِ الْأَعْدَاءِ",
+            "urutan": 8
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Empat Tali Keimanan: Bersyukur",
+            "deskripsi": "Hafal dalil janji tambah nikmat bagi yang bersyukur (QS. Ibrahim: 7).",
+            "teks_arab": "وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ وَلَئِنْ كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ",
+            "urutan": 9
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Empat Tali Keimanan: Mengagungkan",
+            "deskripsi": "Hafal dalil mengagungkan syi'ar Allah (QS. Al-Hajj: 32).",
+            "teks_arab": "ذَلِكَ وَمَنْ يُعَظِّمْ شَعَائِرَ اللَّهِ فَإِنَّهَا مِنْ تَقْوَى الْقُلُوبِ",
+            "urutan": 10
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Empat Tali Keimanan: Mempersungguh",
+            "deskripsi": "Hafal dalil petunjuk bagi yang bersungguh-sungguh (QS. Al-Ankabut: 69).",
+            "teks_arab": "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا وَإِنَّ اللَّهَ لَمَعَ الْمُحْسِنِينَ",
+            "urutan": 11
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Empat Tali Keimanan: Berdoa",
+            "deskripsi": "Hafal dalil perintah berdo'a (QS. Ghafir: 60).",
+            "teks_arab": "وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ",
+            "urutan": 12
+        }
+    ],
+
+    "Kelas 6 Semester 1": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Al-Qur'an Juz 7-8 & Tajwid (Hukum Ro' Tebal, Tipis, Jawazul Wajhain)",
+            "deskripsi": "Ro' tafkhim, tarqiq, dan yang boleh dibaca tafkhim atau tarqiq.",
+            "teks_arab": "رَبَّنَا ۝ رِزْقًا ۝ فِرْعَوْنَ ۝ قِرْطَاسٌ ۝ فِرْقٍ ۝ عَيْنَ الْقِطْرِ",
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Fajr",
+            "deskripsi": "Hafalan surat Al-Fajr.",
+            "teks_arab": "وَالْفَجْرِ ۝١ وَلَيَالٍ عَشْرٍ ۝٢ وَالشَّفْعِ وَالْوَتْرِ ۝٣ وَاللَّيْلِ إِذَا يَسْرِ ۝٤ هَلْ فِي ذَٰلِكَ قَسَمٌ لِذِي حِجْرٍ ۝٥ أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ ۝٦ إِرَمَ ذَاتِ الْعِمَادِ ۝٧ الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ ۝٨ وَثَمُودَ الَّذِينَ جَابُوا الصَّخْرَ بِالْوَادِ ۝٩ وَفِرْعَوْنَ ذِي الْأَوْتَادِ ۝١٠ الَّذِينَ طَغَوْا فِي الْبِلَادِ ۝١١ فَأَكْثَرُوا فِيهَا الْفَسَادَ ۝١٢ فَصَبَّ عَلَيْهِمْ رَبُّكَ سَوْطَ عَذَابٍ ۝١٣ إِنَّ رَبَّكَ لَبِالْمِرْصَادِ ۝١٤ فَأَمَّا الْإِنْسَانُ إِذَا مَا ابْتَلَاهُ رَبُّهُ فَأَكْرَمَهُ وَنَعَّمَهُ فَيَقُولُ رَبِّي أَكْرَمَنِ ۝١٥ وَأَمَّا إِذَا مَا ابْتَلَاهُ فَقَدَرَ عَلَيْهِ رِزْقَهُ فَيَقُولُ رَبِّي أَهَانَنِ ۝١٦ كَلَّا بَلْ لَا تُكْرِمُونَ الْيَتِيمَ ۝١٧ وَلَا تَحَاضُّونَ عَلَىٰ طَعَامِ الْمِسْكِينِ ۝١٨ وَتَأْكُلُونَ التُّرَاثَ أَكْلًا لَمًّا ۝١٩ وَتُحِبُّونَ الْمَالَ حُبًّا جَمًّا ۝٢٠ كَلَّا إِذَا دُكَّتِ الْأَرْضُ دَكًّا دَكًّا ۝٢١ وَجَاءَ رَبُّكَ وَالْمَلَكُ صَفًّا صَفًّا ۝٢٢ وَجِيءَ يَوْمَئِذٍ بِجَهَنَّمَ يَوْمَئِذٍ يَتَذَكَّرُ الْإِنْسَانُ وَأَنَّىٰ لَهُ الذِّكْرَىٰ ۝٢٣ يَقُولُ يَا لَيْتَنِي قَدَّمْتُ لِحَيَاتِي ۝٢٤ فَيَوْمَئِذٍ لَا يُعَذِّبُ عَذَابَهُ أَحَدٌ ۝٢٥ وَلَا يُوثِقُ وَثَاقَهُ أَحَدٌ ۝٢٦ يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ ۝٢٧ ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَرْضِيَّةً ۝٢٨ فَادْخُلِي فِي عِبَادِي ۝٢٩ وَادْخُلِي جَنَّتِي ۝٣٠",
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-Fajr & Al-Ghasyiyah",
+            "deskripsi": "Hafalan surat Al-Ghasyiyah.",
+            "teks_arab": "هَلْ أَتَاكَ حَدِيثُ الْغَاشِيَةِ ۝١ وُجُوهٌ يَوْمَئِذٍ خَاشِعَةٌ ۝٢ عَامِلَةٌ نَاصِبَةٌ ۝٣ تَصْلَىٰ نَارًا حَامِيَةً ۝٤ تُسْقَىٰ مِنْ عَيْنٍ آنِيَةٍ ۝٥ لَيْسَ لَهُمْ طَعَامٌ إِلَّا مِنْ ضَرِيعٍ ۝٦ لَا يُسْمِنُ وَلَا يُغْنِي مِنْ جُوعٍ ۝٧ وُجُوهٌ يَوْمَئِذٍ نَاعِمَةٌ ۝٨ لِسَعْيِهَا رَاضِيَةٌ ۝٩ فِي جَنَّةٍ عَالِيَةٍ ۝١٠ لَا تَسْمَعُ فِيهَا لَاغِيَةً ۝١١ فِيهَا عَيْنٌ جَارِيَةٌ ۝١٢ فِيهَا سُرُرٌ مَرْفُوعَةٌ ۝١٣ وَأَكْوَابٌ مَوْضُوعَةٌ ۝١٤ وَنَمَارِقُ مَصْفُوفَةٌ ۝١٥ وَزَرَابِيُّ مَبْثُوثَةٌ ۝١٦ أَفَلَا يَنْظُرُونَ إِلَى الْإِبِلِ كَيْفَ خُلِقَتْ ۝١٧ وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ ۝١٨ وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ ۝١٩ وَإِلَى الْأَرْضِ كَيْفَ سُطِحَتْ ۝٢٠ فَذَكِّرْ إِنَّمَا أَنْتَ مُذَكِّرٌ ۝٢١ لَسْتَ عَلَيْهِمْ بِمُصَيْطِرٍ ۝٢٢ إِلَّا مَنْ تَوَلَّىٰ وَكَفَرَ ۝٢٣ فَيُعَذِّبُهُ اللَّهُ الْعَذَابَ الْأَكْبَرَ ۝٢٤ إِنَّ إِلَيْنَا إِيَابَهُمْ ۝٢٥ ثُمَّ إِنَّ عَلَيْنَا حِسَابَهُمْ ۝٢٦",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Perlindungan dari Penganiayaan",
+            "deskripsi": "HR. Ibnu Majjah",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ وَالْقِلَّةِ وَالذِّلَّةِ وَأَنْ أَظْلِمَ أَوْ أُظْلَمَ",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Ketika tahut pada orang kafir",
+            "deskripsi": "HR. At Tirmidzi",
+            "teks_arab":"اللَّهُمَّ إِنَّا نَجْعَلُكَ فِي نُحُورِهِمْ، وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a bertempat di tempat yang baru",
+            "deskripsi": "HR. Muslim",
+            "teks_arab": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a Ketika bermimpi yang baik",
+            "deskripsi": "memuji kepada Allah (HR. Attirmidzi)",
+            "teks_arab": "الْحَمْدُ لِلَّهِ",
+            "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a ketika bermimpi yang jelek",
+            "deskripsi": "HR. Muslim Adab: tidak menceritakan mimpi yang jelek ke orang lain",
+            "teks_arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّهَا",
+            "urutan": 8
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Tri Sukses Generus",
+            "deskripsi": "Dalil Alim-Faqih (Al-Mujadilah: 11)",
+            "teks_arab": "يَرْفَعِ اللَّهُ الَّذِينَ ءَامَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ وَاللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ سوره المحا دله ١١ \n إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ إِنَّ اللَّهَ عَزِيزٌ غَفُورٌ سورة فاطر ۲۸ \nفَقِيْهٌ وَاحِدٌ أَشَدُّ عَلَى الشَّيْطَانِ مِنْ أَلْفِ عَابِدٍ رواه ابن ماجه",
+            "urutan": 9
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Tri Sukses Generus",
+            "deskripsi": "Dalil Akhlakul Karimah (HR. Abu Dawud & HR. Ahmad)",
+            "teks_arab": "إِنَّ الرَّجُلَ لَيُدْرِكُ بِحُسْنِ الْخُلُقِ دَرَجَةَ الْقَائِمِ الصَّائِمِ رواه أحمد\n أَكْمَلُ الْمُؤْمِنِينَ إِيْمَانًا أَحْسَنُهُمْ خُلُقًا رواه أبوداود\nإِنَّمَا بُعِثْتُ لِأُتَمِّمَ صَلَحَ الْأَخْلَاقِ رواه احمد فى تفسير ابن كثير",
+            "urutan": 10
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Tri Sukses Generus",
+            "deskripsi": "Dalil Kemandirian.",
+            "teks_arab": "إِذَا كَانَ فِي آخِرِ الزَّمَانِ لَابُدَّ لِلنَّاسِ مِنَ الدَّرَاهِمِ وَالدَّنَانِيْرِ يُقِيْمُ الرَّجُلُ بِهَا دِيْنَهُ وَدُنْيَاهُ رواه الطبراني \nأَعْظَمُ النَّاسِ هَمًّا الْمُؤْمِنُ الَّذِي يَهُمُّ بِأَمْرِ دُنْيَاهُ وَأُخْرَتِهِ رواه ابن ماجه",
+            "urutan": 11
+        }
+    ],
+    "Kelas 6 Semester 2": [
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "BACA_TULIS",
+            "judul": "Al-Qur'an Juz 9-11 & Tajwid (Qolqolah Kubro/Sughro & Lam Jalalah)",
+            "deskripsi": "Hukum pantulan qolqolah dan lam tebal/tipis pada lafadz Allah.",
+            "teks_arab": "يَطْمَعُ ۝ خَلَقْنَاهُمْ ۝ قُلْ هُوَ اللَّهُ أَحَدٌ ۝ شَهِدَ اللَّهُ ۝ بِسْمِ اللَّهِ",
+            "urutan": 1
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Surat Al-A'la",
+            "deskripsi": "Hafalan surat Al-A'la",
+            "teks_arab": "سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى ۝١ الَّذِي خَلَقَ فَسَوَّىٰ ۝٢ وَالَّذِي قَدَّرَ فَهَدَىٰ ۝٣ وَالَّذِي أَخْرَجَ الْمَرْعَىٰ ۝٤ فَجَعَلَهُ غُثَاءً أَحْوَىٰ ۝٥ سَنُقْرِئُكَ فَلَا تَنْسَىٰ ۝٦ إِلَّا مَا شَاءَ اللَّهُ ۚ إِنَّهُ يَعْلَمُ الْجَهْرَ وَمَا يَخْفَىٰ ۝٧ وَنُيَسِّرُكَ لِلْيُسْرَىٰ ۝٨ فَذَكِّرْ إِنْ نَفَعَتِ الذِّكْرَىٰ ۝٩ سَيَذَّكَّرُ مَنْ يَخْشَىٰ ۝١٠ وَيَتَجَنَّبُهَا الْأَشْقَى ۝١١ الَّذِي يَصْلَى النَّارَ الْكُبْرَىٰ ۝١٢ ثُمَّ لَا يَمُوتُ فِيهَا وَلَا يَحْيَىٰ ۝١٣ قَدْ أَفْلَحَ مَنْ تَزَكَّىٰ ۝١٤ وَذَكَرَ اسْمَ رَبِّهِ فَصَلَّىٰ ۝١٥ بَلْ تُؤْثِرُونَ الْحَيَاةَ الدُّنْيَا ۝١٦ وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ ۝١٧ إِنَّ هَٰذَا لَفِي الصُّحُفِ الْأُولَىٰ ۝١٨ صُحُفِ إِبْرَاهِيمَ وَمُوسَىٰ ۝١",
+            "urutan": 2
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_SURAT",
+            "judul": "Ath-Thariq",
+            "deskripsi": "Hafalan surat Ath-Thariq.",
+            "teks_arab": "وَالسَّمَاءِ وَالطَّارِقِ ۝١ وَمَا أَدْرَاكَ مَا الطَّارِقُ ۝٢ النَّجْمُ الثَّاقِبُ ۝٣ إِنْ كُلُّ نَفْسٍ لَمَّا عَلَيْهَا حَافِظٌ ۝٤ فَلْيَنْظُرِ الْإِنْسَانُ مِمَّ خُلِقَ ۝٥ خُلِقَ مِنْ مَاءٍ دَافِقٍ ۝٦ يَخْرُجُ مِنْ بَيْنِ الصُّلْبِ وَالتَّرَائِبِ ۝٧ إِنَّهُ عَلَىٰ رَجْعِهِ لَقَادِرٌ ۝٨ يَوْمَ تُبْلَى السَّرَائِرُ ۝٩ فَمَا لَهُ مِنْ قُوَّةٍ وَلَا نَاصِرٍ ۝١٠ وَالسَّمَاءِ ذَاتِ الرَّجْعِ ۝١١ وَالْأَرْضِ ذَاتِ الصَّدْعِ ۝١٢ إِنَّهُ لَقَوْلٌ فَصْلٌ ۝١٣ وَمَا هُوَ بِالْهَزْلِ ۝١٤ إِنَّهُمْ يَكِيدُونَ كَيْدًا ۝١٥ وَأَكِيدُ كَيْدًا ۝١٦ فَمَهِّلِ الْكَافِرِينَ أَمْهِلْهُمْ رُوَيْدًا ۝١٧",
+            "urutan": 3
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a minta surga firdaus",
+            "deskripsi": "Do'a permohonan surga firdaus dan do'a keselamatan jamaah.",
+            "teks_arab": "اَللَّهُمَّ إِنَّا اَسْأَلُكَ الْجَنَّةَ الْفِرْدَوْسَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ وَنَعُوْذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَل",
+            "urutan": 4
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a pengayoman",
+            "deskripsi": "Do'a pengayoman",
+            "teks_arab": "اَللَّهُمَّ أَنْجِ أئِمَّتَنَا اَللَّهُمَّ أَنْجِ جَمَاعَتَنَا، اَللَّهُمَّ انْصُرْ أئِمَّتَنَا اَللَّهُمَّ انْصُرْ جَمَاعَتَنَا، اَللَّهُمَّ بَارِكْ أئِمَّتَنَا اَللَّهُمَّ بَارِكْ جَمَاعَتَنَا، اَللَّهُمَّ أَصْلِحْ أئِمَّتَنَا اَللَّهُمَّ أَصْلِحْ جَمَاعَتَنَا، اَللَّهُمَّ اشْفِ أئِمَّتَنَا اَللَّهُمَّ اشْفِ جَمَاعَتَنَا، اَللَّهُمَّ نَجِّنَا وَأَهْلِيْنَا وَأئِمَّتَنَا وَجَمَاعَتَنَا مِنَ الْقَوْمِ الظَّالِمِيْنَ وَأَعْمَالِهِمْ",
+            "urutan": 5
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DOA",
+            "judul": "Do'a maskumambang sapu jagat",
+            "deskripsi": "Do'a permohonan surga firdaus dan do'a keselamatan jamaah.",
+            "teks_arab": "اَللَّهُمَّ اهْدِنَا وَاهْدِ هَؤُلَاءِ الْإِنْدُنِيْسِيِّيْنَ وَمَنْ مَعَهُمْ لِلْإِيْمَانِ وَالْإِسْلَامِ وَالْجَمَاعَةِ وَالنَّصِيْحَةِ وَالْأَخْلَاقِ الْحَسَنَةِ وَالْأَعْمَالِ الصَّالِحَةِ وَأَلِّفْ بَيْنَهُمْ وَفِي تِلْكَ الْهِدَايَةِ فَارْزُقْهُمْ وَبَارِكْ لَهُمْ",
+            "urutan": 6
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Enam Thobiat Luhur, Rukun",
+            "deskripsi": "Berpegang teguhlah kalian pada tali (agama) Allah secara berjamaah dan janganlah berpecah belah. Ingatlah nikmat Allah ketika dahulu kamu bermusuhan, lalu Allah mempersatukan hatimu sehingga dengan karunia-Nya kamu menjadi bersaudara. (Ingatlah pula ketika itu) kamu berada di tepi jurang neraka, lalu Allah menyelamatkan kamu dari sana. Demikianlah Allah menerangkan ayat-ayat-Nya kepadamu agar kamu mendapat petunjuk. (QS. Ali Imran: 103)",
+            "teks_arab": "وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا ۚ وَاذْكُرُوا نِعْمَتَ اللَّهِ عَلَيْكُمْ إِذْ كُنْتُمْ أَعْدَاءً فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُمْ بِنِعْمَتِهِ إِخْوَانًا ۚ وَكُنْتُمْ عَلَىٰ شَفَا حُفْرَةٍ مِنَ النَّارِ فَأَنْقَذَكُمْ مِنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ اللَّهُ لَكُمْ آيَاتِهِ لَعَلَّكُمْ تَهْتَدُونَ",
+            "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Enam Thobiat Luhur, Kompak",
+            "deskripsi": "Sesungguhnya Allah mencintai orang-orang yang berperang di jalan-Nya dalam barisan yang teratur, seakan-akan mereka suatu bangunan yang tersusun kokoh. (QS. As-Saff: 4)",
+            "teks_arab": "إِنَّ اللَّهَ يُحِبُّ الَّذِينَ يُقَاتِلُونَ فِي سَبِيلِهِ صَفًّا كَأَنَّهُمْ بُنْيَانٌ مَرْصُوصٌ",
+            "urutan": 8
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Enam Thobiat Luhur, Kerjasama Baik",
+            "deskripsi": "Tolong-menolonglah kamu dalam (mengerjakan) kebaikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan permusuhan. Bertakwalah kepada Allah. Sesungguhnya Allah sangat berat siksaan-Nya. (QS. Al-Ma'idah: 2)",
+            "teks_arab": "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ ۚ وَاتَّقُوا اللَّهَ ۖ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ",
+            "urutan": 9
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Enam Thobiat Luhur, Jujur",
+            "deskripsi": "Wahai orang-orang yang beriman, bertakwalah kepada Allah dan jadilah engkau bersama orang-orang yang benar. (QS. At-Taubah: 119)",
+            "teks_arab": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ",
+            "urutan": 10
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Enam Thobiat Luhur, Amanah",
+            "deskripsi": "Sesungguhnya Allah memerintahkan kalian untuk menyampaikan amanat kepada yang berhak menerimanya dan apabila kamu menetapkan hukum di antara manusia, hendaklah kamu menetapkannya dengan adil. Sesungguhnya Allah sebaik-baik yang memberi pengajaran kepadamu. Sungguh, Allah Maha Mendengar lagi Maha Melihat. (QS. An-Nisa': 58)",
+            "teks_arab": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا وَإِذَا حَكَمْتُمْ بَيْنَ النَّاسِ أَنْ تَحْكُمُوا بِالْعَدْلِ ۚ إِنَّ اللَّهَ نِعِمَّا يَعِظُكُمْ بِهِ ۗ إِنَّ اللَّهَ كَانَ سَمِيعًا بَصِيرًا",
+            "urutan": 11
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "HAFALAN_DALIL",
+            "judul": "Dalil Enam Thobiat Luhur, Mujhid-Muzhid",
+            "deskripsi": "Sungguh beruntung/menang orang yang hidup sederhana lagi bersungguh-sungguh. (HR. Ahmad)",
+            "teks_arab": "قَدْ أَفْلَحَ الْمُزْهِدُ الْمُجْهِدُ",
+            "urutan": 12
+        }
+    ]
+}
+

@@ -1,0 +1,914 @@
+[
+    {
+        "nomor": 1,
+        "nama_latin": "Al-Fatihah",
+        "nama_arab": "الفاتحة",
+        "arti_surat": "Pembukaan",
+        "jumlah_ayat": 7,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 2,
+        "nama_latin": "Al-Baqarah",
+        "nama_arab": "البقرة",
+        "arti_surat": "Sapi Betina",
+        "jumlah_ayat": 286,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 3,
+        "nama_latin": "Ali 'Imran",
+        "nama_arab": "آل عمران",
+        "arti_surat": "Keluarga Imran",
+        "jumlah_ayat": 200,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 4,
+        "nama_latin": "An-Nisa'",
+        "nama_arab": "النساء",
+        "arti_surat": "Wanita",
+        "jumlah_ayat": 176,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 5,
+        "nama_latin": "Al-Ma'idah",
+        "nama_arab": "المائدة",
+        "arti_surat": "Hidangan",
+        "jumlah_ayat": 120,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 6,
+        "nama_latin": "Al-An'am",
+        "nama_arab": "الأنعام",
+        "arti_surat": "Binatang Ternak",
+        "jumlah_ayat": 165,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 7,
+        "nama_latin": "Al-A'raf",
+        "nama_arab": "الأعراف",
+        "arti_surat": "Tempat Tertinggi",
+        "jumlah_ayat": 206,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 8,
+        "nama_latin": "Al-Anfal",
+        "nama_arab": "الأنفال",
+        "arti_surat": "Rampasan Perang",
+        "jumlah_ayat": 75,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 9,
+        "nama_latin": "At-Taubah",
+        "nama_arab": "التوبة",
+        "arti_surat": "Pengampunan",
+        "jumlah_ayat": 129,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 10,
+        "nama_latin": "Yunus",
+        "nama_arab": "يونس",
+        "arti_surat": "Yunus",
+        "jumlah_ayat": 109,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 11,
+        "nama_latin": "Hud",
+        "nama_arab": "هود",
+        "arti_surat": "Hud",
+        "jumlah_ayat": 123,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 12,
+        "nama_latin": "Yusuf",
+        "nama_arab": "يوسف",
+        "arti_surat": "Yusuf",
+        "jumlah_ayat": 111,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 13,
+        "nama_latin": "Ar-Ra'd",
+        "nama_arab": "الرعد",
+        "arti_surat": "Guruh",
+        "jumlah_ayat": 43,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 14,
+        "nama_latin": "Ibrahim",
+        "nama_arab": "إبراهيم",
+        "arti_surat": "Ibrahim",
+        "jumlah_ayat": 52,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 15,
+        "nama_latin": "Al-Hijr",
+        "nama_arab": "الحجر",
+        "arti_surat": "Bukit Hijr",
+        "jumlah_ayat": 99,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 16,
+        "nama_latin": "An-Nahl",
+        "nama_arab": "النحل",
+        "arti_surat": "Lebah",
+        "jumlah_ayat": 128,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 17,
+        "nama_latin": "Al-Isra'",
+        "nama_arab": "الإسراء",
+        "arti_surat": "Memperjalankan di Malam Hari",
+        "jumlah_ayat": 111,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 18,
+        "nama_latin": "Al-Kahf",
+        "nama_arab": "الكهف",
+        "arti_surat": "Gua",
+        "jumlah_ayat": 110,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 19,
+        "nama_latin": "Maryam",
+        "nama_arab": "مريم",
+        "arti_surat": "Maryam",
+        "jumlah_ayat": 98,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 20,
+        "nama_latin": "Taha",
+        "nama_arab": "طه",
+        "arti_surat": "Taha",
+        "jumlah_ayat": 135,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 21,
+        "nama_latin": "Al-Anbiya'",
+        "nama_arab": "الأنبياء",
+        "arti_surat": "Para Nabi",
+        "jumlah_ayat": 112,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 22,
+        "nama_latin": "Al-Hajj",
+        "nama_arab": "الحج",
+        "arti_surat": "Haji",
+        "jumlah_ayat": 78,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 23,
+        "nama_latin": "Al-Mu'minun",
+        "nama_arab": "المؤمنون",
+        "arti_surat": "Orang-Orang Mukmin",
+        "jumlah_ayat": 118,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 24,
+        "nama_latin": "An-Nur",
+        "nama_arab": "النور",
+        "arti_surat": "Cahaya",
+        "jumlah_ayat": 64,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 25,
+        "nama_latin": "Al-Furqan",
+        "nama_arab": "الفرقان",
+        "arti_surat": "Pembeda",
+        "jumlah_ayat": 77,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 26,
+        "nama_latin": "Asy-Syu'ara'",
+        "nama_arab": "الشعراء",
+        "arti_surat": "Penyair",
+        "jumlah_ayat": 227,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 27,
+        "nama_latin": "An-Naml",
+        "nama_arab": "النمل",
+        "arti_surat": "Semut",
+        "jumlah_ayat": 93,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 28,
+        "nama_latin": "Al-Qasas",
+        "nama_arab": "القصص",
+        "arti_surat": "Kisah-Kisah",
+        "jumlah_ayat": 88,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 29,
+        "nama_latin": "Al-'Ankabut",
+        "nama_arab": "العنكبوت",
+        "arti_surat": "Laba-Laba",
+        "jumlah_ayat": 69,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 30,
+        "nama_latin": "Ar-Rum",
+        "nama_arab": "الروم",
+        "arti_surat": "Bangsa Romawi",
+        "jumlah_ayat": 60,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 31,
+        "nama_latin": "Luqman",
+        "nama_arab": "لقمان",
+        "arti_surat": "Luqman",
+        "jumlah_ayat": 34,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 32,
+        "nama_latin": "As-Sajdah",
+        "nama_arab": "السجدة",
+        "arti_surat": "Sujud",
+        "jumlah_ayat": 30,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 33,
+        "nama_latin": "Al-Ahzab",
+        "nama_arab": "الأحزاب",
+        "arti_surat": "Golongan yang Bersekutu",
+        "jumlah_ayat": 73,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 34,
+        "nama_latin": "Saba'",
+        "nama_arab": "سبإ",
+        "arti_surat": "Kaum Saba'",
+        "jumlah_ayat": 54,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 35,
+        "nama_latin": "Fatir",
+        "nama_arab": "فاطر",
+        "arti_surat": "Pencipta",
+        "jumlah_ayat": 45,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 36,
+        "nama_latin": "Yasin",
+        "nama_arab": "يس",
+        "arti_surat": "Yasin",
+        "jumlah_ayat": 83,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 37,
+        "nama_latin": "As-Saffat",
+        "nama_arab": "الصافات",
+        "arti_surat": "Barisan-Barisan",
+        "jumlah_ayat": 182,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 38,
+        "nama_latin": "Sad",
+        "nama_arab": "ص",
+        "arti_surat": "Sad",
+        "jumlah_ayat": 88,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 39,
+        "nama_latin": "Az-Zumar",
+        "nama_arab": "الزمر",
+        "arti_surat": "Rombongan",
+        "jumlah_ayat": 75,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 40,
+        "nama_latin": "Gafir",
+        "nama_arab": "غافر",
+        "arti_surat": "Maha Pengampun",
+        "jumlah_ayat": 85,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 41,
+        "nama_latin": "Fussilat",
+        "nama_arab": "فصلت",
+        "arti_surat": "Dijelaskan",
+        "jumlah_ayat": 54,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 42,
+        "nama_latin": "Asy-Syura",
+        "nama_arab": "الشورى",
+        "arti_surat": "Musyawarah",
+        "jumlah_ayat": 53,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 43,
+        "nama_latin": "Az-Zukhruf",
+        "nama_arab": "الزخرف",
+        "arti_surat": "Perhiasan",
+        "jumlah_ayat": 89,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 44,
+        "nama_latin": "Ad-Dukhan",
+        "nama_arab": "الدخان",
+        "arti_surat": "Kabut",
+        "jumlah_ayat": 59,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 45,
+        "nama_latin": "Al-Jasiyah",
+        "nama_arab": "الجاثية",
+        "arti_surat": "Berlutut",
+        "jumlah_ayat": 37,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 46,
+        "nama_latin": "Al-Ahqaf",
+        "nama_arab": "الأحقاف",
+        "arti_surat": "Bukit Pasir",
+        "jumlah_ayat": 35,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 47,
+        "nama_latin": "Muhammad",
+        "nama_arab": "محمد",
+        "arti_surat": "Muhammad",
+        "jumlah_ayat": 38,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 48,
+        "nama_latin": "Al-Fath",
+        "nama_arab": "الفتح",
+        "arti_surat": "Kemenangan",
+        "jumlah_ayat": 29,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 49,
+        "nama_latin": "Al-Hujurat",
+        "nama_arab": "الحجرات",
+        "arti_surat": "Kamar-Kamar",
+        "jumlah_ayat": 18,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 50,
+        "nama_latin": "Qaf",
+        "nama_arab": "ق",
+        "arti_surat": "Qaf",
+        "jumlah_ayat": 45,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 51,
+        "nama_latin": "Az-Zariyat",
+        "nama_arab": "الذاريات",
+        "arti_surat": "Angin yang Menerbangkan",
+        "jumlah_ayat": 60,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 52,
+        "nama_latin": "At-Tur",
+        "nama_arab": "الطور",
+        "arti_surat": "Bukit Tursina",
+        "jumlah_ayat": 49,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 53,
+        "nama_latin": "An-Najm",
+        "nama_arab": "النجم",
+        "arti_surat": "Bintang",
+        "jumlah_ayat": 62,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 54,
+        "nama_latin": "Al-Qamar",
+        "nama_arab": "القمر",
+        "arti_surat": "Bulan",
+        "jumlah_ayat": 55,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 55,
+        "nama_latin": "Ar-Rahman",
+        "nama_arab": "الرحمن",
+        "arti_surat": "Maha Pemurah",
+        "jumlah_ayat": 78,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 56,
+        "nama_latin": "Al-Waqi'ah",
+        "nama_arab": "الواقعة",
+        "arti_surat": "Hari Kiamat",
+        "jumlah_ayat": 96,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 57,
+        "nama_latin": "Al-Hadid",
+        "nama_arab": "الحديد",
+        "arti_surat": "Besi",
+        "jumlah_ayat": 29,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 58,
+        "nama_latin": "Al-Mujadalah",
+        "nama_arab": "المجادلة",
+        "arti_surat": "Gugatan",
+        "jumlah_ayat": 22,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 59,
+        "nama_latin": "Al-Hasyr",
+        "nama_arab": "الحشر",
+        "arti_surat": "Pengusiran",
+        "jumlah_ayat": 24,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 60,
+        "nama_latin": "Al-Mumtahanah",
+        "nama_arab": "الممتحنة",
+        "arti_surat": "Wanita yang Diuji",
+        "jumlah_ayat": 13,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 61,
+        "nama_latin": "As-Saff",
+        "nama_arab": "الصف",
+        "arti_surat": "Barisan",
+        "jumlah_ayat": 14,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 62,
+        "nama_latin": "Al-Jumu'ah",
+        "nama_arab": "الجمعة",
+        "arti_surat": "Hari Jumat",
+        "jumlah_ayat": 11,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 63,
+        "nama_latin": "Al-Munafiqun",
+        "nama_arab": "المنافقون",
+        "arti_surat": "Orang-Orang Munafik",
+        "jumlah_ayat": 11,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 64,
+        "nama_latin": "At-Tagabun",
+        "nama_arab": "التغابن",
+        "arti_surat": "Hari Dinampakkan Kesalahan",
+        "jumlah_ayat": 18,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 65,
+        "nama_latin": "At-Talaq",
+        "nama_arab": "الطلاق",
+        "arti_surat": "Talak",
+        "jumlah_ayat": 12,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 66,
+        "nama_latin": "At-Tahrim",
+        "nama_arab": "التحريم",
+        "arti_surat": "Pengharaman",
+        "jumlah_ayat": 12,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 67,
+        "nama_latin": "Al-Mulk",
+        "nama_arab": "الملك",
+        "arti_surat": "Kerajaan",
+        "jumlah_ayat": 30,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 68,
+        "nama_latin": "Al-Qalam",
+        "nama_arab": "القلم",
+        "arti_surat": "Pena",
+        "jumlah_ayat": 52,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 69,
+        "nama_latin": "Al-Haqqah",
+        "nama_arab": "الحاقة",
+        "arti_surat": "Hari Kiamat yang Pasti",
+        "jumlah_ayat": 52,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 70,
+        "nama_latin": "Al-Ma'arij",
+        "nama_arab": "المعارج",
+        "arti_surat": "Tempat Naik",
+        "jumlah_ayat": 44,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 71,
+        "nama_latin": "Nuh",
+        "nama_arab": "نوح",
+        "arti_surat": "Nuh",
+        "jumlah_ayat": 28,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 72,
+        "nama_latin": "Al-Jinn",
+        "nama_arab": "الجن",
+        "arti_surat": "Jin",
+        "jumlah_ayat": 28,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 73,
+        "nama_latin": "Al-Muzzammil",
+        "nama_arab": "المزمل",
+        "arti_surat": "Orang yang Berselimut",
+        "jumlah_ayat": 20,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 74,
+        "nama_latin": "Al-Muddassir",
+        "nama_arab": "المدثر",
+        "arti_surat": "Orang yang Berkemul",
+        "jumlah_ayat": 56,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 75,
+        "nama_latin": "Al-Qiyamah",
+        "nama_arab": "القيامة",
+        "arti_surat": "Hari Kiamat",
+        "jumlah_ayat": 40,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 76,
+        "nama_latin": "Al-Insan",
+        "nama_arab": "الإنسان",
+        "arti_surat": "Manusia",
+        "jumlah_ayat": 31,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 77,
+        "nama_latin": "Al-Mursalat",
+        "nama_arab": "المرسلات",
+        "arti_surat": "Malaikat-Malaikat yang Diutus",
+        "jumlah_ayat": 50,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 78,
+        "nama_latin": "An-Naba'",
+        "nama_arab": "النبإ",
+        "arti_surat": "Berita Besar",
+        "jumlah_ayat": 40,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 79,
+        "nama_latin": "An-Nazi'at",
+        "nama_arab": "النازعات",
+        "arti_surat": "Malaikat yang Mencabut",
+        "jumlah_ayat": 46,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 80,
+        "nama_latin": "'Abasa",
+        "nama_arab": "عبس",
+        "arti_surat": "Bermuka Masam",
+        "jumlah_ayat": 42,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 81,
+        "nama_latin": "At-Takwir",
+        "nama_arab": "التكوير",
+        "arti_surat": "Menggulung",
+        "jumlah_ayat": 29,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 82,
+        "nama_latin": "Al-Infitar",
+        "nama_arab": "الانفطار",
+        "arti_surat": "Terbelah",
+        "jumlah_ayat": 19,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 83,
+        "nama_latin": "Al-Mutaffifin",
+        "nama_arab": "المطففين",
+        "arti_surat": "Orang-Orang Curang",
+        "jumlah_ayat": 36,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 84,
+        "nama_latin": "Al-Insyiqaq",
+        "nama_arab": "الانشقاق",
+        "arti_surat": "Terbelah",
+        "jumlah_ayat": 25,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 85,
+        "nama_latin": "Al-Buruj",
+        "nama_arab": "البروج",
+        "arti_surat": "Gugusan Bintang",
+        "jumlah_ayat": 22,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 86,
+        "nama_latin": "At-Tariq",
+        "nama_arab": "الطارق",
+        "arti_surat": "Yang Datang di Malam Hari",
+        "jumlah_ayat": 17,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 87,
+        "nama_latin": "Al-A'la",
+        "nama_arab": "الأعلى",
+        "arti_surat": "Maha Tinggi",
+        "jumlah_ayat": 19,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 88,
+        "nama_latin": "Al-Gasyiyah",
+        "nama_arab": "الغاشية",
+        "arti_surat": "Hari Pembalasan",
+        "jumlah_ayat": 26,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 89,
+        "nama_latin": "Al-Fajr",
+        "nama_arab": "الفجر",
+        "arti_surat": "Fajar",
+        "jumlah_ayat": 30,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 90,
+        "nama_latin": "Al-Balad",
+        "nama_arab": "البلد",
+        "arti_surat": "Negeri",
+        "jumlah_ayat": 20,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 91,
+        "nama_latin": "Asy-Syams",
+        "nama_arab": "الشمس",
+        "arti_surat": "Matahari",
+        "jumlah_ayat": 15,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 92,
+        "nama_latin": "Al-Lail",
+        "nama_arab": "الليل",
+        "arti_surat": "Malam",
+        "jumlah_ayat": 21,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 93,
+        "nama_latin": "Ad-Duha",
+        "nama_arab": "الضحى",
+        "arti_surat": "Waktu Dhuha",
+        "jumlah_ayat": 11,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 94,
+        "nama_latin": "Asy-Syarh",
+        "nama_arab": "الشرح",
+        "arti_surat": "Melapangkan",
+        "jumlah_ayat": 8,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 95,
+        "nama_latin": "At-Tin",
+        "nama_arab": "التين",
+        "arti_surat": "Buah Tin",
+        "jumlah_ayat": 8,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 96,
+        "nama_latin": "Al-'Alaq",
+        "nama_arab": "العلق",
+        "arti_surat": "Segumpal Darah",
+        "jumlah_ayat": 19,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 97,
+        "nama_latin": "Al-Qadr",
+        "nama_arab": "القدر",
+        "arti_surat": "Kemuliaan",
+        "jumlah_ayat": 5,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 98,
+        "nama_latin": "Al-Bayyinah",
+        "nama_arab": "البينة",
+        "arti_surat": "Bukti Nyata",
+        "jumlah_ayat": 8,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 99,
+        "nama_latin": "Az-Zalzalah",
+        "nama_arab": "الزلزلة",
+        "arti_surat": "Guncangan",
+        "jumlah_ayat": 8,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 100,
+        "nama_latin": "Al-'Adiyat",
+        "nama_arab": "العاديات",
+        "arti_surat": "Kuda Perang Berlari Kencang",
+        "jumlah_ayat": 11,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 101,
+        "nama_latin": "Al-Qari'ah",
+        "nama_arab": "القارعة",
+        "arti_surat": "Hari Kiamat",
+        "jumlah_ayat": 11,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 102,
+        "nama_latin": "At-Takasur",
+        "nama_arab": "التكاثر",
+        "arti_surat": "Bermegah-megahan",
+        "jumlah_ayat": 8,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 103,
+        "nama_latin": "Al-'Asr",
+        "nama_arab": "العصر",
+        "arti_surat": "Masa/Waktu",
+        "jumlah_ayat": 3,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 104,
+        "nama_latin": "Al-Humazah",
+        "nama_arab": "الهمزة",
+        "arti_surat": "Pengumpat",
+        "jumlah_ayat": 9,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 105,
+        "nama_latin": "Al-Fil",
+        "nama_arab": "الفيل",
+        "arti_surat": "Gajah",
+        "jumlah_ayat": 5,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 106,
+        "nama_latin": "Quraisy",
+        "nama_arab": "قريش",
+        "arti_surat": "Suku Quraisy",
+        "jumlah_ayat": 4,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 107,
+        "nama_latin": "Al-Ma'un",
+        "nama_arab": "الماعون",
+        "arti_surat": "Barang yang Berguna",
+        "jumlah_ayat": 7,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 108,
+        "nama_latin": "Al-Kausar",
+        "nama_arab": "الكوثر",
+        "arti_surat": "Nikmat yang Banyak",
+        "jumlah_ayat": 3,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 109,
+        "nama_latin": "Al-Kafirun",
+        "nama_arab": "الكافرون",
+        "arti_surat": "Orang-Orang Kafir",
+        "jumlah_ayat": 6,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 110,
+        "nama_latin": "An-Nasr",
+        "nama_arab": "النصر",
+        "arti_surat": "Pertolongan",
+        "jumlah_ayat": 3,
+        "tipe_surat": "madaniyah"
+    },
+    {
+        "nomor": 111,
+        "nama_latin": "Al-Lahab",
+        "nama_arab": "اللهب",
+        "arti_surat": "Gejolak Api",
+        "jumlah_ayat": 5,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 112,
+        "nama_latin": "Al-Ikhlas",
+        "nama_arab": "الإخلاص",
+        "arti_surat": "Keesaan Allah",
+        "jumlah_ayat": 4,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 113,
+        "nama_latin": "Al-Falaq",
+        "nama_arab": "الفلق",
+        "arti_surat": "Waktu Subuh",
+        "jumlah_ayat": 5,
+        "tipe_surat": "makkiyah"
+    },
+    {
+        "nomor": 114,
+        "nama_latin": "An-Nas",
+        "nama_arab": "الناس",
+        "arti_surat": "Manusia",
+        "jumlah_ayat": 6,
+        "tipe_surat": "makkiyah"
+    }
+]

@@ -1,0 +1,12 @@
+/**
+ * Sneat - Bootstrap 5 HTML Admin Template
+ * Theme: theme-default
+ * 
+ * Note: Default theme variables, color tokens, and component stylings
+ * are pre-compiled and bundled within core.css.
+ */
+:root,
+[data-bs-theme=light] {
+  --bs-theme-name: "theme-default";
+}
+
