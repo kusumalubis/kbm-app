@@ -40,7 +40,7 @@
             <div class="card-body border-top py-3">
                 <small class="text-muted text-uppercase fw-semibold d-block mb-2">Posisi Bacaan Terkini</small>
                 @if($latestLog)
-                    <div class="p-3 bg-light rounded border text-center">
+                    <div class="p-3 bg-lighter rounded border text-center">
                         <span class="d-block fw-bold fs-5 text-primary">
                             {{ $latestLog->ringkasan_bacaan }}
                         </span>
@@ -62,7 +62,7 @@
                         @endif
                     </div>
                 @else
-                    <div class="p-3 bg-light rounded border text-center text-muted">
+                    <div class="p-3 bg-lighter rounded border text-center text-muted">
                         <i class="bx bx-book-reader fs-3 mb-1 d-block"></i>
                         Belum pernah ada catatan simakan. Silakan input simakan pertama di sebelah kanan.
                     </div>
@@ -380,7 +380,7 @@
                     </form>
                 </div>
 
-                <div class="p-2 bg-light rounded mb-2 small">
+                <div class="p-2 bg-lighter rounded mb-2 small">
                     <div class="d-flex justify-content-between align-items-center mb-1">
                         <span class="text-muted">Hasil Simakan:</span>
                         <div>

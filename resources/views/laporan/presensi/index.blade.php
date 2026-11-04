@@ -280,7 +280,7 @@
                     <span class="badge bg-label-primary">{{ $item->total_sesi }} Sesi</span>
                 </div>
 
-                <div class="p-2 bg-light rounded mb-2">
+                <div class="p-2 rounded mb-2"  style="background-color: #fffdf5; border: 1px solid #f6e3c5 !important;">
                     <div class="d-flex justify-content-between align-items-center mb-1">
                         <small class="text-muted">Kehadiran Kelas:</small>
                         <strong class="{{ $item->persentase >= 80 ? 'text-success' : ($item->persentase >= 60 ? 'text-warning' : 'text-danger') }}">
@@ -315,15 +315,12 @@
         @endforelse
     </div>
 
-    <div class="card-footer bg-light py-3 border-top d-flex flex-wrap justify-content-between align-items-center gap-2">
+    <div class="card-footer py-3 border-top d-flex flex-wrap justify-content-between align-items-center gap-2" style="background-color: #fffdf5; border: 1px solid #f6e3c5 !important;">
         <small class="text-muted">
             <i class="bx bx-info-circle me-1"></i> Keterangan Persentase:
             <span class="text-success fw-bold ms-1">≥ 80% (Sangat Baik)</span> &bull;
             <span class="text-warning fw-bold ms-1">60% - 79% (Cukup)</span> &bull;
             <span class="text-danger fw-bold ms-1">&lt; 60% (Perlu Perhatian)</span>
-        </small>
-        <small class="text-muted">
-            Dihitung dari rasio kehadiran generus terhadap seluruh sesi pertemuan yang terlaksana pada periode ini.
         </small>
     </div>
 </div>

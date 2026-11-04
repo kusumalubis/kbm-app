@@ -187,7 +187,7 @@
                                 <span class="badge bg-label-primary">{{ $santri->tingkatKelas?->nama ?? '-' }}</span>
                             </div>
 
-                            <div class="p-2 bg-light rounded small mb-2">
+                            <div class="p-2 bg-lighter rounded small mb-2">
                                 <div class="d-flex justify-content-between align-items-center mb-1">
                                     <span class="text-muted">Posisi Bacaan:</span>
                                     @if($latest)
