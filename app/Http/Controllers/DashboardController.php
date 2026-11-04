@@ -128,9 +128,11 @@ class DashboardController extends Controller
             }
             $anakList = $anakQuery->get();
 
-            // Penderesan yang berstatus PENDING (menunggu konfirmasi orang tua)
+            // Penderesan yang berstatus PENDING (menunggu konfirmasi orang tua / belum dideres di rumah)
             $pendingPenderesan = LogBacaan::whereIn('generus_id', $anakList->pluck('id'))
-                ->where('status_penderesan', 'PENDING')
+                ->whereDoesntHave('penderesan', function ($q) {
+                    $q->where('sudah_dideres', true);
+                })
                 ->with(['generus', 'tilawaty', 'suratQuran'])
                 ->orderBy('tanggal', 'desc')
                 ->get();
@@ -152,11 +154,11 @@ class DashboardController extends Controller
         if ($jam >= 3 && $jam < 11) {
             return 'Shabahul Khair / Selamat Pagi';
         } elseif ($jam >= 11 && $jam < 15) {
-            return 'Selamat Siang';
+            return 'Thaba Naharuka / Selamat Siang';
         } elseif ($jam >= 15 && $jam < 18) {
             return 'Masa\'ul Khair / Selamat Sore';
         } else {
-            return 'Selamat Malam';
+            return 'Thabat lailatuka / Selamat Malam';
         }
     }
 }

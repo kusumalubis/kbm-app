@@ -7,19 +7,13 @@
     $backUrl = request('from_paket')
         ? route('guru.presensi.bacaan', request('from_paket'))
         : route('guru.bacaan.index');
-    $backLabel = request('from_paket') ? 'Kembali ke Paket Kelas' : 'Kembali ke Daftar Simakan';
 @endphp
 
 <!-- Tombol Kembali & Info -->
 <div class="mb-3 d-flex justify-content-between align-items-center">
     <a href="{{ $backUrl }}" class="btn btn-sm btn-secondary">
-        <i class="bx bx-arrow-back me-1"></i> {{ $backLabel }}
+        <i class="bx bx-arrow-back me-1"></i> Kembali
     </a>
-    <div>
-        <a href="{{ route('guru.progres.show', $generus->id) }}" class="btn btn-sm btn-outline-primary">
-            <i class="bx bx-book-open me-1"></i> Lembar Ceklis Materi
-        </a>
-    </div>
 </div>
 
 @if(session('success'))
@@ -270,8 +264,7 @@
 <!-- Riwayat Simakan Generus -->
 <div class="card">
     <div class="card-header border-bottom">
-        <h5 class="card-title mb-0">Riwayat Catatan Simakan & Penderesan Generus</h5>
-        <small class="text-muted">Histori rekaman bacaan di KBM dan konfirmasi penderesan di rumah oleh wali generus.</small>
+        <h5 class="card-title mb-0">Riwayat Simak & Penderesan Generus</h5>
     </div>
 
     <!-- Tampilan Desktop (Tabel) -->

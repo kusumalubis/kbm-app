@@ -78,6 +78,16 @@ html {
     display: none !important;
 }
 
+/* Hilangkan tombol bulat hijau / layout-menu-toggle di area sidebar (baik desktop maupun mobile) */
+.menu .app-brand .layout-menu-toggle,
+.layout-menu-expanded .menu .app-brand .layout-menu-toggle,
+.layout-menu .layout-menu-toggle {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
 .text-primary {
     color: #0d9488 !important;
 }

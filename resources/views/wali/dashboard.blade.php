@@ -76,9 +76,6 @@
                 </div>
 
                 <div class="d-grid gap-2">
-                    <a href="{{ route('wali.penderesan.index', ['generus_id' => $anak->id]) }}" class="btn btn-warning py-2 d-flex align-items-center justify-content-center fw-semibold shadow-sm">
-                        <i class="bx bx-book-reader me-2 fs-5"></i> Jurnal Penderesan Rumah
-                    </a>
                     <a href="{{ route('wali.detail', $anak->id) }}" class="btn btn-outline-primary py-2 d-flex align-items-center justify-content-center fw-semibold">
                         <i class="bx bx-show me-2 fs-5"></i> Rapor Monitoring Lengkap
                     </a>

@@ -9,9 +9,6 @@
         <a href="{{ route('guru.presensi.index') }}" class="btn btn-sm btn-secondary">
             <i class="bx bx-arrow-back me-1"></i> Kembali
         </a>
-        <a href="{{ route('guru.presensi.create', $paketKelas->id) }}" class="btn btn-sm btn-outline-primary ms-1">
-            <i class="bx bx-check-square me-1"></i> Input Presensi Kelas Ini
-        </a>
     </div>
     <span class="badge bg-label-info fs-6">
         <i class="bx bx-calendar me-1"></i> Periode {{ $paketKelas->tahun_ajaran }} ({{ $paketKelas->semester }})

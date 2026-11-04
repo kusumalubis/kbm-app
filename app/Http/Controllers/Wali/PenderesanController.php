@@ -41,10 +41,14 @@ class PenderesanController extends Controller
 
         $latestLogBacaan = null;
         $riwayatBacaan = collect();
+        $totalSimakan = 0;
+        $totalDideres = 0;
+        $totalBelumDideres = 0;
 
         if ($anakDipilih) {
             $anakDipilih->load([
                 'tingkatKelas',
+                'paketKelas',
                 'latestLogBacaan.tilawaty',
                 'latestLogBacaan.suratQuran',
                 'latestLogBacaan.penderesan',
@@ -56,13 +60,23 @@ class PenderesanController extends Controller
 
             $latestLogBacaan = $anakDipilih->latestLogBacaan;
             $riwayatBacaan = $anakDipilih->logBacaan;
+
+            $totalSimakan = $riwayatBacaan->count();
+            $totalDideres = $riwayatBacaan->filter(fn($log) => $log->penderesan && $log->penderesan->sudah_dideres)->count();
+            $totalBelumDideres = $totalSimakan - $totalDideres;
         }
+
+        $generus = $anakDipilih;
 
         return view('wali.penderesan.index', compact(
             'anakList',
             'anakDipilih',
+            'generus',
             'latestLogBacaan',
-            'riwayatBacaan'
+            'riwayatBacaan',
+            'totalSimakan',
+            'totalDideres',
+            'totalBelumDideres'
         ));
     }
 

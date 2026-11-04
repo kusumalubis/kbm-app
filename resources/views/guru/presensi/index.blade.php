@@ -127,18 +127,18 @@
                             @endif
                         </div>
 
-                        <div class="d-grid gap-2">
-                            <a href="{{ route('guru.presensi.create', $paket->id) }}" class="btn {{ $paket->sudah_presensi_hari_ini ? 'btn-outline-primary' : 'btn-primary' }} d-flex align-items-center justify-content-center py-2 fw-semibold">
-                                <i class="bx bx-check-square me-2 fs-5"></i> {{ $paket->sudah_presensi_hari_ini ? 'Edit Presensi Hari Ini' : 'Input Presensi Hari Ini' }}
+                        <div class="d-flex gap-2">
+                            <a href="{{ route('guru.presensi.create', $paket->id) }}"
+                            class="btn {{ $paket->sudah_presensi_hari_ini ? 'btn-outline-primary' : 'btn-primary' }} flex-fill d-flex align-items-center justify-content-center py-2 fw-semibold">
+                                <i class="bx bx-check-square me-1 fs-5"></i>
+                                {{ $paket->sudah_presensi_hari_ini ? 'Edit Presensi' : 'Input Presensi' }}
                             </a>
-                            <div class="d-flex gap-2">
-                                <a href="{{ route('guru.presensi.bacaan', $paket->id) }}" class="btn btn-info flex-fill d-flex align-items-center justify-content-center py-2 fw-semibold">
-                                    <i class="bx bx-book-reader me-1 fs-5"></i> Log Bacaan
-                                </a>
-                                <a href="{{ route('guru.presensi.rekap', $paket->id) }}" class="btn btn-outline-secondary d-flex align-items-center justify-content-center px-3 py-2" title="Rekapitulasi">
-                                    <i class="bx bx-bar-chart-alt-2 fs-5"></i>
-                                </a>
-                            </div>
+
+                            <a href="{{ route('guru.presensi.bacaan', $paket->id) }}"
+                            class="btn btn-info flex-fill d-flex align-items-center justify-content-center py-2 fw-semibold">
+                                <i class="bx bx-book-reader me-1 fs-5"></i>
+                                Log Bacaan
+                            </a>
                         </div>
                     </div>
                 @empty

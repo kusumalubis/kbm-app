@@ -26,10 +26,6 @@
                 </span>
             </span>
         </a>
-
-        <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto d-block d-xl-none ps-2">
-            <i class="bx bx-chevron-left bx-sm align-middle text-secondary"></i>
-        </a>
     </div>
 
     <div class="menu-inner-shadow"></div>

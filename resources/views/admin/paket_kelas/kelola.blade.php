@@ -102,9 +102,6 @@
                     <i class="bx bx-group fs-1 text-muted mb-2 d-block"></i>
                     <h5 class="text-muted mb-1">Belum Ada Generus di Paket Kelas Ini</h5>
                     <p class="text-muted small mb-3">Silakan beralih ke tab <strong>"Tambah Generus ke Kelas Ini"</strong> untuk memasukkan generus.</p>
-                    <button type="button" class="btn btn-primary btn-sm" onclick="document.querySelector('[data-bs-target=\'#tab-tambah-generus\']').click()">
-                        <i class="bx bx-user-plus me-1"></i> Buka Pilihan Generus
-                    </button>
                 </div>
             @else
                 <div class="table-responsive text-nowrap">
