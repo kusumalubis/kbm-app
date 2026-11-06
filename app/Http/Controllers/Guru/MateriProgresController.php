@@ -5,16 +5,58 @@ namespace App\Http\Controllers\Guru;
 use App\Http\Controllers\Controller;
 use App\Models\Generus;
 use App\Models\Materi;
+use App\Models\PaketKelas;
 use App\Models\ProgresGenerus;
 use App\Models\TingkatKelas;
 use Illuminate\Http\Request;
 
 class MateriProgresController extends Controller
 {
-    // Tampilkan daftar generus untuk dipilih
+    /**
+     * Tampilkan daftar Paket Kelas (persis seperti konsep /guru/presensi)
+     */
     public function index(Request $request)
     {
-        $query = Generus::with('tingkatKelas');
+        $query = PaketKelas::withCount('anggota')->with('guru');
+
+        // Jika bukan admin atau pengurus, hanya tampilkan paket kelas yang diampu guru tersebut
+        if (!auth()->user()->hasAnyRole(['admin', 'pengurus'])) {
+            $query->where('guru_id', auth()->id());
+        }
+
+        if ($request->filled('cari')) {
+            $cari = trim($request->cari);
+            $query->where(function ($q) use ($cari) {
+                $q->where('nama', 'LIKE', "%{$cari}%")
+                  ->orWhere('tipe', 'LIKE', "%{$cari}%")
+                  ->orWhere('tahun_ajaran', 'LIKE', "%{$cari}%");
+            });
+        }
+
+        $paketKelasList = $query->orderBy('nama')->get();
+
+        return view('guru.progres.index', compact('paketKelasList'));
+    }
+
+    /**
+     * Tampilkan daftar generus dalam suatu Paket Kelas untuk dipilih ceklis materinya
+     */
+    public function kelas(Request $request, PaketKelas $paketKelas)
+    {
+        // Otorisasi: guru hanya dapat mengakses paket kelas yang diampunya (kecuali admin/pengurus)
+        if (!auth()->user()->hasAnyRole(['admin', 'pengurus']) && $paketKelas->guru_id !== auth()->id()) {
+            abort(403, 'Anda tidak berhak mengakses data paket kelas ini.');
+        }
+
+        $paketKelas->load(['guru']);
+
+        $query = $paketKelas->anggota()
+            ->with([
+                'tingkatKelas.materi',
+                'progres',
+                'latestLogBacaan.tilawaty',
+                'latestLogBacaan.suratQuran'
+            ]);
 
         if ($request->filled('cari')) {
             $cari = trim($request->cari);
@@ -26,15 +68,38 @@ class MateriProgresController extends Controller
             });
         }
 
-        $generusList = $query->orderBy('nama_lengkap')->paginate(15);
+        $anggotaList = $query->orderBy('nama_lengkap')->get()->map(function ($santri) {
+            $tingkat = $santri->tingkatKelas;
+            $totalMateri = $tingkat ? $tingkat->materi->count() : 0;
+            $materiIds = $tingkat ? $tingkat->materi->pluck('id') : collect();
+            $lulusCount = $santri->progres->whereIn('materi_id', $materiIds)->where('is_lulus', true)->count();
+            $persen = $totalMateri > 0 ? round(($lulusCount / $totalMateri) * 100) : 0;
 
-        return view('guru.progres.index', compact('generusList'));
+            $santri->total_materi = $totalMateri;
+            $santri->lulus_materi = $lulusCount;
+            $santri->persen_materi = $persen;
+
+            return $santri;
+        });
+
+        return view('guru.progres.kelas', compact('paketKelas', 'anggotaList'));
     }
 
-    // Tampilkan daftar materi sesuai tingkat kelas generus + status kelulusannya (dengan riwayat semester yang pernah/sedang ditempuh)
+    /**
+     * Tampilkan daftar materi sesuai tingkat kelas generus + status kelulusannya
+     */
     public function show(Request $request, Generus $generus)
     {
-        $generus->load(['tingkatKelas', 'tingkatKelasAwal', 'progres.verifikator']);
+        $generus->load(['tingkatKelas', 'tingkatKelasAwal', 'progres.verifikator', 'paketKelas']);
+
+        // Dapatkan paket kelas asal (jika ada param from_paket atau relasi generus)
+        $fromPaketId = $request->get('from_paket');
+        $fromPaket = null;
+        if ($fromPaketId) {
+            $fromPaket = PaketKelas::find($fromPaketId);
+        } elseif ($generus->paketKelas->isNotEmpty()) {
+            $fromPaket = $generus->paketKelas->first();
+        }
 
         // Ambil daftar jenjang yang pernah dan sedang ditempuh generus saja
         $daftarTingkat = $generus->getRiwayatTingkatKelas();
@@ -86,11 +151,14 @@ class MateriProgresController extends Controller
             'totalMateri',
             'totalLulus',
             'persentase',
-            'riwayatJenjang'
+            'riwayatJenjang',
+            'fromPaket'
         ));
     }
 
-    // Toggle/Simpan status kelulusan materi generus
+    /**
+     * Toggle/Simpan status kelulusan materi generus
+     */
     public function updateStatus(Request $request, Generus $generus, Materi $materi)
     {
         $validated = $request->validate([
@@ -114,3 +182,4 @@ class MateriProgresController extends Controller
         return back()->with('success', 'Status materi "' . $materi->judul . '" berhasil diperbarui!');
     }
 }
+

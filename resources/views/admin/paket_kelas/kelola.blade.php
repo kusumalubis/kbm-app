@@ -20,9 +20,6 @@
                         <i class="bx {{ $paketKelas->sesi == 'Malam' ? 'bx-moon' : 'bx-sun' }} me-1"></i>Sesi {{ $paketKelas->sesi ?? 'Sore' }}
                     </span>
                     <span class="badge bg-label-info fs-6">{{ $paketKelas->tahun_ajaran }} (Semester {{ $paketKelas->semester }})</span>
-                    <button type="button" class="btn btn-xs btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalEditPaket">
-                        <i class="bx bx-edit-alt me-1"></i> Ubah Sesi / Info
-                    </button>
                 </div>
                 <h4 class="text-primary fw-bold mb-1">{{ $paketKelas->nama }}</h4>
                 <p class="text-muted mb-0">
@@ -31,35 +28,6 @@
                     <i class="bx bx-user-voice text-primary me-1"></i> Pengajar:
                     <strong class="text-dark">{{ $paketKelas->guru ? ($paketKelas->guru->nama_gelar ?? $paketKelas->guru->nama) : 'Belum Ditentukan' }}</strong>
                 </p>
-            </div>
-
-            <!-- Form Assign Guru Pengajar -->
-            <div class="col-lg-6">
-                <div class="p-3 bg-light rounded border">
-                    <form action="{{ route('admin.paket-kelas.assign-guru', $paketKelas->id) }}" method="POST">
-                        @csrf
-                        @method('PUT')
-                        <label class="form-label fw-bold mb-1 text-dark">
-                            <i class="bx bx-user-check text-primary me-1"></i> Tugaskan / Ubah Guru Pengajar
-                        </label>
-                        <div class="input-group">
-                            <select name="guru_id" class="form-select" required>
-                                <option value="">-- Pilih Guru / Ustadz --</option>
-                                @foreach($guruList as $guru)
-                                    <option value="{{ $guru->id }}" {{ $paketKelas->guru_id == $guru->id ? 'selected' : '' }}>
-                                        {{ $guru->nama_gelar ?? $guru->nama }}
-                                    </option>
-                                @endforeach
-                            </select>
-                            <button type="submit" class="btn btn-primary">
-                                <i class="bx bx-save me-1"></i> Simpan Pengajar
-                            </button>
-                        </div>
-                        <small class="text-muted d-block mt-1">
-                            Guru ini yang berhak menginput dan merekap presensi harian Paket Kelas ini.
-                        </small>
-                    </form>
-                </div>
             </div>
         </div>
     </div>
@@ -90,7 +58,7 @@
             <div class="d-flex justify-content-between align-items-center mb-3">
                 <div>
                     <h5 class="mb-0">Daftar Generus Anggota {{ $paketKelas->nama }}</h5>
-                    <small class="text-muted">Generus di bawah ini masuk dalam daftar absensi presensi paket kelas ini.</small>
+                    <small class="text-muted">Generus di bawah ini masuk dalam daftar hadir kelas ini.</small>
                 </div>
                 @if($anggotaList->isNotEmpty())
                     <span class="badge bg-label-success fs-6">{{ $anggotaList->count() }} Generus Terdaftar</span>
@@ -179,7 +147,7 @@
                 </div>
             @else
                 <!-- Filter & Pencarian Cepat di Tab Tambah -->
-                <div class="row g-2 mb-3 bg-light p-3 rounded border">
+                <div class="row g-2 mb-3 bg-lighter p-3 rounded border">
                     <div class="col-md-5">
                         <input type="text" id="searchCandidate" class="form-control" placeholder="Cari nama generus atau NISN...">
                     </div>

@@ -27,11 +27,6 @@
                             </p>
                         </div>
                     </div>
-                    <div class="d-flex align-items-center gap-2">
-                        <a href="{{ route('dashboard') }}" class="btn btn-sm btn-outline-light d-inline-flex align-items-center shadow-none">
-                            <i class="bx bx-arrow-back me-1"></i> Ke Dashboard
-                        </a>
-                    </div>
                 </div>
             </div>
         </div>
@@ -95,7 +90,7 @@
                                        class="nav-link py-1 px-3 text-nowrap rounded-pill d-inline-flex align-items-center {{ $isActive ? 'active bg-primary text-white fw-bold shadow-sm' : 'bg-light text-dark' }}"
                                        style="font-size: 0.85rem;">
                                         <i class="bx {{ $anak->jenis_kelamin == 'L' ? 'bx-male' : 'bx-female' }} me-1 {{ $isActive ? 'text-white' : ($anak->jenis_kelamin == 'L' ? 'text-info' : 'text-danger') }}"></i>
-                                        {{ $anak->nama_lengkap }}
+                                        {{ $anak->nama_panggilan }}
                                     </a>
                                 </li>
                             @endforeach
@@ -405,11 +400,13 @@
                                     Keutamaan Penderesan Rutin di Rumah
                                 </h6>
                                 <p class="mb-1 small font-arabic text-center my-2 fs-5" style="color: #78350f; line-height: 2;">
-                                    خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ
+                                    كُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِيَّتِهِ
                                 </p>
-                                <p class="mb-0 small fst-italic" style="color: #92400e;">
-                                    "Sebaik-baik kalian adalah orang yang belajar Al-Qur'an dan mengajarkannya." <strong>(HR. Bukhari no. 5027)</strong>.
-                                    Pendampingan rutin orang tua selama 10-15 menit setiap malam sangat efektif memantapkan makhraj, kelancaran, dan adab ananda terhadap kalamullah.
+                                <p class="mb-0 small fst-italic text-center" style="color: #92400e;">
+                                    "Setiap kalian adalah pemimpin, dan setiap kalian akan dimintai pertanggungjawaban atas yang dipimpinnya." <strong>(HR. Bukhari & Muslim)</strong>.
+                                </p>
+                                <p class="my-2 small fst-italic text-center" style="color: #92400e;">
+                                    Rumah adalah madrasah pertama bagi ananda. Pendampingan rutin orang tua cukup 10–15 menit setiap malam bukan sekadar melancarkan makhraj dan bacaan, melainkan wujud nyata amanah kita dalam membimbing generasi pencinta kalamullah.
                                 </p>
                             </div>
                         </div>

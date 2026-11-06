@@ -14,58 +14,29 @@ use Illuminate\Http\Request;
 class LogBacaanController extends Controller
 {
     /**
-     * Daftar seluruh generus beserta status bacaan & penderesan terakhir.
+     * Tampilkan daftar Paket Kelas untuk Simakan Bacaan (persis konsep /guru/presensi)
      */
     public function index(Request $request)
     {
-        $user = auth()->user();
+        $query = PaketKelas::withCount('anggota')->with('guru');
 
-        // Ambil paket kelas untuk filter
-        if ($user->hasRole('admin') || $user->hasRole('pengurus')) {
-            $paketKelasList = PaketKelas::where('is_aktif', true)->orderBy('nama')->get();
-        } else {
-            $paketKelasList = PaketKelas::where('guru_id', $user->id)
-                ->where('is_aktif', true)
-                ->orderBy('nama')
-                ->get();
+        // Jika bukan admin atau pengurus, hanya tampilkan paket kelas yang diampu guru tersebut
+        if (!auth()->user()->hasAnyRole(['admin', 'pengurus'])) {
+            $query->where('guru_id', auth()->id());
         }
 
-        $query = Generus::with([
-            'tingkatKelas',
-            'latestLogBacaan.tilawaty',
-            'latestLogBacaan.suratQuran',
-            'latestLogBacaan.penderesan',
-            'paketKelas',
-        ]);
-
-        // Filter Paket Kelas
-        if ($request->filled('paket_kelas_id')) {
-            $query->whereHas('paketKelas', function ($q) use ($request) {
-                $q->where('paket_kelas.id', $request->paket_kelas_id);
-            });
-        } elseif (!$user->hasRole('admin') && !$user->hasRole('pengurus')) {
-            // Guru default hanya melihat generus di paket kelasnya
-            $myPaketIds = $paketKelasList->pluck('id');
-            $query->whereHas('paketKelas', function ($q) use ($myPaketIds) {
-                $q->whereIn('paket_kelas.id', $myPaketIds);
-            });
-        }
-
-        // Filter Cari Nama/NISN (Case-Insensitive)
         if ($request->filled('cari')) {
             $cari = trim($request->cari);
-            $cariLower = '%' . mb_strtolower($cari, 'UTF-8') . '%';
-            $query->where(function ($q) use ($cariLower) {
-                $q->whereRaw('LOWER(nama_lengkap) LIKE ?', [$cariLower])
-                  ->orWhereRaw('LOWER(COALESCE(nama_panggilan, \'\')) LIKE ?', [$cariLower])
-                  ->orWhereRaw('LOWER(COALESCE(nisn, \'\')) LIKE ?', [$cariLower]);
+            $query->where(function ($q) use ($cari) {
+                $q->where('nama', 'LIKE', "%{$cari}%")
+                  ->orWhere('tipe', 'LIKE', "%{$cari}%")
+                  ->orWhere('tahun_ajaran', 'LIKE', "%{$cari}%");
             });
         }
 
-        $generusList = $query->orderBy('nama_lengkap')->paginate(15)->withQueryString();
-        $santriList = $generusList;
+        $paketKelasList = $query->orderBy('nama')->get();
 
-        return view('guru.bacaan.index', compact('generusList', 'santriList', 'paketKelasList'));
+        return view('guru.bacaan.index', compact('paketKelasList'));
     }
 
     /**
@@ -73,6 +44,11 @@ class LogBacaanController extends Controller
      */
     public function paket(Request $request, PaketKelas $paketKelas)
     {
+        // Otorisasi: guru hanya dapat mengakses paket kelas yang diampunya (kecuali admin/pengurus)
+        if (!auth()->user()->hasAnyRole(['admin', 'pengurus']) && $paketKelas->guru_id !== auth()->id()) {
+            abort(403, 'Anda tidak berhak mengakses data paket kelas ini.');
+        }
+
         $paketKelas->load(['guru']);
 
         $query = $paketKelas->anggota()

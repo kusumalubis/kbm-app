@@ -20,13 +20,13 @@ class PortalWaliController extends Controller
 
         // Jika admin, tampilkan seluruh generus agar admin dapat memantau portal orang tua
         if ($user->hasRole('admin')) {
-            $anakList = Generus::with(['tingkatKelas.materi', 'progres'])
+            $anakList = Generus::with(['tingkatKelas.materi', 'progres', 'paketKelas'])
                 ->orderBy('nama_lengkap')
                 ->get();
         } else {
             // Ambil semua anak yang terhubung ke akun wali ini
             $anakList = Generus::where('wali_id', $user->id)
-                ->with(['tingkatKelas.materi', 'progres'])
+                ->with(['tingkatKelas.materi', 'progres', 'paketKelas'])
                 ->get();
         }
 

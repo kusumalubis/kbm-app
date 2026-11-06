@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Katalog Silabus Kurikulum PPG')
+@section('title', 'Silabus Kurikulum PPG')
 
 @section('content')
 <div class="row">

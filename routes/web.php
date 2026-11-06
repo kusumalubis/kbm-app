@@ -59,11 +59,13 @@ Route::middleware('auth')->group(function () {
 
         // Route Checklist Materi
         Route::get('/progres', [MateriProgresController::class, 'index'])->name('progres.index');
+        Route::get('/progres/kelas/{paketKelas}', [MateriProgresController::class, 'kelas'])->name('progres.kelas');
         Route::get('/progres/{generus}', [MateriProgresController::class, 'show'])->name('progres.show');
         Route::put('/progres/{generus}/{materi}', [MateriProgresController::class, 'updateStatus'])->name('progres.update');
 
         // Route Simakan / Log Bacaan Generus (Tilawaty & Al-Qur'an)
         Route::get('/bacaan', [LogBacaanController::class, 'index'])->name('bacaan.index');
+        Route::get('/bacaan/kelas/{paketKelas}', [LogBacaanController::class, 'paket'])->name('bacaan.kelas');
         Route::get('/bacaan/{generus}', [LogBacaanController::class, 'show'])->name('bacaan.show');
         Route::post('/bacaan/{generus}', [LogBacaanController::class, 'store'])->name('bacaan.store');
         Route::delete('/bacaan/log/{logBacaan}', [LogBacaanController::class, 'destroy'])->name('bacaan.destroy');

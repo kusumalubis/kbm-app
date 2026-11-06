@@ -5,13 +5,13 @@
 @section('content')
 @php
     $backUrl = request('from_paket')
-        ? route('guru.presensi.bacaan', request('from_paket'))
+        ? route('guru.bacaan.kelas', request('from_paket'))
         : route('guru.bacaan.index');
 @endphp
 
 <!-- Tombol Kembali & Info -->
 <div class="mb-3 d-flex justify-content-between align-items-center">
-    <a href="{{ $backUrl }}" class="btn btn-sm btn-secondary">
+    <a href="{{ $backUrl }}" class="btn btn-sm btn-secondary d-inline-flex align-items-center">
         <i class="bx bx-arrow-back me-1"></i> Kembali
     </a>
 </div>

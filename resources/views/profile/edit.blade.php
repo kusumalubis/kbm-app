@@ -258,7 +258,7 @@
                 <!-- Footer Aksi Tombol -->
                 <div class="card-footer bg-light border-top p-3 p-md-4 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
                     <a href="{{ route('dashboard') }}" class="btn btn-outline-secondary w-100 w-sm-auto order-2 order-sm-1 py-2 px-3">
-                        <i class="bx bx-arrow-back me-1"></i> Kembali ke Dashboard
+                        <i class="bx bx-arrow-back me-1"></i> Kembali
                     </a>
                     <button type="submit" class="btn btn-primary btn-lg w-100 w-sm-auto order-1 order-sm-2 py-2 px-4 fw-bold shadow-sm d-flex align-items-center justify-content-center">
                         <i class="bx bx-save me-2 fs-5"></i> Simpan Profil

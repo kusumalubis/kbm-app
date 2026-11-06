@@ -6,13 +6,15 @@
 <!-- Tombol Navigasi -->
 <div class="mb-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
     <div>
-        <a href="{{ route('guru.presensi.index') }}" class="btn btn-sm btn-secondary">
+        <a href="{{ route('guru.bacaan.index') }}" class="btn btn-sm btn-secondary d-inline-flex align-items-center">
             <i class="bx bx-arrow-back me-1"></i> Kembali
         </a>
     </div>
-    <span class="badge bg-label-info fs-6">
-        <i class="bx bx-calendar me-1"></i> Periode {{ $paketKelas->tahun_ajaran }} ({{ $paketKelas->semester }})
-    </span>
+    <div class="d-flex gap-2 align-items-center">
+        <span class="badge bg-label-info fs-6">
+            <i class="bx bx-calendar me-1"></i> {{ $paketKelas->tahun_ajaran }} ({{ $paketKelas->semester }})
+        </span>
+    </div>
 </div>
 
 <!-- Header Info Paket Kelas -->
@@ -36,29 +38,6 @@
                     </div>
                 </div>
             </div>
-
-            <!-- Quick Selector Generus -->
-            <div class="col-md-5 col-12">
-                <div class="p-3 bg-light rounded border">
-                    <label class="form-label fw-bold mb-1 text-dark" for="quickSantriSelect">
-                        <i class="bx bx-user-check text-info me-1"></i> Pilih Generus untuk Disimak:
-                    </label>
-                    <div class="input-group">
-                        <select id="quickSantriSelect" class="form-select">
-                            <option value="">-- Pilih Generus --</option>
-                            @foreach($anggotaList as $santri)
-                                <option value="{{ $santri->id }}">
-                                    {{ $santri->nama_lengkap }} ({{ $santri->posisi_bacaan_aktif }})
-                                </option>
-                            @endforeach
-                        </select>
-                        <button type="button" class="btn btn-info" id="btnBukaSimakan">
-                            <i class="bx bx-edit me-1"></i> Simak
-                        </button>
-                    </div>
-                    <small class="text-muted d-block mt-1">Pilih generus untuk langsung membuka lembar input simakan.</small>
-                </div>
-            </div>
         </div>
     </div>
 </div>
@@ -74,10 +53,18 @@
 <div class="card">
     <div class="card-header d-flex flex-wrap justify-content-between align-items-center gap-2 border-bottom">
         <div>
-            <h5 class="card-title mb-0">Daftar Generus {{ $paketKelas->nama }}</h5>
+            <h5 class="card-title mb-0">Daftar Generus {{ $paketKelas->nama }} ({{ $anggotaList->count() }} Santri)</h5>
             <small class="text-muted">Pilih generus yang sedang maju membaca untuk dicatat hasil simakannya.</small>
         </div>
-        <span class="badge bg-label-secondary">{{ $anggotaList->count() }} Generus Terdaftar</span>
+        <form method="GET" action="{{ route('guru.bacaan.kelas', $paketKelas->id) }}" class="d-flex w-100 w-sm-auto">
+            <input type="text" name="cari" class="form-control form-control-sm me-2" placeholder="Cari nama santri/NISN..." value="{{ request('cari') }}">
+            <button type="submit" class="btn btn-sm btn-info text-nowrap">
+                <i class="bx bx-search me-1"></i> Cari
+            </button>
+            @if(request('cari'))
+                <a href="{{ route('guru.bacaan.kelas', $paketKelas->id) }}" class="btn btn-sm btn-outline-secondary ms-1">Reset</a>
+            @endif
+        </form>
     </div>
 
     <!-- Tampilan Desktop (Tabel) -->
@@ -211,7 +198,7 @@
                     <span class="badge bg-label-primary">{{ $santri->tingkatKelas?->nama ?? '-' }}</span>
                 </div>
 
-                <div class="p-2 bg-light rounded mb-3 small">
+                <div class="p-2 bg-lighter rounded mb-3 small">
                     <div class="d-flex justify-content-between align-items-center mb-1">
                         <span class="text-muted">Posisi Bacaan:</span>
                         @if($latest)

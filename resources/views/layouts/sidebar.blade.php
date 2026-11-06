@@ -94,7 +94,7 @@
         <li class="menu-item {{ request()->is('guru/presensi*') ? 'active' : '' }}">
             <a href="{{ route('guru.presensi.index') }}" class="menu-link">
                 <i class="menu-icon tf-icons bx bx-check-square"></i>
-                <div>Presensi Paket Kelas</div>
+                <div>Presensi</div>
             </a>
         </li>
         @endif
@@ -103,15 +103,7 @@
         <li class="menu-item {{ request()->is('laporan/presensi*') ? 'active' : '' }}">
             <a href="{{ route('laporan.presensi.index') }}" class="menu-link">
                 <i class="menu-icon tf-icons bx bx-bar-chart-alt-2"></i>
-                <div>Rekap Presensi Bulanan</div>
-            </a>
-        </li>
-
-        <!-- Silabus / Bank Materi -->
-        <li class="menu-item {{ request()->is('guru/materi*') ? 'active' : '' }}">
-            <a href="{{ route('guru.materi.index') }}" class="menu-link">
-                <i class="menu-icon tf-icons bx bx-collection"></i>
-                <div>Silabus Kurikulum</div>
+                <div>Rekap Presensi</div>
             </a>
         </li>
 
@@ -129,6 +121,14 @@
             <a href="{{ route('guru.bacaan.index') }}" class="menu-link">
                 <i class="menu-icon tf-icons bx bx-book-reader"></i>
                 <div>Simakan Bacaan</div>
+            </a>
+        </li>
+
+        <!-- Silabus / Bank Materi -->
+        <li class="menu-item {{ request()->is('guru/materi*') ? 'active' : '' }}">
+            <a href="{{ route('guru.materi.index') }}" class="menu-link">
+                <i class="menu-icon tf-icons bx bx-collection"></i>
+                <div>Silabus Kurikulum</div>
             </a>
         </li>
         @endif

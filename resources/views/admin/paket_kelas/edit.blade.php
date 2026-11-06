@@ -5,7 +5,7 @@
 @section('content')
 <div class="mb-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
     <a href="{{ route('admin.paket-kelas.index', ['tahun_ajaran' => $paketKelas->tahun_ajaran, 'semester' => $paketKelas->semester]) }}" class="btn btn-sm btn-secondary">
-        <i class="bx bx-arrow-back me-1"></i> Kembali ke Daftar Paket Kelas
+        <i class="bx bx-arrow-back me-1"></i> Kembali
     </a>
     <a href="{{ route('admin.paket-kelas.kelola', $paketKelas->id) }}" class="btn btn-sm btn-outline-primary">
         <i class="bx bx-user-plus me-1"></i> Atur Anggota Generus ({{ $paketKelas->anggota()->count() }})

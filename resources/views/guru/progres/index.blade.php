@@ -1,80 +1,151 @@
 @extends('layouts.app')
 
-@section('title', 'Ceklis Materi Generus')
+@section('title', 'Ceklis Capaian Materi - Pilih Paket Kelas')
 
 @section('content')
-<div class="card">
-    <div class="card-header d-flex flex-wrap justify-content-between align-items-center gap-2">
-        <h5 class="mb-0">Pilih Generus untuk Monitoring Capaian Materi</h5>
-        <form method="GET" action="{{ route('guru.progres.index') }}" class="d-flex w-100 w-sm-auto">
-            <input type="text" name="cari" class="form-control form-control-sm me-2" placeholder="Cari nama generus..." value="{{ request('cari') }}">
-            <button type="submit" class="btn btn-sm btn-primary text-nowrap">Cari</button>
-        </form>
-    </div>
+<div class="row">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div>
+                    <h5 class="mb-0 fw-bold text-dark">
+                        <i class="bx bx-book-open text-primary me-2"></i>Ceklis Capaian Materi Generus
+                    </h5>
+                    <small class="text-muted">Pilih Paket Kelas untuk memantau dan mengisi capaian silabus materi santri</small>
+                </div>
+            </div>
 
-    <!-- Tampilan Desktop (Tabel) -->
-    <div class="table-responsive text-nowrap d-none d-md-block">
-        <table class="table table-hover">
-            <thead>
-                <tr>
-                    <th>NISN</th>
-                    <th>Nama Generus</th>
-                    <th>Jenjang / Tingkat Kelas</th>
-                    <th>Aksi</th>
-                </tr>
-            </thead>
-            <tbody class="table-border-bottom-0">
-                @forelse($generusList as $g)
-                <tr>
-                    <td>{{ $g->nisn ?? '-' }}</td>
-                    <td><strong>{{ $g->nama_lengkap }}</strong></td>
-                    <td><span class="badge bg-label-info">{{ $g->tingkatKelas->nama }}</span></td>
-                    <td>
-                        <a href="{{ route('guru.progres.show', $g->id) }}" class="btn btn-sm btn-primary">
-                            <i class="bx bx-check-double me-1"></i> Buka Capaian
-                        </a>
-                    </td>
-                </tr>
-                @empty
-                <tr>
-                    <td colspan="4" class="text-center py-3">Belum ada data generus.</td>
-                </tr>
-                @endforelse
-            </tbody>
-        </table>
-    </div>
-
-    <!-- Tampilan Mobile (Kartu Generus) -->
-    <div class="d-block d-md-none p-3 pt-2">
-        @forelse($generusList as $g)
-            <div class="mobile-item-card shadow-sm mb-3">
-                <div class="d-flex align-items-center justify-content-between mb-2">
-                    <div class="d-flex align-items-center">
-                        <div class="avatar avatar-sm me-2">
-                            <span class="avatar-initial rounded-circle {{ $g->jenis_kelamin == 'L' ? 'bg-label-info' : 'bg-label-danger' }}">
-                                {{ strtoupper(substr($g->nama_lengkap, 0, 1)) }}
-                            </span>
-                        </div>
-                        <div>
-                            <strong class="text-dark d-block">{{ $g->nama_lengkap }}</strong>
-                            <small class="text-muted">NISN: {{ $g->nisn ?? '-' }}</small>
+            <!-- Filter Pencarian Paket Kelas -->
+            <div class="card-body pb-2 pt-0">
+                <form method="GET" action="{{ route('guru.progres.index') }}" class="row g-2 align-items-center">
+                    <div class="col-12 col-md-5">
+                        <div class="input-group input-group-merge">
+                            <span class="input-group-text"><i class="bx bx-search"></i></span>
+                            <input type="text" name="cari" class="form-control" placeholder="Cari nama kelas atau tipe paket..." value="{{ request('cari') }}">
                         </div>
                     </div>
-                    <span class="badge bg-label-primary">{{ $g->tingkatKelas->nama }}</span>
-                </div>
-                <a href="{{ route('guru.progres.show', $g->id) }}" class="btn btn-primary btn-sm w-100 py-2 d-flex align-items-center justify-content-center fw-semibold">
-                    <i class="bx bx-check-double me-1 fs-5"></i> Buka Capaian Materi
-                </a>
+                    <div class="col-12 col-md-auto d-flex gap-2">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="bx bx-filter-alt me-1"></i> Filter
+                        </button>
+                        @if(request('cari'))
+                            <a href="{{ route('guru.progres.index') }}" class="btn btn-outline-secondary">Reset</a>
+                        @endif
+                    </div>
+                </form>
             </div>
-        @empty
-            <div class="text-center py-4 text-muted">
-                <i class="bx bx-user-x fs-2 mb-2 d-block"></i>
-                Belum ada data generus ditemukan.
+
+            <!-- Tampilan Desktop (Tabel) -->
+            <div class="table-responsive text-nowrap d-none d-md-block">
+                <table class="table table-hover align-middle">
+                    <thead>
+                        <tr class="table-light">
+                            <th style="width: 50px;">No</th>
+                            <th>Nama Paket Kelas</th>
+                            <th>Tipe Paket</th>
+                            <th>Jadwal Rutin</th>
+                            <th>Guru Pengampu</th>
+                            <th>Jumlah Generus</th>
+                            <th class="text-center" style="width: 180px;">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody class="table-border-bottom-0">
+                        @forelse($paketKelasList as $index => $paket)
+                        <tr>
+                            <td>{{ $index + 1 }}</td>
+                            <td>
+                                <strong class="text-dark d-block fs-6">{{ $paket->nama }}</strong>
+                                <small class="text-muted">Periode {{ $paket->tahun_ajaran }} (Semester {{ $paket->semester }})</small>
+                            </td>
+                            <td>
+                                <span class="badge bg-label-info font-monospace">{{ $paket->tipe }}</span>
+                            </td>
+                            <td>
+                                @if($paket->sesi == 'Malam')
+                                    <span class="badge bg-label-dark"><i class="bx bx-moon me-1"></i>Malam</span>
+                                @elseif($paket->sesi == 'Sore')
+                                    <span class="badge bg-label-warning"><i class="bx bx-sun me-1"></i>Sore</span>
+                                @else
+                                    <span class="badge bg-label-info"><i class="bx bx-sun me-1"></i>Pagi</span>
+                                @endif
+                                <small class="d-block text-muted mt-1">{{ $paket->jam_belajar ?? 'Rutin' }}</small>
+                            </td>
+                            <td>
+                                <div class="d-flex align-items-center">
+                                    <i class="bx bx-user-circle me-1 text-primary fs-5"></i>
+                                    <span>{{ $paket->guru?->nama_gelar ?? $paket->guru?->nama ?? 'Belum Ditentukan' }}</span>
+                                </div>
+                            </td>
+                            <td>
+                                <span class="badge bg-label-success fs-7 px-2 py-1">
+                                    <i class="bx bx-group me-1"></i>{{ $paket->anggota_count }} Santri
+                                </span>
+                            </td>
+                            <td class="text-center">
+                                <a href="{{ route('guru.progres.kelas', $paket->id) }}" class="btn btn-sm btn-primary px-3 shadow-sm d-inline-flex align-items-center">
+                                    <i class="bx bx-book-open me-1"></i> Buka Capaian Santri
+                                </a>
+                            </td>
+                        </tr>
+                        @empty
+                        <tr>
+                            <td colspan="7" class="text-center py-5 text-muted">
+                                <i class="bx bx-folder-open fs-1 text-muted d-block mb-2"></i>
+                                <h6 class="mb-1">Belum Ada Paket Kelas Ditemukan</h6>
+                                <p class="small mb-0">Belum ada paket kelas yang ditugaskan kepada akun Anda atau data pencarian tidak cocok.</p>
+                            </td>
+                        </tr>
+                        @endforelse
+                    </tbody>
+                </table>
             </div>
-        @endforelse
-    </div>
-    <div class="card-footer py-2">
-        {{ $generusList->links() }}
+
+            <!-- Tampilan Mobile (Kartu Ramah Ponsel) -->
+            <div class="d-block d-md-none p-3 pt-1">
+                @forelse($paketKelasList as $index => $paket)
+                    <div class="card border shadow-sm mb-3">
+                        <div class="card-body p-3">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <div>
+                                    <h6 class="fw-bold mb-1 text-primary">{{ $paket->nama }}</h6>
+                                    <div class="small text-muted">Periode {{ $paket->tahun_ajaran }} ({{ $paket->semester }})</div>
+                                </div>
+                                <span class="badge bg-label-success">
+                                    <i class="bx bx-group me-1"></i>{{ $paket->anggota_count }} Santri
+                                </span>
+                            </div>
+
+                            <div class="d-flex flex-wrap align-items-center gap-1 mb-2">
+                                <span class="badge bg-label-info font-monospace">{{ $paket->tipe }}</span>
+                                @if($paket->sesi == 'Malam')
+                                    <span class="badge bg-label-dark"><i class="bx bx-moon me-1"></i>Sesi Malam</span>
+                                @elseif($paket->sesi == 'Sore')
+                                    <span class="badge bg-label-warning"><i class="bx bx-sun me-1"></i>Sesi Sore</span>
+                                @else
+                                    <span class="badge bg-label-info"><i class="bx bx-sun me-1"></i>Sesi Pagi</span>
+                                @endif
+                            </div>
+
+                            <div class="small text-muted mb-3 d-flex align-items-center">
+                                <i class="bx bx-user me-1 text-primary"></i>
+                                <span>Pengampu: <strong>{{ $paket->guru?->nama_gelar ?? $paket->guru?->nama ?? 'Belum Ditentukan' }}</strong></span>
+                            </div>
+
+                            <a href="{{ route('guru.progres.kelas', $paket->id) }}" class="btn btn-primary w-100 py-2 d-flex align-items-center justify-content-center fw-semibold shadow-xs">
+                                <i class="bx bx-book-open me-1 fs-5"></i>
+                                Buka Capaian Santri
+                            </a>
+                        </div>
+                    </div>
+                @empty
+                    <div class="text-center py-5 text-muted">
+                        <i class="bx bx-folder-open fs-1 text-muted d-block mb-2"></i>
+                        <h6 class="mb-1">Belum Ada Paket Kelas</h6>
+                        <p class="small mb-0">Belum ada paket kelas yang ditugaskan kepada akun Anda.</p>
+                    </div>
+                @endforelse
+            </div>
+        </div>
     </div>
 </div>
 @endsection

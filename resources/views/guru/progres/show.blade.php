@@ -4,9 +4,15 @@
 
 @section('content')
 <div class="mb-3 d-flex justify-content-between align-items-center">
-    <a href="{{ route('guru.progres.index') }}" class="btn btn-sm btn-secondary">
-        <i class="bx bx-arrow-back me-1"></i> Kembali
-    </a>
+    @if(request('from_paket') || !empty($fromPaket))
+        <a href="{{ route('guru.progres.kelas', request('from_paket') ?? $fromPaket->id) }}" class="btn btn-sm btn-secondary d-inline-flex align-items-center">
+            <i class="bx bx-arrow-back me-1"></i> Kembali
+        </a>
+    @else
+        <a href="{{ route('guru.progres.index') }}" class="btn btn-sm btn-secondary d-inline-flex align-items-center">
+            <i class="bx bx-arrow-back me-1"></i> Kembali
+        </a>
+    @endif
     <div>
         <a href="{{ route('guru.bacaan.show', $generus->id) }}" class="btn btn-sm btn-primary">
             <i class="bx bx-book-reader me-1"></i> Simakan Bacaan ({{ $generus->posisi_bacaan_aktif }})
@@ -39,6 +45,9 @@
             <div class="col-md-6 col-12">
                 <!-- Dropdown Pemilih Semester / Riwayat Jenjang -->
                 <form method="GET" action="{{ route('guru.progres.show', $generus->id) }}" class="row g-2 align-items-center justify-content-md-end">
+                    @if(request('from_paket') || !empty($fromPaket))
+                        <input type="hidden" name="from_paket" value="{{ request('from_paket') ?? $fromPaket->id }}">
+                    @endif
                     <div class="col-12 col-sm-auto">
                         <label class="form-label mb-0 fw-semibold text-secondary">
                             <i class="bx bx-book-reader me-1"></i> Pilih Semester / Jenjang:

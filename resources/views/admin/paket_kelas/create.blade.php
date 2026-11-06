@@ -5,7 +5,7 @@
 @section('content')
 <div class="mb-3 d-flex justify-content-between align-items-center">
     <a href="{{ route('admin.paket-kelas.index') }}" class="btn btn-sm btn-secondary">
-        <i class="bx bx-arrow-back me-1"></i> Kembali ke Daftar Paket Kelas
+        <i class="bx bx-arrow-back me-1"></i> Kembali
     </a>
 </div>
 

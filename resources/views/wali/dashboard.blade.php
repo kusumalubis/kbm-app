@@ -36,8 +36,8 @@
         <div class="card h-100 shadow-sm border-0">
             <div class="card-body p-4">
                 <div class="d-flex justify-content-between align-items-center mb-3">
-                    <span class="badge bg-label-info fw-semibold">{{ $anak->tingkatKelas?->nama ?? 'Generus' }}</span>
-                    <span class="badge bg-label-secondary font-monospace">NISN: {{ $anak->nisn ?? '-' }}</span>
+                    <span class="badge bg-label-info font-monospace">PAKET: {{ $anak->paketKelas->first()?->nama ?? '-' }}</span>
+                    <span class="badge bg-label-secondary fw-semibold">{{ $anak->tingkatKelas?->nama ?? 'Generus' }}</span>
                 </div>
 
                 <div class="d-flex align-items-center mb-3">

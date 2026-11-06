@@ -74,12 +74,6 @@
                                     <a href="{{ route('guru.presensi.create', $paket->id) }}" class="btn btn-sm {{ $paket->sudah_presensi_hari_ini ? 'btn-outline-primary' : 'btn-primary' }}">
                                         <i class="bx bx-check-square me-1"></i> {{ $paket->sudah_presensi_hari_ini ? 'Edit Presensi' : 'Input Presensi' }}
                                     </a>
-                                    <a href="{{ route('guru.presensi.bacaan', $paket->id) }}" class="btn btn-sm btn-info">
-                                        <i class="bx bx-book-reader me-1"></i> Log Bacaan
-                                    </a>
-                                    <a href="{{ route('guru.presensi.rekap', $paket->id) }}" class="btn btn-sm btn-outline-info">
-                                        <i class="bx bx-bar-chart-alt-2 me-1"></i> Rekap
-                                    </a>
                                 </div>
                             </td>
                         </tr>
@@ -127,7 +121,7 @@
                             @endif
                         </div>
 
-                        <div class="d-flex gap-2">
+                        <div class="d-flex gap-2 mb-2">
                             <a href="{{ route('guru.presensi.create', $paket->id) }}"
                             class="btn {{ $paket->sudah_presensi_hari_ini ? 'btn-outline-primary' : 'btn-primary' }} flex-fill d-flex align-items-center justify-content-center py-2 fw-semibold">
                                 <i class="bx bx-check-square me-1 fs-5"></i>
@@ -138,6 +132,14 @@
                             class="btn btn-info flex-fill d-flex align-items-center justify-content-center py-2 fw-semibold">
                                 <i class="bx bx-book-reader me-1 fs-5"></i>
                                 Log Bacaan
+                            </a>
+                        </div>
+
+                        <div class="d-flex gap-2">
+                            <a href="{{ route('guru.progres.kelas', $paket->id) }}"
+                            class="btn btn-outline-success flex-fill d-flex align-items-center justify-content-center py-2 fw-semibold">
+                                <i class="bx bx-book-open me-1 fs-5"></i>
+                                Ceklis Materi
                             </a>
                         </div>
                     </div>
