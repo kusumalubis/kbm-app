@@ -6,10 +6,10 @@
     <title>Login - KBM Sarsel</title>
 
     <!-- Favicon & Touch Icon -->
-    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}" />
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('assets/img/favicon/favicon-32x32.png') }}" />
-    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('assets/img/favicon/favicon-16x16.png') }}" />
-    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('assets/img/favicon/apple-touch-icon.png') }}" />
+    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico?v=2') }}" />
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('assets/img/favicon/favicon-32x32.png?v=2') }}" />
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('assets/img/favicon/favicon-16x16.png?v=2') }}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('assets/img/favicon/apple-touch-icon.png?v=2') }}" />
 
     <!-- Fonts & Boxicons -->
     <link rel="stylesheet" href="{{ asset('assets/vendor/fonts/boxicons.css') }}" />
@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="{{ asset('assets/vendor/css/core.css') }}" class="template-customizer-core-css" />
     <link rel="stylesheet" href="{{ asset('assets/vendor/css/theme-default.css') }}" class="template-customizer-theme-css" />
     <link rel="stylesheet" href="{{ asset('assets/css/demo.css') }}" />
-    <link rel="stylesheet" href="{{ asset('assets/css/theme-teal.css?v=2.1') }}" />
+    <link rel="stylesheet" href="{{ asset('assets/css/theme-teal.css?v=2.3') }}" />
     <link rel="stylesheet" href="{{ asset('assets/vendor/css/pages/page-auth.css') }}" />
 </head>
 
@@ -31,7 +31,7 @@
                         <!-- Logo & Judul Brand -->
                         <div class="text-center mb-4">
                             <div class="d-inline-flex align-items-center justify-content-center p-2 mb-2 rounded-3" style="background: rgba(13, 148, 136, 0.05); border: 1px solid rgba(13, 148, 136, 0.15);">
-                                <img src="{{ asset('assets/img/logo-kbm.png') }}" alt="Logo KBM Sarakan Selatan" style="width: 82px; height: 82px; object-fit: contain;">
+                                <img src="{{ asset('assets/img/logo-kbm.png?v=2') }}" alt="Logo KBM Sarakan Selatan" style="width: 82px; height: 82px; object-fit: contain;">
                             </div>
                             <h4 class="fw-bolder mb-1" style="letter-spacing: -0.3px;">
                                 <span style="color: #d97706;">KBM</span> <span style="color: #0d9488;">Sarakan Selatan</span>

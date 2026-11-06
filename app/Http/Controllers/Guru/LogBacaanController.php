@@ -235,6 +235,11 @@ class LogBacaanController extends Controller
      */
     public function destroy(LogBacaan $logBacaan)
     {
+        // Pastikan hanya guru pembuat log, admin, atau pengurus yang berhak menghapus
+        if (!auth()->user()->hasAnyRole(['admin', 'pengurus']) && $logBacaan->guru_id !== auth()->id()) {
+            abort(403, 'Anda hanya berhak menghapus catatan simakan yang Anda input sendiri.');
+        }
+
         $generusId = $logBacaan->generus_id;
         $logBacaan->delete();
 

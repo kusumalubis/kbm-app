@@ -11,7 +11,18 @@ class User extends Authenticatable
 {
     use Notifiable, HasRoles;
 
-    protected $guarded = ['id'];
+    protected $fillable = [
+        'nama',
+        'nama_panggilan',
+        'email',
+        'jenis_kelamin',
+        'password',
+    ];
+
+    protected $hidden = [
+        'password',
+        'remember_token',
+    ];
 
     // Menghasilkan kata sapaan: Ustadz, Ustadzah, Bapak, atau Ibu
     protected function sapaan(): Attribute

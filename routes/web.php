@@ -22,7 +22,7 @@ use Illuminate\Support\Facades\Route;
 // --- GUEST ROUTE (Hanya bisa diakses jika belum login) ---
 Route::middleware('guest')->group(function () {
     Route::get('/login', [AuthController::class, 'showLoginForm'])->name('login');
-    Route::post('/login', [AuthController::class, 'login']);
+    Route::post('/login', [AuthController::class, 'login'])->middleware('throttle:5,1');
 });
 
 // --- AUTHENTICATED ROUTE (Wajib Login) ---

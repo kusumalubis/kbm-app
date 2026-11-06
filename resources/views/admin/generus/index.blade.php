@@ -111,7 +111,7 @@
             <div class="col-md-3">
                 <label class="form-label fw-bold">Jenjang Tingkat Kelas</label>
                 <select name="tingkat_kelas_id" class="form-select">
-                    <option value="">-- Semua Tingkat Kelas --</option>
+                    <option value="">Semua</option>
                     @foreach($tingkatKelasList as $kelas)
                         <option value="{{ $kelas->id }}" {{ request('tingkat_kelas_id') == $kelas->id ? 'selected' : '' }}>
                             {{ $kelas->nama }} ({{ $kelas->kategori }})
@@ -287,7 +287,7 @@
                     @endif
                 </div>
 
-                <div class="p-2 bg-light rounded small mb-2">
+                <div class="p-2 bg-lighter rounded small mb-2">
                     <div class="d-flex justify-content-between mb-1">
                         <span class="text-muted">Jenjang:</span>
                         <span class="badge bg-label-primary">{{ $item->tingkatKelas?->nama ?? '-' }}</span>

@@ -33,6 +33,13 @@ html {
     --bs-warning-bg-subtle: #fef3c7 !important;
     --bs-warning-border-subtle: #fde68a !important;
 
+    /* 3. Emerald Success Variables (#07C78C) */
+    --bs-success: #07C78C !important;
+    --bs-success-rgb: 7, 199, 140 !important;
+    --bs-success-text-emphasis: #046c4e !important;
+    --bs-success-bg-subtle: #e6faf3 !important;
+    --bs-success-border-subtle: #8be6ca !important;
+
     /* Sneat Menu Overrides */
     --bs-menu-active-bg: #e6fffa !important;
     --bs-menu-active-color: #0d9488 !important;
@@ -95,6 +102,10 @@ html {
 .text-warning,
 .text-sand {
     color: #d97706 !important;
+}
+
+.text-success {
+    color: #07C78C !important;
 }
 
 a {
@@ -172,6 +183,40 @@ a:hover {
     box-shadow: 0 0.125rem 0.25rem 0 rgba(217, 119, 6, 0.35) !important;
 }
 
+/* Tombol Success (#07C78C) */
+.btn-success {
+    background-color: #07C78C !important;
+    border-color: #07C78C !important;
+    color: #ffffff !important;
+    box-shadow: 0 0.125rem 0.25rem 0 rgba(7, 199, 140, 0.4) !important;
+}
+.btn-success:hover,
+.btn-success:focus,
+.btn-success:active,
+.btn-success.active,
+.show > .btn-success.dropdown-toggle {
+    background-color: #06a877 !important;
+    border-color: #06a877 !important;
+    color: #ffffff !important;
+    box-shadow: 0 0.25rem 0.5rem 0 rgba(7, 199, 140, 0.45) !important;
+}
+
+.btn-outline-success {
+    color: #07C78C !important;
+    border-color: #07C78C !important;
+}
+.btn-outline-success:hover,
+.btn-outline-success:focus,
+.btn-outline-success:active,
+.btn-outline-success.active,
+.show > .btn-outline-success.dropdown-toggle,
+.btn-check:checked + .btn-outline-success {
+    background-color: #07C78C !important;
+    border-color: #07C78C !important;
+    color: #ffffff !important;
+    box-shadow: 0 0.125rem 0.25rem 0 rgba(7, 199, 140, 0.35) !important;
+}
+
 /* ================== BADGES & LABELS ================== */
 .bg-primary {
     background-color: #0d9488 !important;
@@ -220,6 +265,31 @@ a:hover {
     background-color: #fef3c7 !important;
     color: #92400e !important;
     border: 1px solid #fde68a !important;
+    font-weight: 600;
+}
+
+/* Emerald Success Badges (#07C78C) */
+.bg-success {
+    background-color: #07C78C !important;
+    color: #ffffff !important;
+}
+
+.bg-label-success {
+    background-color: #e6faf3 !important;
+    color: #046c4e !important;
+    border: 1px solid rgba(7, 199, 140, 0.25) !important;
+}
+
+.badge.bg-success {
+    background-color: #07C78C !important;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+.badge.bg-label-success {
+    background-color: #e6faf3 !important;
+    color: #046c4e !important;
+    border: 1px solid rgba(7, 199, 140, 0.25) !important;
     font-weight: 600;
 }
 
@@ -334,9 +404,23 @@ a:hover {
     color: #ffffff !important;
 }
 
+.avatar-initial.bg-label-success {
+    background-color: #e6faf3 !important;
+    color: #046c4e !important;
+}
+
+.avatar-initial.bg-success {
+    background-color: #07C78C !important;
+    color: #ffffff !important;
+}
+
 /* ================== PROGRESS BARS & ALERTS ================== */
 .progress-bar {
     background-color: #0d9488;
+}
+
+.progress-bar.bg-success {
+    background-color: #07C78C !important;
 }
 
 .alert-warning {
@@ -345,9 +429,23 @@ a:hover {
     color: #92400e !important;
 }
 
+.alert-success {
+    background-color: #e6faf3 !important;
+    border-color: #8be6ca !important;
+    color: #046c4e !important;
+}
+
+.alert-success .alert-link {
+    color: #034f39 !important;
+}
+
 /* ================== DUA NADA (TEAL & WARM SAND) CARDS ================== */
 .border-primary {
     border-color: #0d9488 !important;
+}
+
+.border-success {
+    border-color: #07C78C !important;
 }
 
 .border-warning,

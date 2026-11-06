@@ -17,7 +17,7 @@
     <div class="app-brand demo py-2 px-3 mb-2" style="height: auto; min-height: 68px;">
         <a href="{{ url('/') }}" class="app-brand-link d-flex align-items-center text-decoration-none py-1">
             <span class="app-brand-logo demo flex-shrink-0 d-flex align-items-center">
-                <img src="{{ asset('assets/img/logo-kbm-sm.png') }}" alt="Logo KBM Sarsel" style="height: 40px; width: 40px; object-fit: contain;">
+                <img src="{{ asset('assets/img/logo-kbm-sm.png?v=2') }}" alt="Logo KBM Sarsel" style="height: 40px; width: 40px; object-fit: contain;">
             </span>
             <span class="app-brand-text demo menu-text ms-2 ps-1">
                 <span class="d-flex flex-column justify-content-center" style="line-height: 1;">

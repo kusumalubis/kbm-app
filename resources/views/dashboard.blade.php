@@ -85,8 +85,8 @@
                     @endif
 
                     <div class="card-body p-3 p-md-4 text-center d-flex flex-column align-items-center justify-content-center">
-                        <div class="avatar avatar-md mx-auto mb-2 bg-label-primary rounded-circle d-flex align-items-center justify-content-center">
-                            <i class="bx bx-book-reader fs-3 text-primary"></i>
+                        <div class="avatar avatar-md mx-auto mb-2 bg-label-warning rounded-circle d-flex align-items-center justify-content-center">
+                            <i class="bx bx-book-reader fs-3 text-label-warning"></i>
                         </div>
                         <h6 class="fw-bold mb-1 text-dark">Penderesan Rumah</h6>
                         <small class="text-muted d-none d-sm-block">Konfirmasi nderes harian</small>

@@ -8,7 +8,7 @@
     <!-- Mobile Brand Header (Visible only on mobile/tablet) -->
     <div class="d-flex align-items-center d-xl-none me-auto">
         <a href="{{ url('/') }}" class="d-flex align-items-center text-decoration-none">
-            <img src="{{ asset('assets/img/logo-kbm-sm.png') }}" alt="Logo KBM Sarsel" style="height: 32px; width: 32px; object-fit: contain;" class="me-2">
+            <img src="{{ asset('assets/img/logo-kbm-sm.png?v=2') }}" alt="Logo KBM Sarsel" style="height: 32px; width: 32px; object-fit: contain;" class="me-2">
         </a>
     </div>
 

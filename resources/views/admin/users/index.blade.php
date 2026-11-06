@@ -381,7 +381,7 @@
             </div>
 
             @if($user->nama_panggilan || $user->anak_count > 0 || $user->paket_kelas_diampu_count > 0)
-            <div class="p-2 rounded bg-light small mb-3">
+            <div class="p-2 rounded bg-lighter small mb-3">
                 @if($user->nama_panggilan)
                     <div><span class="text-muted">Panggilan:</span> <strong>{{ $user->nama_panggilan }}</strong></div>
                 @endif

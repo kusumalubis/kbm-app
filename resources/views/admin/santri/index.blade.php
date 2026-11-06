@@ -246,7 +246,7 @@
                     @endif
                 </div>
 
-                <div class="p-2 bg-light rounded small mb-2">
+                <div class="p-2 bg-lighter rounded small mb-2">
                     <div class="d-flex justify-content-between mb-1">
                         <span class="text-muted">Jenjang:</span>
                         <span class="badge bg-label-primary">{{ $item->tingkatKelas?->nama ?? '-' }}</span>
