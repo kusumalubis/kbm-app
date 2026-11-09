@@ -37,175 +37,22 @@
 <div class="nav-align-top mb-4">
     <ul class="nav nav-tabs nav-tabs-mobile-scroll" role="tablist">
         <li class="nav-item">
-            <button type="button" class="nav-link px-3" role="tab" data-bs-toggle="tab" data-bs-target="#tab-kehadiran">
+            <button type="button" class="nav-link active px-3" role="tab" data-bs-toggle="tab" data-bs-target="#tab-kehadiran">
                 <i class="tf-icons bx bx-calendar-check me-1"></i> Riwayat Presensi
             </button>
         </li>
         <li class="nav-item">
-            <button type="button" class="nav-link active px-3" role="tab" data-bs-toggle="tab" data-bs-target="#tab-materi">
+            <button type="button" class="nav-link px-3" role="tab" data-bs-toggle="tab" data-bs-target="#tab-materi">
                 <i class="tf-icons bx bx-book-bookmark me-1"></i> Capaian Materi
             </button>
         </li>
     </ul>
 
     <div class="tab-content">
-        <!-- Tab 1: Capaian Materi -->
-        <div class="tab-pane fade show active" id="tab-materi" role="tabpanel">
-            <!-- Bar Pemilih Semester / Riwayat Jenjang Materi -->
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 p-3 bg-light rounded border mb-3">
-                <div>
-                    <span class="fw-bold text-dark d-block">
-                        <i class="bx bx-book-bookmark text-primary me-1"></i> Target Jenjang: {{ $tingkatKelasDipilih->nama }}
-                    </span>
-                    <small class="text-muted">
-                        @if($tingkatKelasDipilih->id == $generus->tingkat_kelas_id)
-                            <span class="badge bg-label-success">Semester Aktif</span>
-                        @else
-                            <span class="badge bg-label-warning"><i class="bx bx-history me-1"></i>Riwayat Semester Sebelumnya</span>
-                        @endif
-                        &bull; Lulus <strong>{{ $totalLulus }}</strong> dari <strong>{{ $totalMateri }}</strong> target materi ({{ $persentaseMateri }}%)
-                    </small>
-                </div>
-                <div>
-                    <form method="GET" action="{{ route('wali.detail', $generus->id) }}" class="d-flex align-items-center gap-2">
-                        @if(request('bulan'))
-                            <input type="hidden" name="bulan" value="{{ request('bulan') }}">
-                        @endif
-                        <label class="form-label mb-0 small fw-semibold text-secondary text-nowrap">Pilih Semester:</label>
-                        <select name="tingkat_kelas_id" class="form-select form-select-sm" onchange="this.form.submit()" style="min-width: 220px;">
-                            @foreach($riwayatJenjang as $rj)
-                                <option value="{{ $rj->id }}" {{ $tingkatKelasDipilih->id == $rj->id ? 'selected' : '' }}>
-                                    {{ $rj->nama }}
-                                    @if($rj->is_aktif)
-                                        (Aktif)
-                                    @elseif($rj->persen >= 100)
-                                        (Lulus 100%)
-                                    @elseif($rj->lulus > 0)
-                                        ({{ $rj->persen }}%)
-                                    @endif
-                                </option>
-                            @endforeach
-                        </select>
-                    </form>
-                </div>
-            </div>
-
-            @if($tingkatKelasDipilih->id != $generus->tingkat_kelas_id)
-            <div class="alert alert-warning py-2 px-3 mb-3 d-flex align-items-center" role="alert">
-                <i class="bx bx-info-circle fs-5 me-2"></i>
-                <small>
-                    Anda sedang melihat <strong>Arsip Riwayat Capaian Semester Lalu ({{ $tingkatKelasDipilih->nama }})</strong>.
-                    Seluruh pencapaian kelulusan generus pada semester ini tetap tersimpan utuh.
-                </small>
-            </div>
-            @endif
-
-            <!-- Tampilan Desktop (Tabel) -->
-            <div class="table-responsive d-none d-md-block">
-                <table class="table table-hover align-middle">
-                    <thead class="table-light">
-                        <tr>
-                            <th style="width: 5%">No</th>
-                            <th style="width: 15%">Pilar</th>
-                            <th style="width: 45%">Materi / Target Capaian</th>
-                            <th style="width: 15%">Status</th>
-                            <th style="width: 20%">Tanggal Lulus</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        @forelse($materiList as $index => $materi)
-                        @php
-                            $prog = $progresMap[$materi->id] ?? null;
-                            $isLulus = $prog ? $prog->is_lulus : false;
-                        @endphp
-                        <tr>
-                            <td>{{ $index + 1 }}</td>
-                            <td><span class="badge bg-label-info">{{ str_replace('_', ' ', $materi->pilar) }}</span></td>
-                            <td>
-                                <strong>{{ $materi->judul }}</strong>
-                                <br><small class="text-muted">{{ $materi->deskripsi }}</small>
-                                @if($materi->teks_arab)
-                                    <div class="mt-2 p-2 bg-light rounded text-end" dir="rtl" style="font-family: 'Amiri', serif; font-size: 1.1rem;">
-                                        {!! nl2br(e($materi->teks_arab)) !!}
-                                    </div>
-                                @endif
-                            </td>
-                            <td>
-                                @if($isLulus)
-                                    <span class="badge bg-success"><i class="bx bx-check me-1"></i> Lulus</span>
-                                @else
-                                    <span class="badge bg-secondary">Belum Lulus</span>
-                                @endif
-                            </td>
-                            <td>
-                                @if($isLulus && $prog->tgl_lulus)
-                                    <small class="text-muted">{{ \Carbon\Carbon::parse($prog->tgl_lulus)->translatedFormat('d M Y') }}</small>
-                                    <br><small class="text-muted" style="font-size: 0.75rem;">Oleh: {{ $prog->verifikator?->nama_gelar ?? 'Ustadz' }}</small>
-                                @else
-                                    -
-                                @endif
-                            </td>
-                        </tr>
-                        @empty
-                        <tr>
-                            <td colspan="5" class="text-center py-4 text-muted">Belum ada materi silabus untuk jenjang ini.</td>
-                        </tr>
-                        @endforelse
-                    </tbody>
-                </table>
-            </div>
-
-            <!-- Tampilan Mobile (Kartu Capaian Materi) -->
-            <div class="d-block d-md-none">
-                @forelse($materiList as $index => $materi)
-                    @php
-                        $prog = $progresMap[$materi->id] ?? null;
-                        $isLulus = $prog ? $prog->is_lulus : false;
-                    @endphp
-                    <div class="mobile-item-card shadow-sm mb-3">
-                        <div class="d-flex justify-content-between align-items-center mb-2">
-                            <span class="badge bg-label-info">{{ str_replace('_', ' ', $materi->pilar) }}</span>
-                            @if($isLulus)
-                                <span class="badge bg-success"><i class="bx bx-check me-1"></i>Lulus</span>
-                            @else
-                                <span class="badge bg-secondary">Belum Lulus</span>
-                            @endif
-                        </div>
-
-                        <h6 class="fw-bold mb-1 text-dark">{{ $index + 1 }}. {{ $materi->judul }}</h6>
-
-                        @if($materi->teks_arab)
-                            <div class="arabic-text-preview text-wrap my-2" style="font-size: 1.15rem; max-height: 120px; overflow-y: auto;">
-                                {!! nl2br(e($materi->teks_arab)) !!}
-                            </div>
-                        @endif
-
-                        @if($materi->deskripsi)
-                            <small class="text-muted d-block mb-2">{{ $materi->deskripsi }}</small>
-                        @endif
-
-                        @if($isLulus && $prog->tgl_lulus)
-                            <div class="p-2 bg-light rounded small text-muted">
-                                Tanggal Lulus: <strong class="text-dark">{{ \Carbon\Carbon::parse($prog->tgl_lulus)->translatedFormat('d M Y') }}</strong>
-                                @if($prog->verifikator)
-                                    &bull; Oleh: <em>{{ $prog->verifikator->nama_gelar ?? 'Ustadz' }}</em>
-                                @endif
-                            </div>
-                        @endif
-                    </div>
-                @empty
-                    <div class="text-center py-4 text-muted">
-                        <i class="bx bx-book-open fs-2 mb-2 d-block"></i>
-                        Belum ada materi silabus untuk jenjang ini.
-                    </div>
-                @endforelse
-            </div>
-        </div>
-
-        <!-- Tab 2: Riwayat Presensi -->
-        <div class="tab-pane fade" id="tab-kehadiran" role="tabpanel">
+        <!-- Tab 1: Riwayat Presensi -->
+        <div class="tab-pane fade show active" id="tab-kehadiran" role="tabpanel">
             <!-- Filter Pemilihan Bulan -->
-            <div class="card mb-4 bg-light border shadow-none">
+            <div class="card mb-4 bg-lighter border shadow-none">
                 <div class="card-body py-3">
                     <form action="{{ route('wali.detail', $generus->id) }}" method="GET" class="row g-2 align-items-center" id="formFilterBulan">
                         <input type="hidden" name="tab" value="kehadiran">
@@ -389,6 +236,158 @@
                 {{ $historiKehadiran->links() }}
             </div>
             @endif
+        </div>
+        <!-- Tab 2: Capaian Materi -->
+        <div class="tab-pane fade" id="tab-materi" role="tabpanel">
+            <!-- Bar Pemilih Semester / Riwayat Jenjang Materi -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 p-3 bg-lighter rounded border mb-3">
+                <div>
+                    <span class="fw-bold text-dark d-block">
+                        <i class="bx bx-book-bookmark text-primary me-1"></i> Target Jenjang: {{ $tingkatKelasDipilih->nama }}
+                    </span>
+                    <small class="text-muted">
+                        @if($tingkatKelasDipilih->id == $generus->tingkat_kelas_id)
+                            <span class="badge bg-label-success">Semester Aktif</span>
+                        @else
+                            <span class="badge bg-label-warning"><i class="bx bx-history me-1"></i>Riwayat Semester Sebelumnya</span>
+                        @endif
+                        &bull; Lulus <strong>{{ $totalLulus }}</strong> dari <strong>{{ $totalMateri }}</strong> target materi ({{ $persentaseMateri }}%)
+                    </small>
+                </div>
+                <div>
+                    <form method="GET" action="{{ route('wali.detail', $generus->id) }}" class="d-flex align-items-center gap-2">
+                        @if(request('bulan'))
+                            <input type="hidden" name="bulan" value="{{ request('bulan') }}">
+                        @endif
+                        <label class="form-label mb-0 small fw-semibold text-secondary text-nowrap">Pilih Semester:</label>
+                        <select name="tingkat_kelas_id" class="form-select form-select-sm" onchange="this.form.submit()" style="min-width: 220px;">
+                            @foreach($riwayatJenjang as $rj)
+                                <option value="{{ $rj->id }}" {{ $tingkatKelasDipilih->id == $rj->id ? 'selected' : '' }}>
+                                    {{ $rj->nama }}
+                                    @if($rj->is_aktif)
+                                        (Aktif)
+                                    @elseif($rj->persen >= 100)
+                                        (Lulus 100%)
+                                    @elseif($rj->lulus > 0)
+                                        ({{ $rj->persen }}%)
+                                    @endif
+                                </option>
+                            @endforeach
+                        </select>
+                    </form>
+                </div>
+            </div>
+
+            @if($tingkatKelasDipilih->id != $generus->tingkat_kelas_id)
+            <div class="alert alert-warning py-2 px-3 mb-3 d-flex align-items-center" role="alert">
+                <i class="bx bx-info-circle fs-5 me-2"></i>
+                <small>
+                    Anda sedang melihat <strong>Arsip Riwayat Capaian Semester Lalu ({{ $tingkatKelasDipilih->nama }})</strong>.
+                    Seluruh pencapaian kelulusan generus pada semester ini tetap tersimpan utuh.
+                </small>
+            </div>
+            @endif
+
+            <!-- Tampilan Desktop (Tabel) -->
+            <div class="table-responsive d-none d-md-block">
+                <table class="table table-hover align-middle">
+                    <thead class="table-light">
+                        <tr>
+                            <th style="width: 5%">No</th>
+                            <th style="width: 15%">Pilar</th>
+                            <th style="width: 45%">Materi / Target Capaian</th>
+                            <th style="width: 15%">Status</th>
+                            <th style="width: 20%">Tanggal Lulus</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @forelse($materiList as $index => $materi)
+                        @php
+                            $prog = $progresMap[$materi->id] ?? null;
+                            $isLulus = $prog ? $prog->is_lulus : false;
+                        @endphp
+                        <tr>
+                            <td>{{ $index + 1 }}</td>
+                            <td><span class="badge bg-label-info">{{ str_replace('_', ' ', $materi->pilar) }}</span></td>
+                            <td>
+                                <strong>{{ $materi->judul }}</strong>
+                                <br><small class="text-muted">{{ $materi->deskripsi }}</small>
+                                @if($materi->teks_arab)
+                                    <div class="mt-2 p-2 bg-light rounded text-end" dir="rtl" style="font-family: 'Amiri', serif; font-size: 1.1rem;">
+                                        {!! nl2br(e($materi->teks_arab)) !!}
+                                    </div>
+                                @endif
+                            </td>
+                            <td>
+                                @if($isLulus)
+                                    <span class="badge bg-success"><i class="bx bx-check me-1"></i> Lulus</span>
+                                @else
+                                    <span class="badge bg-secondary">Belum Lulus</span>
+                                @endif
+                            </td>
+                            <td>
+                                @if($isLulus && $prog->tgl_lulus)
+                                    <small class="text-muted">{{ \Carbon\Carbon::parse($prog->tgl_lulus)->translatedFormat('d M Y') }}</small>
+                                    <br><small class="text-muted" style="font-size: 0.75rem;">Oleh: {{ $prog->verifikator?->nama_gelar ?? 'Ustadz' }}</small>
+                                @else
+                                    -
+                                @endif
+                            </td>
+                        </tr>
+                        @empty
+                        <tr>
+                            <td colspan="5" class="text-center py-4 text-muted">Belum ada materi silabus untuk jenjang ini.</td>
+                        </tr>
+                        @endforelse
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Tampilan Mobile (Kartu Capaian Materi) -->
+            <div class="d-block d-md-none">
+                @forelse($materiList as $index => $materi)
+                    @php
+                        $prog = $progresMap[$materi->id] ?? null;
+                        $isLulus = $prog ? $prog->is_lulus : false;
+                    @endphp
+                    <div class="mobile-item-card shadow-sm mb-3">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge bg-label-info">{{ str_replace('_', ' ', $materi->pilar) }}</span>
+                            @if($isLulus)
+                                <span class="badge bg-success"><i class="bx bx-check me-1"></i>Lulus</span>
+                            @else
+                                <span class="badge bg-secondary">Belum Lulus</span>
+                            @endif
+                        </div>
+
+                        <h6 class="fw-bold mb-1 text-dark">{{ $index + 1 }}. {{ $materi->judul }}</h6>
+
+                        @if($materi->teks_arab)
+                            <div class="arabic-text-preview text-wrap my-2" style="font-size: 1.15rem; max-height: 120px; overflow-y: auto;">
+                                {!! nl2br(e($materi->teks_arab)) !!}
+                            </div>
+                        @endif
+
+                        @if($materi->deskripsi)
+                            <small class="text-muted d-block mb-2">{{ $materi->deskripsi }}</small>
+                        @endif
+
+                        @if($isLulus && $prog->tgl_lulus)
+                            <div class="p-2 bg-light rounded small text-muted">
+                                Tanggal Lulus: <strong class="text-dark">{{ \Carbon\Carbon::parse($prog->tgl_lulus)->translatedFormat('d M Y') }}</strong>
+                                @if($prog->verifikator)
+                                    &bull; Oleh: <em>{{ $prog->verifikator->nama_gelar ?? 'Ustadz' }}</em>
+                                @endif
+                            </div>
+                        @endif
+                    </div>
+                @empty
+                    <div class="text-center py-4 text-muted">
+                        <i class="bx bx-book-open fs-2 mb-2 d-block"></i>
+                        Belum ada materi silabus untuk jenjang ini.
+                    </div>
+                @endforelse
+            </div>
         </div>
     </div>
 </div>

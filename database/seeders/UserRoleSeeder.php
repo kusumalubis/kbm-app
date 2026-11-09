@@ -20,46 +20,46 @@ class UserRoleSeeder extends Seeder
         // 2. Akun Admin
         $admin = User::firstOrCreate(
             ['email' => 'admin@sarsel.id'],
-            ['nama' => 'Administrator', 'jenis_kelamin' => 'L', 'password' => Hash::make('12345')]
+            ['nama' => 'Administrator', 'jenis_kelamin' => 'L', 'password' => Hash::make('s@rsel2026')]
         );
         $admin->assignRole($roleAdmin);
 
         $admin = User::firstOrCreate(
             ['email' => 'dicky@sarsel.id'],
-            ['nama' => 'Dicky', 'jenis_kelamin' => 'L', 'password' => Hash::make('12345')]
+            ['nama' => 'Dicky Iqbal Lubis', 'jenis_kelamin' => 'L', 'password' => Hash::make('s@rsel2026')]
         );
         $admin->assignRole($roleAdmin);
 
         // 3. Akun Guru (Ustadz)
         $gurus = [
                     [
-                        'nama' => 'Idris',
+                        'nama' => 'Idris Hafizh Arrasyid',
                         'email' => 'idris@sarsel.id',
-                        'password' => Hash::make('12345'),
+                        'password' => Hash::make('srs2026'),
                         'jenis_kelamin' => 'L',
                     ],
                     [
-                        'nama' => 'Diana',
+                        'nama' => 'Putri Dwi Nurdianasari',
                         'email' => 'diana@sarsel.id',
-                        'password' => Hash::make('12345'),
+                        'password' => Hash::make('srs2026'),
                         'jenis_kelamin' => 'P',
                     ],
                     [
                         'nama' => 'Risna',
                         'email' => 'risna@sarsel.id',
-                        'password' => Hash::make('12345'),
+                        'password' => Hash::make('srs2026'),
                         'jenis_kelamin' => 'P',
                     ],
                     [
-                        'nama' => 'Falah',
+                        'nama' => 'Falah Akmal Qizazi',
                         'email' => 'falah@sarsel.id',
-                        'password' => Hash::make('12345'),
+                        'password' => Hash::make('srs2026'),
                         'jenis_kelamin' => 'L',
                     ],
                     [
-                        'nama' => 'Dicky',
+                        'nama' => 'Dicky Iqbal Lubis',
                         'email' => 'dicky@sarsel.id',
-                        'password' => Hash::make('12345'),
+                        'password' => Hash::make('s@rsel2026'),
                         'jenis_kelamin' => 'L',
                     ],
                 ];
@@ -80,33 +80,33 @@ class UserRoleSeeder extends Seeder
         // 4. Akun Pengurus
         $penguruses = [
                     [
-                        'nama' => 'Falah',
+                        'nama' => 'Falah Akmal Qizazi',
                         'email' => 'falah@sarsel.id',
-                        'password' => Hash::make('12345'),
+                        'password' => Hash::make('srs2026'),
                         'jenis_kelamin' => 'L',
                     ],
                     [
                         'nama' => 'Saeful',
                         'email' => 'saeful@sarsel.id',
-                        'password' => Hash::make('12345'),
+                        'password' => Hash::make('srs2026'),
                         'jenis_kelamin' => 'L',
                     ],
                     [
                         'nama' => 'Sunarto',
                         'email' => 'sunarto@sarsel.id',
-                        'password' => Hash::make('12345'),
+                        'password' => Hash::make('srs2026'),
                         'jenis_kelamin' => 'L',
                     ],
                     [
-                        'nama' => 'Fauzi',
+                        'nama' => 'M Fauzi',
                         'email' => 'fauzi@sarsel.id',
-                        'password' => Hash::make('12345'),
+                        'password' => Hash::make('srs2026'),
                         'jenis_kelamin' => 'L',
                     ],
                     [
-                        'nama' => 'Dicky',
+                        'nama' => 'Dicky Iqbal Lubis',
                         'email' => 'dicky@sarsel.id',
-                        'password' => Hash::make('12345'),
+                        'password' => Hash::make('s@rsel2026'),
                         'jenis_kelamin' => 'L',
                     ],
                 ];
@@ -122,72 +122,6 @@ class UserRoleSeeder extends Seeder
             );
 
             $pengurus->assignRole($rolePengurus);
-        }
-
-
-        // 5. Akun Wali Santri
-        $walis = [
-                    [
-                        'nama' => 'Dana',
-                        'email' => 'dana@sarsel.id',
-                        'password' => Hash::make('12345'),
-                        'jenis_kelamin' => 'L',
-                    ],
-                    [
-                        'nama' => 'Ichsan',
-                        'email' => 'ichsan@sarsel.id',
-                        'password' => Hash::make('12345'),
-                        'jenis_kelamin' => 'P',
-                    ],
-                    [
-                        'nama' => 'Arif',
-                        'email' => 'arif@sarsel.id',
-                        'password' => Hash::make('12345'),
-                        'jenis_kelamin' => 'P',
-                    ],
-                    [
-                        'nama' => 'Aan',
-                        'email' => 'aan@sarsel.id',
-                        'password' => Hash::make('12345'),
-                        'jenis_kelamin' => 'L',
-                    ],
-                    [
-                        'nama' => 'Mailani',
-                        'email' => 'mailani@sarsel.id',
-                        'password' => Hash::make('12345'),
-                        'jenis_kelamin' => 'P',
-                    ],
-                    [
-                        'nama' => 'Diran',
-                        'email' => 'diran@sarsel.id',
-                        'password' => Hash::make('12345'),
-                        'jenis_kelamin' => 'L',
-                    ],
-                    [
-                        'nama' => 'Dwi',
-                        'email' => 'dwi@sarsel.id',
-                        'password' => Hash::make('12345'),
-                        'jenis_kelamin' => 'L',
-                    ],
-                    [
-                        'nama' => 'Tri',
-                        'email' => 'tri@sarsel.id',
-                        'password' => Hash::make('12345'),
-                        'jenis_kelamin' => 'L',
-                    ],
-                ];
-
-        foreach ($walis as $data) {
-            $wali = User::firstOrCreate(
-                ['email' => $data['email']],
-                [
-                    'nama' => $data['nama'],
-                    'password' => $data['password'],
-                    'jenis_kelamin' => $data['jenis_kelamin'],
-                ]
-            );
-
-            $wali->assignRole($roleWali);
         }
 
     }

@@ -120,7 +120,6 @@
                         @if($anakDipilih->nama_panggilan)
                             <small class="text-muted d-block mb-1">Panggilan: <strong>{{ $anakDipilih->nama_panggilan }}</strong></small>
                         @endif
-                        <p class="text-muted small mb-2">NISN: {{ $anakDipilih->nisn ?? '-' }}</p>
 
                         <!-- Badge Jenjang & Paket Kelas -->
                         <div class="d-flex flex-wrap justify-content-center gap-1 mb-3">
@@ -143,9 +142,10 @@
                                     <i class="bx bx-book-reader me-1"></i> POSISI SIMAKAN KBM
                                 </span>
                                 @if($latestLogBacaan)
-                                    <span class="badge {{ $latestLogBacaan->status_bacaan === 'LANJUT' ? 'bg-label-success' : 'bg-label-warning' }}" style="font-size: 0.7rem;">
+                                    {{-- <span class="badge {{ $latestLogBacaan->status_bacaan === 'LANJUT' ? 'bg-label-success' : 'bg-label-warning' }}" style="font-size: 0.7rem;">
                                         {{ $latestLogBacaan->status_bacaan }}
-                                    </span>
+                                    </span> --}}
+
                                 @endif
                             </div>
 
@@ -157,9 +157,24 @@
                                 <div class="small text-muted mt-2 border-top pt-2" style="font-size: 0.78rem;">
                                     <div><i class="bx bx-calendar me-1 text-primary"></i> Tanggal: <strong>{{ \Carbon\Carbon::parse($latestLogBacaan->tanggal)->translatedFormat('d F Y') }}</strong></div>
                                     <div><i class="bx bx-user me-1 text-primary"></i> Guru: {{ $latestLogBacaan->guru?->nama_gelar ?? $latestLogBacaan->guru?->nama ?? 'Ustadz' }}</div>
+                                    <div><i class="bx bx-note me-1 text-primary"></i> Catatan:
+                                        @if($latestLogBacaan->catatan_guru)
+                                            "{{ $latestLogBacaan->catatan_guru }}"
+                                        @else
+                                            Tidak ada catatan dari guru.
+                                        @endif
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center gap-1 mt-2">
+                                    <span class="badge {{ $latestLogBacaan->nilai_kelancaran === 'LANCAR' ? 'bg-label-success' : ($latestLogBacaan->nilai_kelancaran === 'SEDANG' ? 'bg-label-warning' : 'bg-label-danger') }}">
+                                        {{ $latestLogBacaan->nilai_kelancaran }}
+                                    </span>
+                                    <span class="badge {{ $latestLogBacaan->status_bacaan === 'LANJUT' ? 'bg-success' : 'bg-warning' }}">
+                                        {{ $latestLogBacaan->status_bacaan }}
+                                    </span>
                                 </div>
                             @else
-                                <small class="text-muted d-block mt-1">Belum ada riwayat simakan dari ustadz pembimbing.</small>
+                                <small class="text-muted d-block mt-1">Belum ada riwayat simakan dari guru pembimbing.</small>
                             @endif
                         </div>
 
@@ -203,7 +218,7 @@
                             <div>
                                 <h6 class="card-title mb-0 fw-bold {{ $isSudahDideres ? 'text-success' : 'text-warning' }}">
                                     <i class="bx {{ $isSudahDideres ? 'bx-check-double text-success' : 'bx-bell bx-tada text-warning' }} me-1 fs-5 align-middle"></i>
-                                    Tugas Penderesan Mandiri di Rumah
+                                    Tugas Penderesan di Rumah
                                 </h6>
                                 <small class="text-muted">
                                     Hasil Simakan KBM: <strong>{{ \Carbon\Carbon::parse($latestLogBacaan->tanggal)->translatedFormat('l, d F Y') }}</strong>
@@ -217,44 +232,6 @@
                         </div>
 
                         <div class="card-body p-4">
-                            <!-- Informasi Catatan Simakan dari Ustadz -->
-                            <div class="row g-3 mb-3">
-                                <div class="col-md-6 col-12">
-                                    <div class="p-3 bg-light rounded-3 border h-100">
-                                        <small class="text-muted text-uppercase fw-bold d-block mb-1" style="font-size: 0.7rem; letter-spacing: 0.5px;">
-                                            Materi Simakan KBM:
-                                        </small>
-                                        <strong class="fs-6 text-dark d-block mb-1">{{ $latestLogBacaan->ringkasan_bacaan }}</strong>
-                                        <div class="d-flex align-items-center gap-1 mt-2">
-                                            <span class="badge {{ $latestLogBacaan->status_bacaan === 'LANJUT' ? 'bg-success' : 'bg-warning' }}">
-                                                {{ $latestLogBacaan->status_bacaan }}
-                                            </span>
-                                            <span class="badge bg-label-info">
-                                                Kelancaran: {{ $latestLogBacaan->nilai_kelancaran }}
-                                            </span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-md-6 col-12">
-                                    <div class="p-3 bg-light rounded-3 border h-100">
-                                        <small class="text-muted text-uppercase fw-bold d-block mb-1" style="font-size: 0.7rem; letter-spacing: 0.5px;">
-                                            Catatan & Bimbingan Ustadz:
-                                        </small>
-                                        @if($latestLogBacaan->catatan_guru)
-                                            <p class="text-dark fst-italic mb-1 small">
-                                                "{{ $latestLogBacaan->catatan_guru }}"
-                                            </p>
-                                        @else
-                                            <p class="text-muted small fst-italic mb-1">
-                                                Tidak ada catatan khusus dari ustadz pembimbing.
-                                            </p>
-                                        @endif
-                                        <small class="text-muted mt-1 d-block" style="font-size: 0.75rem;">
-                                            <i class="bx bx-user me-1"></i>Oleh: <strong>{{ $latestLogBacaan->guru?->nama_gelar ?? $latestLogBacaan->guru?->nama ?? 'Ustadz' }}</strong>
-                                        </small>
-                                    </div>
-                                </div>
-                            </div>
 
                             @if($isSudahDideres)
                                 <!-- Banner Ringkasan Jika Sudah Dideres -->
@@ -295,11 +272,15 @@
                                                 {{ $isSudahDideres ? 'Perbarui Konfirmasi Penderesan' : 'Form Konfirmasi Penderesan Rumah' }}
                                             </h6>
                                         </div>
-                                        <p class="text-muted small mb-3">
-                                            Setelah mendampingi ananda mengulang bacaan di rumah, silakan isi data konfirmasi di bawah ini:
-                                        </p>
 
                                         @if($latestLogBacaan->tipe_bacaan === 'TILAWATI')
+                                            @php
+                                                $defaultHalamanDideres = $latestNderes->halaman_dideres ?? (
+                                                    $latestLogBacaan->status_bacaan === 'LANJUT'
+                                                        ? min(44, ($latestLogBacaan->halaman_tilawaty ?? 1) + 1)
+                                                        : ($latestLogBacaan->halaman_tilawaty ?? 1)
+                                                );
+                                            @endphp
                                             <!-- Form Khusus Tilawaty: Halaman -->
                                             <div class="row g-3">
                                                 <div class="col-md-4 col-12">
@@ -313,10 +294,14 @@
                                                                class="form-control form-control-lg fw-bold text-primary"
                                                                min="1"
                                                                max="44"
-                                                               value="{{ old('halaman_dideres', $latestNderes->halaman_dideres ?? $latestLogBacaan->halaman_tilawaty ?? 1) }}"
+                                                               value="{{ old('halaman_dideres', $defaultHalamanDideres) }}"
                                                                required>
                                                     </div>
-                                                    <small class="text-muted">{{ $latestLogBacaan->tilawaty?->judul ?? 'Tilawaty' }} (1-44)</small>
+                                                    @if($latestLogBacaan->status_bacaan === 'LANJUT' && !$latestNderes)
+                                                        <small class="text-success mt-1 d-block" style="font-size: 0.72rem;">
+                                                            <i class="bx bx-check me-1"></i>Otomatis ke halaman lanjutan (Hal. {{ $defaultHalamanDideres }}).
+                                                        </small>
+                                                    @endif
                                                 </div>
                                                 <div class="col-md-8 col-12">
                                                     <label class="form-label fw-bold small text-dark">
@@ -327,10 +312,25 @@
                                                            class="form-control form-control-lg"
                                                            value="{{ old('catatan_wali', $latestNderes->catatan_wali ?? '') }}"
                                                            placeholder="Contoh: Sudah diulang 3x lancar bersama Ayah/Ibu.">
-                                                    <small class="text-muted">Beri tahu guru jika ada kata/halaman yang masih sering keliru.</small>
                                                 </div>
                                             </div>
                                         @else
+                                            @php
+                                                $isLanjut = $latestLogBacaan->status_bacaan === 'LANJUT';
+                                                $defaultAyatAwal = $latestNderes->ayat_awal_dideres ?? (
+                                                    ($isLanjut && $latestLogBacaan->ayat_akhir)
+                                                        ? ($latestLogBacaan->ayat_akhir + 1)
+                                                        : ($latestLogBacaan->ayat_awal ?? 1)
+                                                );
+                                                $rentangAyat = ($latestLogBacaan->ayat_akhir && $latestLogBacaan->ayat_awal)
+                                                    ? max(1, $latestLogBacaan->ayat_akhir - $latestLogBacaan->ayat_awal)
+                                                    : 9;
+                                                $defaultAyatAkhir = $latestNderes->ayat_akhir_dideres ?? (
+                                                    ($isLanjut && $latestLogBacaan->ayat_akhir)
+                                                        ? ($defaultAyatAwal + $rentangAyat)
+                                                        : ($latestLogBacaan->ayat_akhir ?? 10)
+                                                );
+                                            @endphp
                                             <!-- Form Khusus Al-Qur'an: Ayat Awal - Ayat Akhir -->
                                             <div class="row g-3">
                                                 <div class="col-md-3 col-6">
@@ -341,7 +341,7 @@
                                                            name="ayat_awal_dideres"
                                                            class="form-control form-control-lg fw-bold text-primary"
                                                            min="1"
-                                                           value="{{ old('ayat_awal_dideres', $latestNderes->ayat_awal_dideres ?? $latestLogBacaan->ayat_awal ?? 1) }}"
+                                                           value="{{ old('ayat_awal_dideres', $defaultAyatAwal) }}"
                                                            required>
                                                 </div>
                                                 <div class="col-md-3 col-6">
@@ -352,7 +352,7 @@
                                                            name="ayat_akhir_dideres"
                                                            class="form-control form-control-lg fw-bold text-primary"
                                                            min="1"
-                                                           value="{{ old('ayat_akhir_dideres', $latestNderes->ayat_akhir_dideres ?? $latestLogBacaan->ayat_akhir ?? 10) }}"
+                                                           value="{{ old('ayat_akhir_dideres', $defaultAyatAkhir) }}"
                                                            required>
                                                 </div>
                                                 <div class="col-md-6 col-12">

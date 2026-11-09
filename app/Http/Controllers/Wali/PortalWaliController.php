@@ -9,6 +9,7 @@ use App\Models\LogBacaan;
 use App\Models\Materi;
 use App\Models\Penderesan;
 use App\Models\TingkatKelas;
+use Carbon\Carbon;
 use Illuminate\Http\Request;
 
 class PortalWaliController extends Controller
@@ -30,7 +31,49 @@ class PortalWaliController extends Controller
                 ->get();
         }
 
-        return view('wali.dashboard', compact('anakList'));
+        $now = Carbon::now();
+        $startOfMonth = (clone $now)->startOfMonth()->toDateString();
+        $endOfMonth   = (clone $now)->endOfMonth()->toDateString();
+        $namaBulanIni = $now->translatedFormat('F Y');
+
+        $generusIds = $anakList->pluck('id');
+
+        // Ambil data kehadiran seluruh anak di bulan berjalan dalam satu kueri efisien
+        $kehadiranBulanIni = KehadiranDetail::whereIn('generus_id', $generusIds)
+            ->whereHas('kehadiran', function ($q) use ($startOfMonth, $endOfMonth, $now) {
+                $q->where(function ($sub) use ($startOfMonth, $endOfMonth, $now) {
+                    $sub->whereBetween('tanggal', [$startOfMonth, $endOfMonth])
+                        ->orWhere(function ($ym) use ($now) {
+                            $ym->whereYear('tanggal', $now->year)->whereMonth('tanggal', $now->month);
+                        });
+                });
+            })
+            ->get()
+            ->groupBy('generus_id');
+
+        $anakList = $anakList->map(function ($anak) use ($kehadiranBulanIni) {
+            $details = $kehadiranBulanIni->get($anak->id, collect());
+            $hadir = $details->filter(fn($d) => strtoupper(trim($d->status)) === 'HADIR')->count();
+            $izin  = $details->filter(fn($d) => strtoupper(trim($d->status)) === 'IZIN')->count();
+            $sakit = $details->filter(fn($d) => strtoupper(trim($d->status)) === 'SAKIT')->count();
+            $alfa  = $details->filter(fn($d) => strtoupper(trim($d->status)) === 'ALFA')->count();
+            $total = $hadir + $izin + $sakit + $alfa;
+
+            $persentase = $total > 0 ? round(($hadir / $total) * 100) : 0;
+
+            $anak->presensi_bulan_ini = (object) [
+                'hadir'      => $hadir,
+                'izin'       => $izin,
+                'sakit'      => $sakit,
+                'alfa'       => $alfa,
+                'total'      => $total,
+                'persentase' => $persentase,
+            ];
+
+            return $anak;
+        });
+
+        return view('wali.dashboard', compact('anakList', 'namaBulanIni'));
     }
 
     // Detail Monitoring Per Anak (Capaian Materi & Histori Absensi)
@@ -223,6 +266,6 @@ class PortalWaliController extends Controller
             ]
         );
 
-        return back()->with('success', 'Konfirmasi penderesan di rumah berhasil disimpan.  Alhamdulillah Jazakumullahu khaira!');
+        return back()->with('success', 'Konfirmasi penderesan di rumah berhasil disimpan.  Alhamdulillah Jazaa Kumullahu khaira!');
     }
 }

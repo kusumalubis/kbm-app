@@ -17,7 +17,7 @@
                     <div>
                         <h4 class="text-white mb-1 fw-bold">Ahlan wa Sahlan, {{ auth()->user()->nama_gelar }}!</h4>
                         <p class="mb-0 text-white text-opacity-90 small">
-                            Pantau kehadiran, pencapaian materi kurikulum, dan bimbingan penderesan Al-Qur'an/Tilawaty putra-putri Anda.
+                            Pantau kehadiran dan pencapaian materi kurikulum putra-putri Anda.
                         </p>
                     </div>
                 </div>
@@ -31,6 +31,8 @@
         $totalMateri = $anak->tingkatKelas?->materi?->count() ?? 0;
         $lulusCount = $anak->progres->where('is_lulus', true)->count();
         $persenMateri = $totalMateri > 0 ? round(($lulusCount / $totalMateri) * 100) : 0;
+        $presensi = $anak->presensi_bulan_ini ?? (object)['hadir' => 0, 'izin' => 0, 'sakit' => 0, 'alfa' => 0, 'total' => 0, 'persentase' => 0];
+        $persenHadir = $presensi->persentase;
     @endphp
     <div class="col-md-6 col-12 mb-4">
         <div class="card h-100 shadow-sm border-0">
@@ -64,10 +66,37 @@
                     <strong class="text-sand text-end small">{{ $anak->posisi_bacaan_aktif }}</strong>
                 </div>
 
+                <!-- Kehadiran Bulan Ini -->
+                <div class="mb-3">
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                        <small class="fw-semibold text-muted">
+                            <i class="bx bx-calendar-check text-primary me-1"></i>Kehadiran Bulan Ini ({{ $namaBulanIni ?? \Carbon\Carbon::now()->translatedFormat('F Y') }}):
+                        </small>
+                        <small class="fw-bold {{ $persenHadir >= 80 ? 'text-success' : ($persenHadir >= 60 ? 'text-warning' : 'text-danger') }}">
+                            {{ $persenHadir }}%
+                            @if($presensi->total > 0)
+                                <span class="text-muted fw-normal">({{ $presensi->hadir }}/{{ $presensi->total }} sesi)</span>
+                            @else
+                                <span class="text-muted fw-normal fst-italic">(Belum ada sesi)</span>
+                            @endif
+                        </small>
+                    </div>
+                    <div class="progress" style="height: 8px; border-radius: 4px;">
+                        <div class="progress-bar {{ $persenHadir >= 80 ? 'bg-success' : ($persenHadir >= 60 ? 'bg-warning' : 'bg-danger') }}"
+                             role="progressbar"
+                             style="width: {{ $persenHadir }}%;"
+                             aria-valuenow="{{ $persenHadir }}"
+                             aria-valuemin="0"
+                             aria-valuemax="100"></div>
+                    </div>
+                </div>
+
                 <!-- Capaian Materi Kurikulum -->
                 <div class="mb-4">
                     <div class="d-flex justify-content-between align-items-center mb-1">
-                        <small class="fw-semibold text-muted">Capaian Materi Kurikulum:</small>
+                        <small class="fw-semibold text-muted">
+                            <i class="bx bx-book-bookmark text-success me-1"></i>Capaian Materi Kurikulum:
+                        </small>
                         <small class="fw-bold text-success">{{ $persenMateri }}% <span class="text-muted fw-normal">({{ $lulusCount }}/{{ $totalMateri }})</span></small>
                     </div>
                     <div class="progress" style="height: 8px; border-radius: 4px;">

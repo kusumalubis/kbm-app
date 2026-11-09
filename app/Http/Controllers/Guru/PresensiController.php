@@ -38,12 +38,21 @@ class PresensiController extends Controller
     // 2. Form input presensi harian per Paket Kelas (misal: Paket A1)
     public function create(Request $request, PaketKelas $paketKelas)
     {
-        $tanggal = $request->get('tanggal', date('Y-m-d'));
+        $rawTanggal = $request->get('tanggal', date('Y-m-d'));
+        try {
+            $tanggal = \Carbon\Carbon::parse($rawTanggal)->format('Y-m-d');
+        } catch (\Exception $e) {
+            $tanggal = date('Y-m-d');
+        }
         $sesi    = $paketKelas->sesi ?? 'Sore';
 
-        // Cek apakah sudah pernah ada presensi di tanggal tersebut
+        // Cek apakah sudah pernah ada presensi di tanggal tersebut (tahan variasi casting date/datetime/string)
         $kehadiranAda = Kehadiran::where('paket_kelas_id', $paketKelas->id)
-            ->where('tanggal', $tanggal)
+            ->where(function ($q) use ($tanggal) {
+                $q->whereDate('tanggal', $tanggal)
+                  ->orWhere('tanggal', $tanggal)
+                  ->orWhere('tanggal', 'like', $tanggal . '%');
+            })
             ->with(['details', 'guru'])
             ->first();
 
@@ -54,10 +63,15 @@ class PresensiController extends Controller
             ->get();
         $santriList = $generusList;
 
-        // Map status jika sebelumnya sudah diisi
+        // Map status dan komentar jika sebelumnya sudah pernah dicatat
         $statusTersimpan = [];
+        $komentarTersimpan = [];
         if ($kehadiranAda) {
-            $statusTersimpan = $kehadiranAda->details->pluck('status', 'generus_id')->toArray();
+            foreach ($kehadiranAda->details as $d) {
+                $statusNormalized = strtoupper(trim($d->status));
+                $statusTersimpan[$d->generus_id] = $statusNormalized;
+                $komentarTersimpan[$d->generus_id] = $d->komentar ?? '';
+            }
         }
 
         // Siapkan default jam_mulai dan jam_selesai (realisasi jam belajar)
@@ -83,7 +97,18 @@ class PresensiController extends Controller
             $defaultJamSelesai = ($sesi === 'Malam') ? '20:00' : (($sesi === 'Sore') ? '17:30' : '06:30');
         }
 
-        return view('guru.presensi.form', compact('paketKelas', 'generusList', 'santriList', 'tanggal', 'sesi', 'kehadiranAda', 'statusTersimpan', 'defaultJamMulai', 'defaultJamSelesai'));
+        return view('guru.presensi.form', compact(
+            'paketKelas',
+            'generusList',
+            'santriList',
+            'tanggal',
+            'sesi',
+            'kehadiranAda',
+            'statusTersimpan',
+            'komentarTersimpan',
+            'defaultJamMulai',
+            'defaultJamSelesai'
+        ));
     }
 
     // 3. Simpan atau perbarui data presensi
@@ -123,7 +148,7 @@ class PresensiController extends Controller
                         'generus_id'   => $item['generus_id'],
                     ],
                     [
-                        'status'   => $item['status'],
+                        'status'   => strtoupper(trim($item['status'])),
                         'komentar' => $item['komentar'] ?? null,
                     ]
                 );
@@ -162,10 +187,10 @@ class PresensiController extends Controller
                     $q->where('paket_kelas_id', $paketKelas->id);
                 })->get();
 
-            $hadir = $details->where('status', 'HADIR')->count();
-            $izin  = $details->where('status', 'IZIN')->count();
-            $sakit = $details->where('status', 'SAKIT')->count();
-            $alfa  = $details->where('status', 'ALFA')->count();
+            $hadir = $details->filter(fn($d) => strtoupper(trim($d->status)) === 'HADIR')->count();
+            $izin  = $details->filter(fn($d) => strtoupper(trim($d->status)) === 'IZIN')->count();
+            $sakit = $details->filter(fn($d) => strtoupper(trim($d->status)) === 'SAKIT')->count();
+            $alfa  = $details->filter(fn($d) => strtoupper(trim($d->status)) === 'ALFA')->count();
 
             $persentase = $totalPertemuan > 0 ? round(($hadir / $totalPertemuan) * 100) : 0;
 

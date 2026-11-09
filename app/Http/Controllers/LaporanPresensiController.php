@@ -44,6 +44,9 @@ class LaporanPresensiController extends Controller
         $month = isset($parts[1]) ? (int) $parts[1] : (int) date('m');
         $labelBulan = Carbon::createFromDate($year, $month, 1)->translatedFormat('F Y');
 
+        $startDate = Carbon::createFromDate($year, $month, 1)->startOfMonth()->toDateString();
+        $endDate   = Carbon::createFromDate($year, $month, 1)->endOfMonth()->toDateString();
+
         // 1. Ambil seluruh paket kelas beserta guru dan jumlah generus
         $paketKelasList = PaketKelas::with(['guru', 'anggota'])
             ->withCount('anggota')
@@ -51,8 +54,12 @@ class LaporanPresensiController extends Controller
             ->get();
 
         // 2. Query aggregate jumlah sesi per paket kelas di bulan terpilih
-        $kehadiranByPaket = Kehadiran::whereYear('tanggal', $year)
-            ->whereMonth('tanggal', $month)
+        $kehadiranByPaket = Kehadiran::where(function ($q) use ($year, $month, $startDate, $endDate) {
+                $q->whereBetween('tanggal', [$startDate, $endDate])
+                  ->orWhere(function ($sub) use ($year, $month) {
+                      $sub->whereYear('tanggal', $year)->whereMonth('tanggal', $month);
+                  });
+            })
             ->select('paket_kelas_id', DB::raw('count(id) as total_sesi'))
             ->groupBy('paket_kelas_id')
             ->pluck('total_sesi', 'paket_kelas_id');
@@ -60,15 +67,19 @@ class LaporanPresensiController extends Controller
         // 3. Query aggregate detail kehadiran (Hadir, Izin, Sakit, Alfa) per paket di bulan terpilih
         $detailByPaket = DB::table('kehadiran_detail')
             ->join('kehadiran', 'kehadiran_detail.kehadiran_id', '=', 'kehadiran.id')
-            ->whereYear('kehadiran.tanggal', $year)
-            ->whereMonth('kehadiran.tanggal', $month)
+            ->where(function ($q) use ($year, $month, $startDate, $endDate) {
+                $q->whereBetween('kehadiran.tanggal', [$startDate, $endDate])
+                  ->orWhere(function ($sub) use ($year, $month) {
+                      $sub->whereYear('kehadiran.tanggal', $year)->whereMonth('kehadiran.tanggal', $month);
+                  });
+            })
             ->select(
                 'kehadiran.paket_kelas_id',
                 DB::raw("COUNT(kehadiran_detail.id) as total_catatan"),
-                DB::raw("SUM(CASE WHEN kehadiran_detail.status = 'HADIR' THEN 1 ELSE 0 END) as hadir"),
-                DB::raw("SUM(CASE WHEN kehadiran_detail.status = 'IZIN' THEN 1 ELSE 0 END) as izin"),
-                DB::raw("SUM(CASE WHEN kehadiran_detail.status = 'SAKIT' THEN 1 ELSE 0 END) as sakit"),
-                DB::raw("SUM(CASE WHEN kehadiran_detail.status = 'ALFA' THEN 1 ELSE 0 END) as alfa")
+                DB::raw("SUM(CASE WHEN UPPER(TRIM(kehadiran_detail.status)) = 'HADIR' THEN 1 ELSE 0 END) as hadir"),
+                DB::raw("SUM(CASE WHEN UPPER(TRIM(kehadiran_detail.status)) = 'IZIN' THEN 1 ELSE 0 END) as izin"),
+                DB::raw("SUM(CASE WHEN UPPER(TRIM(kehadiran_detail.status)) = 'SAKIT' THEN 1 ELSE 0 END) as sakit"),
+                DB::raw("SUM(CASE WHEN UPPER(TRIM(kehadiran_detail.status)) = 'ALFA' THEN 1 ELSE 0 END) as alfa")
             )
             ->groupBy('kehadiran.paket_kelas_id')
             ->get()
@@ -144,12 +155,19 @@ class LaporanPresensiController extends Controller
         $month = isset($parts[1]) ? (int) $parts[1] : (int) date('m');
         $labelBulan = Carbon::createFromDate($year, $month, 1)->translatedFormat('F Y');
 
+        $startDate = Carbon::createFromDate($year, $month, 1)->startOfMonth()->toDateString();
+        $endDate   = Carbon::createFromDate($year, $month, 1)->endOfMonth()->toDateString();
+
         $paketKelas->load(['guru', 'anggota.tingkatKelas']);
 
         // 1. Ambil seluruh sesi pertemuan paket kelas ini di bulan terpilih
         $sesiPertemuan = Kehadiran::where('paket_kelas_id', $paketKelas->id)
-            ->whereYear('tanggal', $year)
-            ->whereMonth('tanggal', $month)
+            ->where(function ($q) use ($year, $month, $startDate, $endDate) {
+                $q->whereBetween('tanggal', [$startDate, $endDate])
+                  ->orWhere(function ($sub) use ($year, $month) {
+                      $sub->whereYear('tanggal', $year)->whereMonth('tanggal', $month);
+                  });
+            })
             ->with(['details', 'guru'])
             ->orderBy('tanggal', 'desc')
             ->orderBy('id', 'desc')
@@ -158,38 +176,42 @@ class LaporanPresensiController extends Controller
         $totalSesi = $sesiPertemuan->count();
         $kehadiranIds = $sesiPertemuan->pluck('id');
 
+        // Ambil seluruh detail kehadiran untuk sesi-sesi ini dalam satu query efisien
+        $allDetails = KehadiranDetail::whereIn('kehadiran_id', $kehadiranIds)->get();
+
         // 2. Hitung statistik kehadiran tiap generus di bulan terpilih
-        $rekapGenerus = $paketKelas->anggota->map(function ($generus) use ($kehadiranIds, $totalSesi) {
-            $details = KehadiranDetail::where('generus_id', $generus->id)
-                ->whereIn('kehadiran_id', $kehadiranIds)
-                ->get();
+        $rekapGenerus = $paketKelas->anggota->map(function ($generus) use ($allDetails, $totalSesi) {
+            $details = $allDetails->where('generus_id', $generus->id);
 
-            $hadir = $details->where('status', 'HADIR')->count();
-            $izin  = $details->where('status', 'IZIN')->count();
-            $sakit = $details->where('status', 'SAKIT')->count();
-            $alfa  = $details->where('status', 'ALFA')->count();
+            $hadir = $details->filter(fn($d) => strtoupper(trim($d->status)) === 'HADIR')->count();
+            $izin  = $details->filter(fn($d) => strtoupper(trim($d->status)) === 'IZIN')->count();
+            $sakit = $details->filter(fn($d) => strtoupper(trim($d->status)) === 'SAKIT')->count();
+            $alfa  = $details->filter(fn($d) => strtoupper(trim($d->status)) === 'ALFA')->count();
 
+            $totalCatatanSantri = $hadir + $izin + $sakit + $alfa;
+            // Persentase kehadiran generus terhadap total sesi KBM kelas di bulan ini
             $persentase = $totalSesi > 0 ? round(($hadir / $totalSesi) * 100) : 0;
 
             return (object) [
-                'generus'    => $generus,
-                'santri'     => $generus,
-                'hadir'      => $hadir,
-                'izin'       => $izin,
-                'sakit'      => $sakit,
-                'alfa'       => $alfa,
-                'persentase' => $persentase,
+                'generus'       => $generus,
+                'santri'        => $generus,
+                'hadir'         => $hadir,
+                'izin'          => $izin,
+                'sakit'         => $sakit,
+                'alfa'          => $alfa,
+                'total_catatan' => $totalCatatanSantri,
+                'persentase'    => $persentase,
             ];
         })->sortByDesc('persentase')->values();
 
         $rekapSantri = $rekapGenerus;
 
-        // 3. Ringkasan paket kelas di bulan ini
-        $totalCatatan = $rekapGenerus->sum(fn($r) => $r->hadir + $r->izin + $r->sakit + $r->alfa);
-        $totalHadir   = $rekapGenerus->sum('hadir');
-        $totalIzin    = $rekapGenerus->sum('izin');
-        $totalSakit   = $rekapGenerus->sum('sakit');
-        $totalAlfa    = $rekapGenerus->sum('alfa');
+        // 3. Ringkasan seluruh paket kelas di bulan ini (sinkron dengan index & case-insensitive)
+        $totalHadir   = $allDetails->filter(fn($d) => strtoupper(trim($d->status)) === 'HADIR')->count();
+        $totalIzin    = $allDetails->filter(fn($d) => strtoupper(trim($d->status)) === 'IZIN')->count();
+        $totalSakit   = $allDetails->filter(fn($d) => strtoupper(trim($d->status)) === 'SAKIT')->count();
+        $totalAlfa    = $allDetails->filter(fn($d) => strtoupper(trim($d->status)) === 'ALFA')->count();
+        $totalCatatan = $totalHadir + $totalIzin + $totalSakit + $totalAlfa;
         $persentasePaket = $totalCatatan > 0 ? round(($totalHadir / $totalCatatan) * 100) : 0;
 
         return view('laporan.presensi.detail', compact(

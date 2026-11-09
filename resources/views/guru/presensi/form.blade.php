@@ -93,10 +93,17 @@
             <div class="alert alert-info d-flex align-items-center mb-3" role="alert">
                 <i class="bx bx-info-circle fs-4 me-2"></i>
                 <div>
-                    Presensi tanggal <strong>{{ \Carbon\Carbon::parse($tanggal)->translatedFormat('l, d F Y') }}</strong> (Sesi <strong>{{ $sesi }}</strong>)
-                    telah dicatat oleh <strong>{{ $kehadiranAda->guru?->nama_gelar ?? $kehadiranAda->guru?->nama ?? 'Ustadz' }}</strong>.
-                    Anda dapat mengubah status kehadiran generus di bawah dan klik simpan untuk memperbarui.
+                    Presensi <strong>{{ \Carbon\Carbon::parse($tanggal)->translatedFormat('l, d F Y') }}</strong>
+                    telah dicatat oleh <strong>{{ $kehadiranAda->guru?->nama_gelar ?? $kehadiranAda->guru?->nama ?? 'Ustadz' }}</strong>
+                    Ubah dan klik simpan untuk memperbarui.
                 </div>
+            </div>
+        @else
+            <div class="alert alert-secondary d-flex align-items-center mb-3 py-2" role="alert">
+                <i class="bx bx-calendar-plus fs-5 me-2"></i>
+                <small>
+                    Belum ada presensi tercatat untuk tanggal <strong>{{ \Carbon\Carbon::parse($tanggal)->translatedFormat('l, d F Y') }}</strong>. Seluruh santri otomatis diset awal ke status <strong>Hadir</strong>.
+                </small>
             </div>
         @endif
 
@@ -131,17 +138,15 @@
                     <tbody>
                         @forelse(($generusList ?? $santriList) as $index => $santri)
                         @php
-                            $selectedStatus = $statusTersimpan[$santri->id] ?? 'HADIR';
+                            $selectedStatus = strtoupper(trim(old("presensi.{$index}.status", $statusTersimpan[$santri->id] ?? 'HADIR')));
+                            $selectedKomentar = old("presensi.{$index}.komentar", $komentarTersimpan[$santri->id] ?? '');
                         @endphp
                         <tr>
                             <td class="col-no">{{ $index + 1 }}</td>
                             <td>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <strong class="text-dark">{{ $santri->nama_lengkap }}</strong>
-                                        <small class="text-muted d-block font-monospace">NISN: {{ $santri->nisn ?? '-' }}</small>
-                                    </div>
-                                    <span class="badge bg-label-info d-inline-block d-md-none">{{ $santri->tingkatKelas?->nama ?? '-' }}</span>
+                                <div>
+                                    <strong class="text-dark">{{ $santri->nama_lengkap }}</strong>
+                                    <small class="text-muted d-none d-md-block font-monospace">NISN: {{ $santri->nisn ?? '-' }}</small>
                                 </div>
                                 <input type="hidden" name="presensi[{{ $index }}][generus_id]" value="{{ $santri->id }}">
                             </td>
@@ -150,21 +155,21 @@
                             </td>
                             <td>
                                 <div class="btn-group btn-group-sm" role="group">
-                                    <input type="radio" class="btn-check radio-status radio-hadir" name="presensi[{{ $index }}][status]" id="st_{{ $santri->id }}_HADIR" value="HADIR" {{ $selectedStatus == 'HADIR' ? 'checked' : '' }}>
+                                    <input type="radio" class="btn-check radio-status radio-hadir" name="presensi[{{ $index }}][status]" id="st_{{ $santri->id }}_HADIR" value="HADIR" autocomplete="off" {{ $selectedStatus === 'HADIR' ? 'checked' : '' }}>
                                     <label class="btn btn-outline-success" for="st_{{ $santri->id }}_HADIR">Hadir</label>
 
-                                    <input type="radio" class="btn-check radio-status" name="presensi[{{ $index }}][status]" id="st_{{ $santri->id }}_IZIN" value="IZIN" {{ $selectedStatus == 'IZIN' ? 'checked' : '' }}>
+                                    <input type="radio" class="btn-check radio-status" name="presensi[{{ $index }}][status]" id="st_{{ $santri->id }}_IZIN" value="IZIN" autocomplete="off" {{ $selectedStatus === 'IZIN' ? 'checked' : '' }}>
                                     <label class="btn btn-outline-info" for="st_{{ $santri->id }}_IZIN">Izin</label>
 
-                                    <input type="radio" class="btn-check radio-status" name="presensi[{{ $index }}][status]" id="st_{{ $santri->id }}_SAKIT" value="SAKIT" {{ $selectedStatus == 'SAKIT' ? 'checked' : '' }}>
+                                    <input type="radio" class="btn-check radio-status" name="presensi[{{ $index }}][status]" id="st_{{ $santri->id }}_SAKIT" value="SAKIT" autocomplete="off" {{ $selectedStatus === 'SAKIT' ? 'checked' : '' }}>
                                     <label class="btn btn-outline-warning" for="st_{{ $santri->id }}_SAKIT">Sakit</label>
 
-                                    <input type="radio" class="btn-check radio-status" name="presensi[{{ $index }}][status]" id="st_{{ $santri->id }}_ALFA" value="ALFA" {{ $selectedStatus == 'ALFA' ? 'checked' : '' }}>
+                                    <input type="radio" class="btn-check radio-status" name="presensi[{{ $index }}][status]" id="st_{{ $santri->id }}_ALFA" value="ALFA" autocomplete="off" {{ $selectedStatus === 'ALFA' ? 'checked' : '' }}>
                                     <label class="btn btn-outline-danger" for="st_{{ $santri->id }}_ALFA">Alfa</label>
                                 </div>
                             </td>
                             <td>
-                                <input type="text" name="presensi[{{ $index }}][komentar]" class="form-control form-control-sm" placeholder="Keterangan opsional jika izin/sakit">
+                                <input type="text" name="presensi[{{ $index }}][komentar]" class="form-control form-control-sm" placeholder="Keterangan (opsional)" value="{{ $selectedKomentar }}">
                             </td>
                         </tr>
                         @empty
@@ -243,7 +248,9 @@
 <script>
 function gantiTanggal() {
     const tanggal = document.getElementById('inputTanggal').value;
-    window.location.href = "{{ route('guru.presensi.create', $paketKelas->id) }}?tanggal=" + tanggal;
+    if (tanggal) {
+        window.location.href = "{{ route('guru.presensi.create', $paketKelas->id) }}?tanggal=" + encodeURIComponent(tanggal);
+    }
 }
 
 function setSemuaHadir() {

@@ -21,7 +21,6 @@ class DatabaseSeeder extends Seeder
             UserRoleSeeder::class,
             KurikulumPpgSeeder::class,
             BacaanSeeder::class,
-            // DataKBMSeeder::class,
         ]);
 
     }

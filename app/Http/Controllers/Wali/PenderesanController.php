@@ -126,7 +126,7 @@ class PenderesanController extends Controller
             ]
         );
 
-        return back()->with('success', 'Konfirmasi penderesan di rumah berhasil disimpan. Alhamdulillah Jazakumullahu khaira!');
+        return back()->with('success', 'Konfirmasi penderesan di rumah berhasil disimpan. Alhamdulillah Jazaa Kumullahu khaira!');
     }
 }
 

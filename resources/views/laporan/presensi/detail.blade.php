@@ -284,11 +284,11 @@
                                     </span>
                                 </td>
                                 <td>{{ $sesi->guru?->nama_gelar ?? $sesi->guru?->nama ?? '-' }}</td>
-                                <td><span class="badge bg-label-success">{{ $sesi->details->where('status', 'HADIR')->count() }} Generus</span></td>
-                                <td><span class="badge bg-label-warning">{{ $sesi->details->whereIn('status', ['IZIN', 'SAKIT'])->count() }} Generus</span></td>
-                                <td><span class="badge bg-label-danger">{{ $sesi->details->where('status', 'ALFA')->count() }} Generus</span></td>
+                                <td><span class="badge bg-label-success">{{ $sesi->details->filter(fn($d) => strtoupper(trim($d->status)) === 'HADIR')->count() }} Generus</span></td>
+                                <td><span class="badge bg-label-warning">{{ $sesi->details->filter(fn($d) => in_array(strtoupper(trim($d->status)), ['IZIN', 'SAKIT']))->count() }} Generus</span></td>
+                                <td><span class="badge bg-label-danger">{{ $sesi->details->filter(fn($d) => strtoupper(trim($d->status)) === 'ALFA')->count() }} Generus</span></td>
                                 <td class="text-center">
-                                    <a href="{{ route('guru.presensi.create', $paketKelas->id) }}?tanggal={{ $sesi->tanggal }}"
+                                    <a href="{{ route('guru.presensi.create', $paketKelas->id) }}?tanggal={{ \Carbon\Carbon::parse($sesi->tanggal)->format('Y-m-d') }}"
                                        class="btn btn-sm btn-icon btn-outline-warning"
                                        title="Lihat / Ubah Presensi Sesi Ini">
                                         <i class="bx bx-edit-alt fs-5"></i>
@@ -333,12 +333,12 @@
                             @endif
 
                             <div class="p-2 bg-light rounded d-flex justify-content-between text-center small mb-2">
-                                <span class="text-success fw-bold">{{ $sesi->details->where('status', 'HADIR')->count() }} Hadir</span>
-                                <span class="text-warning text-dark">{{ $sesi->details->whereIn('status', ['IZIN', 'SAKIT'])->count() }} I/S</span>
-                                <span class="text-danger">{{ $sesi->details->where('status', 'ALFA')->count() }} Alfa</span>
+                                <span class="text-success fw-bold">{{ $sesi->details->filter(fn($d) => strtoupper(trim($d->status)) === 'HADIR')->count() }} Hadir</span>
+                                <span class="text-warning text-dark">{{ $sesi->details->filter(fn($d) => in_array(strtoupper(trim($d->status)), ['IZIN', 'SAKIT']))->count() }} I/S</span>
+                                <span class="text-danger">{{ $sesi->details->filter(fn($d) => strtoupper(trim($d->status)) === 'ALFA')->count() }} Alfa</span>
                             </div>
 
-                            <a href="{{ route('guru.presensi.create', $paketKelas->id) }}?tanggal={{ $sesi->tanggal }}"
+                            <a href="{{ route('guru.presensi.create', $paketKelas->id) }}?tanggal={{ \Carbon\Carbon::parse($sesi->tanggal)->format('Y-m-d') }}"
                                class="btn btn-outline-warning btn-sm w-100 py-2 d-flex align-items-center justify-content-center fw-semibold">
                                 <i class="bx bx-edit-alt me-1 fs-5"></i> Lihat / Ubah Presensi Sesi Ini
                             </a>
