@@ -153,8 +153,8 @@
                     <td>
                         <strong class="text-wrap d-block mb-1">{{ $item->judul }}</strong>
                         @if($item->deskripsi)
-                            <small class="text-muted text-wrap d-block" style="font-size: 0.85rem;">
-                                {{ $item->deskripsi }}
+                            <small class="text-muted text-wrap d-block" style="font-size: 0.85rem; white-space: pre-line;">
+                                {!! $item->deskripsi ?? '-' !!}
                             </small>
                         @endif
                     </td>

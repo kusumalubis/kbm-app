@@ -88,7 +88,7 @@
                             </td>
                             <td>
                                 <span class="text-muted text-wrap d-block" style="font-size: 0.85rem;">
-                                    {{ $item->deskripsi ?? '-' }}
+                                    {!! $item->deskripsi ?? '-' !!}
                                 </span>
                             </td>
                         </tr>

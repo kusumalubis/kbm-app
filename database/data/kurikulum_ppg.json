@@ -137,18 +137,50 @@
             "urutan": 17
         },
         {
-            "pilar": "AKHLAQUL_KARIMAH",
-            "kategori_materi": "TATAKRAMA",
-            "judul": "Tatakrama Ta'dzim Kepada Orang Tua",
-            "deskripsi": "Mengucapkan salam, mencium tangan, bertutur kata sopan (boso), berjalan membungkuk, tidak sak-dek-sak-nyet.",
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Surga Neraka",
+            "deskripsi": "Mengetahui perbuatan baik yang berpahala dan memasukan ke Surga, Mengetahui perbuatan jelek yang berdosa dan memasukan kedalam Neraka",
             "teks_arab": null,
             "urutan": 18
         },
         {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham al-Qur'an dan al-Hadits",
+            "deskripsi": "Mengetahui kewajiban beribadah, Hafal Rukun Iman, Rukun Islam, Ihsan, Thoharoh & Sholat, serta Mengetahui QHJ",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "mengetahui dan hafal: 5 Bab, 4 Tali keimanan, Tri Sukses, 6 Thobiat Luhur",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Ta'dzim Kepada Orang Tua",
+            "deskripsi": "<b>Orang Tua:</b> Cium tangan, bicara halus (boso), bungkukkan badan saat lewat, segera datang saat dipanggil, pamit saat pergi, tidak menuntut, serta selalu bersyukur dan mendoakan. <br><b>Saudara:</b> Mengucapkan salam, salim pada yang lebih tua, bertutur kata sopan, serta saling mendoakan dan menyayangi.  <br><b>Guru & Mubaligh/Mubalighot:</b> Salam dan salim (sesuai muhrim), menghormati, memperhatikan pelajaran, serta berterima kasih dan mendoakan.  <br><b>Teman:</b> Menyapa dan jabat tangan, menjaga tutur kata (empan papan),  menghindari candaan berlebihan, ejekan, dan adu domba.  <br><b>Masjid & Tempat Belajar:</b> Duduk tenang, tidak gaduh/bermain di masjid, menjaga kebersihan, dan fokus saat belajar.   <br><b>Lingkungan & Alam:</b> Buang sampah pada tempatnya, tidak merusak tanaman, dan tidak menyakiti hewan.",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
             "pilar": "KEMANDIRIAN",
             "kategori_materi": "KEMANDIRIAN",
-            "judul": "Kemandirian Pribadi Harian",
-            "deskripsi": "Makan-minum mandiri, mandi mandiri, buang air mandiri, memakai pakaian dengan benar.",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Bisa Makan-minum, Mandi, memakai pakaian, dan BAB-BAK secara mandiri. <br><b>Dalam Keluarga :</b> Meletakan peralatan makan yang habis dipakai maupun pakaian kotor di tempatnya. <br><b>Lingkungan Jamaah dan Sekolah :</b> Bisa menata dan merapikan perlengkapan pengajian/sekolah, Tidak ditunggui orang tua ketika di pengajian/sekolah",
             "teks_arab": null,
             "urutan": 19
         }
@@ -209,6 +241,54 @@
             "deskripsi": "Hafal do'a keluar WC (HR. Tirmidzi).",
             "teks_arab": "غُفْرَانَكَ",
             "urutan": 7
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Surga Neraka",
+            "deskripsi": "Mengetahui perbuatan baik yang berpahala dan memasukan ke Surga, Mengetahui perbuatan jelek yang berdosa dan memasukan kedalam Neraka",
+            "teks_arab": null,
+            "urutan": 18
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham al-Qur'an dan al-Hadits",
+            "deskripsi": "Mengetahui kewajiban beribadah, Hafal Rukun Iman, Rukun Islam, Ihsan, Thoharoh & Sholat, serta Mengetahui QHJ",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "mengetahui dan hafal: 5 Bab, 4 Tali keimanan, Tri Sukses, 6 Thobiat Luhur",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Ta'dzim Kepada Orang Tua",
+            "deskripsi": "<b>Orang Tua:</b> Cium tangan, bicara halus (boso), bungkukkan badan saat lewat, segera datang saat dipanggil, pamit saat pergi, tidak menuntut, serta selalu bersyukur dan mendoakan. <br><b>Saudara:</b> Mengucapkan salam, salim pada yang lebih tua, bertutur kata sopan, serta saling mendoakan dan menyayangi.  <br><b>Guru & Mubaligh/Mubalighot:</b> Salam dan salim (sesuai muhrim), menghormati, memperhatikan pelajaran, serta berterima kasih dan mendoakan.  <br><b>Teman:</b> Menyapa dan jabat tangan, menjaga tutur kata (empan papan),  menghindari candaan berlebihan, ejekan, dan adu domba.  <br><b>Masjid & Tempat Belajar:</b> Duduk tenang, tidak gaduh/bermain di masjid, menjaga kebersihan, dan fokus saat belajar.   <br><b>Lingkungan & Alam:</b> Buang sampah pada tempatnya, tidak merusak tanaman, dan tidak menyakiti hewan.",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Bisa Makan-minum, Mandi, memakai pakaian, dan BAB-BAK secara mandiri. <br><b>Dalam Keluarga :</b> Meletakan peralatan makan yang habis dipakai maupun pakaian kotor di tempatnya. <br><b>Lingkungan Jamaah dan Sekolah :</b> Bisa menata dan merapikan perlengkapan pengajian/sekolah, Tidak ditunggui orang tua ketika di pengajian/sekolah",
+            "teks_arab": null,
+            "urutan": 19
         }
     ],
     "Kelas 1 Semester 1": [
@@ -323,6 +403,62 @@
             "deskripsi": "Hafal do'a keluar rumah (HR. Tirmidzi).",
             "teks_arab": "بِسْمِ اللَّهِ تَوَكَّلْنَا عَلَى اللَّهِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
             "urutan": 14
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Sholat Berjama'ah dan Dzikir setelah sholat",
+            "deskripsi": "Memahami dan mempraktikkan Sholat berjama'ah serta Dzikir dan Do'a selesai Sholat",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Puasa",
+            "deskripsi": "Memahami kewajiban puasa romadhon dan belajar berpuasa",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "mengetahui Batas-batas/Garis-garisnya Allah",
+            "deskripsi": "Faham Halal-Haram, Taat-Maksiyat, Dosa-Neraka, Najis-Suci dll",
+            "teks_arab": null,
+            "urutan": 18
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "Mengetahui pengertian jama'ah yaitu menetapi qur'an hadits dan harus dalam bentuk dan praktik yang Nabi Ajarkan",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Dalam Segala Aspek/Kondisi",
+            "deskripsi": "Bertata krama kepada orang tua, saudara, guru/mubaligh/ulil amri, teman, tamu/bertamu, Tatakrama tidur/berpakaian/menguap/bersin.",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Bisa Makan-minum, Mandi, memakai pakaian, dan BAB-BAK secara mandiri. <br><b>Dalam Keluarga :</b> Meletakan peralatan makan yang habis dipakai maupun pakaian kotor di tempatnya. Membuang sampah pada tempatnya, Merapikan tempat tidur, Menata buku/kitab, peralatan dan tempat belajar <br><b>Lingkungan Jamaah dan Sekolah :</b> Bisa menata dan merapikan perlengkapan pengajian/sekolah, Tidak ditunggui orang tua ketika di pengajian/sekolah",
+            "teks_arab": null,
+            "urutan": 19
         }
     ],
     "Kelas 1 Semester 2": [
@@ -389,6 +525,70 @@
             "deskripsi": "Hafal do'a buka puasa (HR. Abu Dawud).",
             "teks_arab": "اللَّهُمَّ لَكَ صُمْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ",
             "urutan": 8
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Sholat Berjama'ah dan Dzikir setelah sholat",
+            "deskripsi": "Memahami dan mempraktikkan Sholat berjama'ah serta Dzikir dan Do'a selesai Sholat, Praktik mensucikan najis BAB-BAK, Praktik puasa romadhon",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Puasa",
+            "deskripsi": "Memahami kewajiban puasa romadhon dan belajar berpuasa",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "mengetahui Batas-batas/Garis-garisnya Allah",
+            "deskripsi": "Faham Halal-Haram, Taat-Maksiyat, Dosa-Neraka, Najis-Suci dll. Bisa mengetahui tatacara bersuci dari BAB-BAK",
+            "teks_arab": null,
+            "urutan": 18
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Surga Neraka",
+            "deskripsi": "Mengetahui akibat amal baik dan buruk. Mengetahui dan hafal enam alam kehidupan manusia (alam ruh, alam Rahim, alam dunia, alam kubur, alam qiyamat, dan alam akhirot)",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "Mengetahui pengertian jama'ah yaitu menetapi qur'an hadits dan harus dalam bentuk dan praktik yang sesuai dengan yang Nabi Ajarkan",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Dalam Segala Aspek/Kondisi",
+            "deskripsi": "Bertata krama kepada orang tua, saudara, guru/mubaligh/ulil amri, teman, tamu/bertamu, Tatakrama tidur/berpakaian/menguap/bersin.",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Menempatkan pakaian bersih dan kotor sesuai tempatnya, mengatur waktu ibadah, mencuci alat makan, menyiapkan alat sekolah/mengaji <br><b>Dalam Keluarga :</b> Menyapu lantai rumah <br><b>Lingkungan Jamaah dan Sekolah :</b> Bisa menata dan merapikan perlengkapan pengajian/sekolah, Tidak ditunggui orang tua ketika di pengajian/sekolah",
+            "teks_arab": null,
+            "urutan": 19
         }
     ],
     "Kelas 2 Semester 1": [
@@ -455,6 +655,70 @@
             "deskripsi": "Do'a mohon kesehatan, iffah, amanah, budi luhur & ridho qodar (HR. Bukhari).",
             "teks_arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الصِّحَّةَ وَالْعِفَّةَ وَالْأَمَانَةَ وَحُسْنَ الْخُلُقِ وَالرِّضَا بِالْقَدَرِ",
             "urutan": 8
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Sholat Berjama'ah dan Dzikir setelah sholat",
+            "deskripsi": "Memahami dan mempraktikkan Sholat berjama'ah serta Dzikir dan Do'a selesai Sholat, Praktik mensucikan najis BAB-BAK, Praktik puasa romadhon",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Puasa",
+            "deskripsi": "Memahami kewajiban puasa romadhon dan belajar berpuasa",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "mengetahui Batas-batas/Garis-garisnya Allah",
+            "deskripsi": "Faham Halal-Haram, Taat-Maksiyat, Dosa-Neraka, Najis-Suci dll. Bisa mengetahui tatacara bersuci dari BAB-BAK",
+            "teks_arab": null,
+            "urutan": 18
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Surga Neraka",
+            "deskripsi": "Mengetahui akibat amal baik dan buruk. Mengetahui dan hafal enam alam kehidupan manusia (alam ruh, alam Rahim, alam dunia, alam kubur, alam qiyamat, dan alam akhirot)",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "Mengetahui pengertian jama'ah yaitu menetapi qur'an hadits dan harus dalam bentuk dan praktik yang sesuai dengan yang Nabi Ajarkan",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Dalam Segala Aspek/Kondisi",
+            "deskripsi": "Bertata krama kepada orang tua, saudara, guru/mubaligh/ulil amri, teman, tamu/bertamu, Tatakrama tidur/berpakaian/menguap/bersin.",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Menempatkan pakaian bersih dan kotor sesuai tempatnya, mengatur waktu ibadah, mencuci alat makan, menyiapkan alat sekolah/mengaji <br><b>Dalam Keluarga :</b> Menyapu lantai rumah <br><b>Lingkungan Jamaah dan Sekolah :</b> Bisa menata dan merapikan perlengkapan pengajian/sekolah, Tidak ditunggui orang tua ketika di pengajian/sekolah",
+            "teks_arab": null,
+            "urutan": 19
         }
     ],
     "Kelas 2 Semester 2": [
@@ -571,6 +835,62 @@
             "deskripsi": "Hafal do'a naik kendaraan darat/laut/udara (HR. Tirmidzi).",
             "teks_arab": "بِسْمِ اللَّهِ (٣×) الْحَمْدُ لِلَّهِ ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ\n\nالْحَمْدُ لِلَّهِ (٣×) ، اللَّهُ أَكْبَرُ (٣×) ، سُبْحَانَكَ إِنِّي قَدْ ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوْبَ إِلَّا أَنْتَ",
             "urutan": 8
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Akidah",
+            "deskripsi": "Kemurnian Ibadah (tidak dicampur Bid'ah khurofat, syirik, takhoyul), Sholat sunnah rawatib, kefadolan puasa, memahami bab Mahrom",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Surga Neraka",
+            "deskripsi": "Mengetahui akibat amal baik dan buruk. Mengetahui dan hafal enam alam kehidupan manusia (alam ruh, alam Rahim, alam dunia, alam kubur, alam qiyamat, dan alam akhirot), Mengetahui tujuan ibadah",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "Mengetahui pengertian jama'ah yaitu menetapi qur'an hadits dan harus dalam bentuk dan praktik yang sesuai dengan yang Nabi Ajarkan",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Praktik Ibadah",
+            "deskripsi": "Praktik sholat sunnah rawatib, menjaga pergaulan laki-laki dan perempuan",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, dan dermawan kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Dalam Segala Aspek/Kondisi",
+            "deskripsi": "Bertata krama kepada orang tua, saudara, guru/mubaligh/ulil amri, teman, tamu/bertamu, Tatakrama tidur/berpakaian/menguap/bersin, Tatakrama makan bersama, mencari ilmu dll",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Menempatkan pakaian bersih dan kotor sesuai tempatnya, melipat dan merapikan pakaian, mengatur waktu ibadah, mencuci alat makan, menyiapkan alat sekolah/mengaji <br><b>Dalam Keluarga :</b> Menyapu lantai rumah <br><b>Lingkungan Jamaah dan Sekolah :</b> Tanggap terhadap hal yang isrof/mubadzir",
+            "teks_arab": null,
+            "urutan": 19
         }
     ],
     "Kelas 3 Semester 2": [
@@ -637,6 +957,62 @@
             "deskripsi": "Do'a perlindungan siksa kubur dan fitnah Dajjal (HR. Bukhari).",
             "teks_arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَفِتْنَةِ الْمَمَاتِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْمَأْثَمِ وَالْمَغْرَمِ",
             "urutan": 8
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Akidah",
+            "deskripsi": "Kemurnian Ibadah (tidak dicampur Bid'ah khurofat, syirik, takhoyul), Sholat sunnah rawatib, kefadolan puasa, memahami bab Mahrom",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Surga Neraka",
+            "deskripsi": "Mengetahui akibat amal baik dan buruk. Mengetahui dan hafal enam alam kehidupan manusia (alam ruh, alam Rahim, alam dunia, alam kubur, alam qiyamat, dan alam akhirot), Mengetahui tujuan ibadah",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "Mengetahui pengertian jama'ah yaitu menetapi qur'an hadits dan harus dalam bentuk dan praktik yang sesuai dengan yang Nabi Ajarkan",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Praktik Ibadah",
+            "deskripsi": "Praktik sholat sunnah rawatib, menjaga pergaulan laki-laki dan perempuan",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, dan dermawan kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Dalam Segala Aspek/Kondisi",
+            "deskripsi": "Bertata krama kepada orang tua, saudara, guru/mubaligh/ulil amri, teman, tamu/bertamu, Tatakrama tidur/berpakaian/menguap/bersin, Tatakrama makan bersama, mencari ilmu dll",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Menempatkan pakaian bersih dan kotor sesuai tempatnya, melipat dan merapikan pakaian, mengatur waktu ibadah, mencuci alat makan, menyiapkan alat sekolah/mengaji <br><b>Dalam Keluarga :</b> Menyapu lantai rumah <br><b>Lingkungan Jamaah dan Sekolah :</b> Tanggap terhadap hal yang isrof/mubadzir",
+            "teks_arab": null,
+            "urutan": 19
         }
     ],
     "Kelas 4 Semester 1": [
@@ -703,6 +1079,70 @@
             "deskripsi": "Hafal do'a perlindungan nifaq, akhlak buruk, dan sempitnya rezeki.",
             "teks_arab": "اللَّهُمَّ إِنِّي أَعُوْذُ بِكَ مِنَ النِّفَاقِ وَسُوءِ الْأَخْلَاقِ وَضَيْقِ الْأَرْزَاقِ",
             "urutan": 8
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Keagamaan",
+            "deskripsi": "Kemurnian Ibadah (tidak dicampur Bid'ah khurofat, syirik, takhoyul), Sholat sunnah rawatib, kefadolan puasa, memahami bab Mahrom. Faham Ilmu manqul, musnad, muttashil Manqul artinya berguru yaitu terjadinya pemindahan ilmu dari guru kepada murid Musnad muttasil artinya bersandar kepada guru secara sambung-bersambung sampai kepada Rosululloh SAW",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Keagamaan",
+            "deskripsi": "memahami bab mandi junub, hukum haid, mani, madzi, wadhi, Aurot",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Surga Neraka",
+            "deskripsi": "Mengetahui akibat amal baik dan buruk. Mengetahui dan hafal enam alam kehidupan manusia (alam ruh, alam Rahim, alam dunia, alam kubur, alam qiyamat, dan alam akhirot), Mengetahui tujuan ibadah",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "Mengetahui pengertian jama'ah yaitu menetapi qur'an hadits dan harus dalam bentuk dan praktik yang sesuai dengan yang Nabi Ajarkan",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Praktik Ibadah",
+            "deskripsi": "Praktik sholat Dhuha, mandi junub, dan berpakaian syar'i",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, dan dermawan kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Dalam Segala Aspek/Kondisi",
+            "deskripsi": "Bertata krama kepada orang tua, saudara, guru/mubaligh/ulil amri, teman, tamu/bertamu, Tatakrama tidur/berpakaian/menguap/bersin, Tatakrama makan bersama, mencari ilmu dll",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Mengurangi jajan, membiasakan menabung <br><b>Dalam Keluarga :</b> Menyapu lantai rumah <br><b>Lingkungan Jamaah dan Sekolah :</b> Tanggap terhadap hal yang isrof/mubadzir",
+            "teks_arab": null,
+            "urutan": 19
         }
     ],
     "Kelas 4 Semester 2": [
@@ -785,6 +1225,70 @@
             "deskripsi": "Hafal do'a perlindungan duka, malas, bakhil, dan lilitan hutang (HR. Bukhari).",
             "teks_arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَالْعَجْزِ وَالْكَسَلِ وَالْبُخْلِ وَالْجُبْنِ وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
             "urutan": 10
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Keagamaan",
+            "deskripsi": "Kemurnian Ibadah (tidak dicampur Bid'ah khurofat, syirik, takhoyul), Sholat sunnah rawatib, kefadolan puasa, memahami bab Mahrom. Faham Ilmu manqul, musnad, muttashil Manqul artinya berguru yaitu terjadinya pemindahan ilmu dari guru kepada murid Musnad muttasil artinya bersandar kepada guru secara sambung-bersambung sampai kepada Rosululloh SAW",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Keagamaan",
+            "deskripsi": "memahami bab mandi junub, hukum haid, mani, madzi, wadhi, Aurot",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Surga Neraka",
+            "deskripsi": "Mengetahui akibat amal baik dan buruk. Mengetahui dan hafal enam alam kehidupan manusia (alam ruh, alam Rahim, alam dunia, alam kubur, alam qiyamat, dan alam akhirot), Mengetahui tujuan ibadah",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "Mengetahui pengertian jama'ah yaitu menetapi qur'an hadits dan harus dalam bentuk dan praktik yang sesuai dengan yang Nabi Ajarkan",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Praktik Ibadah",
+            "deskripsi": "Praktik sholat Dhuha, mandi junub, dan berpakaian syar'i",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, dan dermawan kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Dalam Segala Aspek/Kondisi",
+            "deskripsi": "Bertata krama kepada orang tua, saudara, guru/mubaligh/ulil amri, teman, tamu/bertamu, Tatakrama tidur/berpakaian/menguap/bersin, Tatakrama makan bersama, mencari ilmu dll",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Mengurangi jajan, membiasakan menabung <br><b>Dalam Keluarga :</b> Menyapu lantai rumah <br><b>Lingkungan Jamaah dan Sekolah :</b> Tanggap terhadap hal yang isrof/mubadzir",
+            "teks_arab": null,
+            "urutan": 19
         }
     ],
     "Kelas 5 Semester 1": [
@@ -915,9 +1419,96 @@
             "deskripsi": "Dalil taat kepada Allah, Rasul, dan Ulil Amri (QS. An-Nisa: 59).",
             "teks_arab": "يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنْكُمْ",
             "urutan": 16
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Keagamaan",
+            "deskripsi": "Kemurnian Ibadah (tidak dicampur Bid'ah khurofat, syirik, takhoyul), Sholat sunnah rawatib, kefadolan puasa, memahami bab Mahrom. Faham Ilmu manqul, musnad, muttashil Manqul artinya berguru yaitu terjadinya pemindahan ilmu dari guru kepada murid Musnad muttasil artinya bersandar kepada guru secara sambung-bersambung sampai kepada Rosululloh SAW",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Keagamaan",
+            "deskripsi": "memahami bab mandi junub, hukum haid, mani, madzi, wadhi, Aurot",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Materi Al-Qur'an",
+            "deskripsi": "Makna Al-Quran Juz 30 (Q.S Al Balad s.d An Naas)",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Materi Al-hadits",
+            "deskripsi": "Memberikan makna Hadits Himpunan Kitabussolah (Hadits-Hadits pilihan : bab thoharoh, bab sholat, bab dzikir setelah sholat)",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "Mengetahui pengertian jama'ah yaitu menetapi qur'an hadits dan harus dalam bentuk dan praktik yang sesuai dengan yang Nabi Ajarkan. memahami struktur kepengurusan dalam Jamaah, 5 Syarat Kerukunan, Fatonah, Bitonah, Budi Luhur, 4 Maqodirulloh",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Surga Neraka",
+            "deskripsi": "Mengetahui tentang sakdermo karena Alloh ( bisa menerima dengan lapang dada/dengan senang dan dikerjakan dengan sak pol kemampuan )",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Qur'an Hadits",
+            "deskripsi": "Mengetahui haromnya adat jahiliyyah Mengetahui bahwa melakukan adat jahiliyah ( ulang tahun, valentine day dll ) itu bisa merusak amal kebajikan. Mengetahui tentang macam-macam dosa besar dan akibatnya",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Praktik Ibadah",
+            "deskripsi": "Praktik sholat Rawatib-Dhuha-Tahajjud, mandi junub, dan berpakaian syar'i",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, dan dermawan kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar <br> dll.",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Dalam Segala Aspek/Kondisi",
+            "deskripsi": "Bertata krama kepada orang tua, saudara, guru/mubaligh/ulil amri, teman, tamu/bertamu, Tatakrama tidur/berpakaian/menguap/bersin, Tatakrama makan bersama, mencari ilmu dll",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Mengurangi jajan, membiasakan menabung <br><b>Dalam Keluarga :</b> Menyapu lantai rumah <br><b>Lingkungan Jamaah dan Sekolah :</b> Tanggap terhadap hal yang isrof/mubadzir",
+            "teks_arab": null,
+            "urutan": 19
         }
     ],
-
     "Kelas 5 Semester 2": [
         {
             "pilar": "ALIM_FAQIH",
@@ -1014,9 +1605,96 @@
             "deskripsi": "Hafal dalil perintah berdo'a (QS. Ghafir: 60).",
             "teks_arab": "وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ",
             "urutan": 12
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Keagamaan",
+            "deskripsi": "Kemurnian Ibadah (tidak dicampur Bid'ah khurofat, syirik, takhoyul), Sholat sunnah rawatib, kefadolan puasa, memahami bab Mahrom. Faham Ilmu manqul, musnad, muttashil Manqul artinya berguru yaitu terjadinya pemindahan ilmu dari guru kepada murid Musnad muttasil artinya bersandar kepada guru secara sambung-bersambung sampai kepada Rosululloh SAW",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Keagamaan",
+            "deskripsi": "memahami bab mandi junub, hukum haid, mani, madzi, wadhi, Aurot",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Materi Al-Qur'an",
+            "deskripsi": "Makna Al-Quran Juz 30 (Q.S Al Balad s.d An Naas)",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Materi Al-hadits",
+            "deskripsi": "Memberikan makna Hadits Himpunan Kitabussolah (Hadits-Hadits pilihan : bab thoharoh, bab sholat, bab dzikir setelah sholat)",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "Mengetahui pengertian jama'ah yaitu menetapi qur'an hadits dan harus dalam bentuk dan praktik yang sesuai dengan yang Nabi Ajarkan. memahami struktur kepengurusan dalam Jamaah, 5 Syarat Kerukunan, Fatonah, Bitonah, Budi Luhur, 4 Maqodirulloh",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Surga Neraka",
+            "deskripsi": "Mengetahui tentang sakdermo karena Alloh ( bisa menerima dengan lapang dada/dengan senang dan dikerjakan dengan sak pol kemampuan )",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Qur'an Hadits",
+            "deskripsi": "Mengetahui haromnya adat jahiliyyah Mengetahui bahwa melakukan adat jahiliyah ( ulang tahun, valentine day dll ) itu bisa merusak amal kebajikan. Mengetahui tentang macam-macam dosa besar dan akibatnya",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Praktik Ibadah",
+            "deskripsi": "Praktik Doa dan Sholat Malam/Tahajjud. menjaga diri dari lahan, kemaksiyatan, keharaman",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, dan dermawan kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar <br> dll.",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Dalam Segala Aspek/Kondisi",
+            "deskripsi": "Bertata krama kepada orang tua, saudara, guru/mubaligh/ulil amri, teman, tamu/bertamu, Tatakrama tidur/berpakaian/menguap/bersin, Tatakrama makan bersama, mencari ilmu dll",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Mengurangi jajan, membiasakan menabung <br><b>Dalam Keluarga :</b> Menyapu lantai rumah <br><b>Lingkungan Jamaah dan Sekolah :</b> Tanggap terhadap hal yang isrof/mubadzir",
+            "teks_arab": null,
+            "urutan": 19
         }
     ],
-
     "Kelas 6 Semester 1": [
         {
             "pilar": "ALIM_FAQIH",
@@ -1105,6 +1783,94 @@
             "deskripsi": "Dalil Kemandirian.",
             "teks_arab": "إِذَا كَانَ فِي آخِرِ الزَّمَانِ لَابُدَّ لِلنَّاسِ مِنَ الدَّرَاهِمِ وَالدَّنَانِيْرِ يُقِيْمُ الرَّجُلُ بِهَا دِيْنَهُ وَدُنْيَاهُ رواه الطبراني \nأَعْظَمُ النَّاسِ هَمًّا الْمُؤْمِنُ الَّذِي يَهُمُّ بِأَمْرِ دُنْيَاهُ وَأُخْرَتِهِ رواه ابن ماجه",
             "urutan": 11
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Keagamaan",
+            "deskripsi": "Kemurnian Ibadah (tidak dicampur Bid'ah khurofat, syirik, takhoyul), Sholat sunnah rawatib, kefadolan puasa, memahami bab Mahrom. Faham Ilmu manqul, musnad, muttashil Manqul artinya berguru yaitu terjadinya pemindahan ilmu dari guru kepada murid Musnad muttasil artinya bersandar kepada guru secara sambung-bersambung sampai kepada Rosululloh SAW",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Keagamaan",
+            "deskripsi": "memahami bab mandi junub, hukum haid, mani, madzi, wadhi, Aurot",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Materi Al-Qur'an",
+            "deskripsi": "Makna Al-Quran Juz 30 (Q.S Al Balad s.d An Naas)",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Materi Al-hadits",
+            "deskripsi": "Memberikan makna Hadits Himpunan Kitabussolah (Hadits-Hadits pilihan : bab thoharoh, bab sholat, bab dzikir setelah sholat)",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "Mengetahui pengertian jama'ah yaitu menetapi qur'an hadits dan harus dalam bentuk dan praktik yang sesuai dengan yang Nabi Ajarkan. memahami struktur kepengurusan dalam Jamaah, 5 Syarat Kerukunan, Fatonah, Bitonah, Budi Luhur, 4 Maqodirulloh",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Surga Neraka",
+            "deskripsi": "Mengetahui tentang sakdermo karena Alloh ( bisa menerima dengan lapang dada/dengan senang dan dikerjakan dengan sak pol kemampuan )",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Qur'an Hadits",
+            "deskripsi": "Mengetahui haromnya adat jahiliyyah Mengetahui bahwa melakukan adat jahiliyah ( ulang tahun, valentine day dll ) itu bisa merusak amal kebajikan. Mengetahui tentang macam-macam dosa besar dan akibatnya",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Praktik Ibadah",
+            "deskripsi": "Praktik Doa dan Sholat Malam/Tahajjud. menjaga diri dari lahan, kemaksiyatan, keharaman",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, dan dermawan kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar <br> dll.",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Dalam Segala Aspek/Kondisi",
+            "deskripsi": "Bertata krama kepada orang tua, saudara, guru/mubaligh/ulil amri, teman, tamu/bertamu, Tatakrama tidur/berpakaian/menguap/bersin, Tatakrama makan bersama, mencari ilmu dll",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Mengurangi jajan, membiasakan menabung <br><b>Dalam Keluarga :</b> Menyapu lantai rumah, membantu kerepotan orang tua <br><b>Lingkungan Jamaah dan Sekolah :</b> Tanggap terhadap hal yang isrof/mubadzir",
+            "teks_arab": null,
+            "urutan": 19
         }
     ],
     "Kelas 6 Semester 2": [
@@ -1203,6 +1969,94 @@
             "deskripsi": "Sungguh beruntung/menang orang yang hidup sederhana lagi bersungguh-sungguh. (HR. Ahmad)",
             "teks_arab": "قَدْ أَفْلَحَ الْمُزْهِدُ الْمُجْهِدُ",
             "urutan": 12
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Keagamaan",
+            "deskripsi": "Kemurnian Ibadah (tidak dicampur Bid'ah khurofat, syirik, takhoyul), Sholat sunnah rawatib, kefadolan puasa, memahami bab Mahrom. Faham Ilmu manqul, musnad, muttashil Manqul artinya berguru yaitu terjadinya pemindahan ilmu dari guru kepada murid Musnad muttasil artinya bersandar kepada guru secara sambung-bersambung sampai kepada Rosululloh SAW",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Dasar Keagamaan",
+            "deskripsi": "memahami bab mandi junub, hukum haid, mani, madzi, wadhi, Aurot",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Materi Al-Qur'an",
+            "deskripsi": "Makna Al-Quran Juz 30 (Q.S Al Balad s.d An Naas)",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "KEILMUAN",
+            "judul": "Materi Al-hadits",
+            "deskripsi": "Memberikan makna Hadits Himpunan Kitabussolah (Hadits-Hadits pilihan : bab thoharoh, bab sholat, bab dzikir setelah sholat)",
+            "teks_arab": null,
+            "urutan": 19
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham jama'ah",
+            "deskripsi": "Mengetahui pengertian jama'ah yaitu menetapi qur'an hadits dan harus dalam bentuk dan praktik yang sesuai dengan yang Nabi Ajarkan. memahami struktur kepengurusan dalam Jamaah, 5 Syarat Kerukunan, Fatonah, Bitonah, Budi Luhur, 4 Maqodirulloh",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Surga Neraka",
+            "deskripsi": "Mengetahui tentang sakdermo karena Alloh ( bisa menerima dengan lapang dada/dengan senang dan dikerjakan dengan sak pol kemampuan )",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Faham Qur'an Hadits",
+            "deskripsi": "Mengetahui haromnya adat jahiliyyah Mengetahui bahwa melakukan adat jahiliyah ( ulang tahun, valentine day dll ) itu bisa merusak amal kebajikan. Mengetahui tentang macam-macam dosa besar dan akibatnya",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "ALIM_FAQIH",
+            "kategori_materi": "FAHAM AGAMA",
+            "judul": "Praktik Ibadah",
+            "deskripsi": "Praktik Doa dan Sholat Malam/Tahajjud. menjaga diri dari lahan, kemaksiyatan, keharaman",
+            "teks_arab": null,
+            "urutan": 20
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "AKHLAQ",
+            "judul": "Tatakrama Pribadi, Keluarga, Majlis, Masyarakat, & Lingkungan",
+            "deskripsi": "<b>Pribadi : </b>Mengenal sifat jujur, amanah, mujhid-muzhid (6 Thobiat Luhur), ramah, sopan-santun dan sifat/sikap baik lainnya. Hindari : Amarah, dendam, irihati, bohong, kikir/pelit, serakah/rakus, menghina, mencela, meremehkan, jahil/usil, mengumpat/misuh, dan sifat/sikap buruk lainnya. <br><b>Keluarga : </b> Taat, ta'dhim, bersyukur, tawadu'/rendah hati, pemaaf, saling hormat dan menyayangi.<br><b>Ulil Amri, Guru : </b>Bersyukur atas bimbingan/ilmu, ta'dhim/hormat, ta'at, tawadu'.<br><b>Masyarakat :menerapkan 6 Tobiat luhur, hormat, dermawan, tawadu', pemaaf, dan dermawan kepada Teman, Tetangga maupun Tamu.<br><b>Lingkungan : </b>Mengenal cinta alam sekitar <br> dll.",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "AKHLAQUL_KARIMAH",
+            "kategori_materi": "TATAKRAMA",
+            "judul": "Tatakrama Dalam Segala Aspek/Kondisi",
+            "deskripsi": "Bertata krama kepada orang tua, saudara, guru/mubaligh/ulil amri, teman, tamu/bertamu, Tatakrama tidur/berpakaian/menguap/bersin, Tatakrama makan bersama, mencari ilmu dll",
+            "teks_arab": null,
+            "urutan": 21
+        },
+        {
+            "pilar": "KEMANDIRIAN",
+            "kategori_materi": "KEMANDIRIAN",
+            "judul": "Kemandirian Pribadi-Keluarga-Sosial",
+            "deskripsi": "<b>Kemandirian Pribadi :</b> Mengurangi jajan, membiasakan menabung <br><b>Dalam Keluarga :</b> Menyapu lantai rumah, membantu kerepotan orang tua, mengasuh adik. <br><b>Lingkungan Jamaah dan Sekolah :</b> Tanggap terhadap hal yang isrof/mubadzir",
+            "teks_arab": null,
+            "urutan": 19
         }
     ]
 }
