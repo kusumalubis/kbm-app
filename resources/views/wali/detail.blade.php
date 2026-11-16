@@ -311,7 +311,7 @@
                             <td><span class="badge bg-label-info">{{ str_replace('_', ' ', $materi->pilar) }}</span></td>
                             <td>
                                 <strong>{{ $materi->judul }}</strong>
-                                <br><small class="text-muted">{!! $item->deskripsi !!}</small>
+                                <br><small class="text-muted">{!! $materi->deskripsi !!}</small>
                                 @if($materi->teks_arab)
                                     <div class="mt-2 p-2 bg-light rounded text-end" dir="rtl" style="font-family: 'Amiri', serif; font-size: 1.1rem;">
                                         {!! nl2br(e($materi->teks_arab)) !!}
@@ -369,7 +369,7 @@
                         @endif
 
                         @if($materi->deskripsi)
-                            <small class="text-muted d-block mb-2">{!! $item->deskripsi !!}</small>
+                            <small class="text-muted d-block mb-2">{!! $materi->deskripsi !!}</small>
                         @endif
 
                         @if($isLulus && $prog->tgl_lulus)

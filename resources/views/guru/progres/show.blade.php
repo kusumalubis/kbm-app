@@ -188,7 +188,7 @@
                                             {{ $materi->teks_arab }}
                                         </div>
                                     @endif
-                                    <small class="text-muted d-block">{{ $materi->deskripsi }}</small>
+                                    <small class="text-muted d-block">{!! $materi->deskripsi !!}</small>
                                 </td>
                                 <td>
                                     @if($isLulus)
@@ -261,7 +261,7 @@
                         @endif
 
                         @if($materi->deskripsi)
-                            <small class="text-muted d-block mb-2">{{ $materi->deskripsi }}</small>
+                            <small class="text-muted d-block mb-2">{!! $materi->deskripsi !!}</small>
                         @endif
 
                         @if($isLulus)

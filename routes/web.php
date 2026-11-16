@@ -54,6 +54,7 @@ Route::middleware('auth')->group(function () {
         Route::get('/presensi', [PresensiController::class, 'index'])->name('presensi.index');
         Route::get('/presensi/{paketKelas}/input', [PresensiController::class, 'create'])->name('presensi.create');
         Route::post('/presensi/{paketKelas}/store', [PresensiController::class, 'store'])->name('presensi.store');
+        Route::delete('/presensi/sesi/{kehadiran}', [PresensiController::class, 'destroy'])->name('presensi.destroy');
         Route::get('/presensi/{paketKelas}/rekap', [PresensiController::class, 'rekap'])->name('presensi.rekap'); // <-- Route Rekap
         Route::get('/presensi/{paketKelas}/bacaan', [LogBacaanController::class, 'paket'])->name('presensi.bacaan'); // <-- Route Log Bacaan per Paket Kelas
 

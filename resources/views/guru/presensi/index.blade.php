@@ -74,6 +74,9 @@
                                     <a href="{{ route('guru.presensi.create', $paket->id) }}" class="btn btn-sm {{ $paket->sudah_presensi_hari_ini ? 'btn-outline-primary' : 'btn-primary' }}">
                                         <i class="bx bx-check-square me-1"></i> {{ $paket->sudah_presensi_hari_ini ? 'Edit Presensi' : 'Input Presensi' }}
                                     </a>
+                                    <a href="{{ route('guru.presensi.rekap', $paket->id) }}" class="btn btn-sm btn-outline-info" title="Lihat & Kelola Riwayat Pertemuan">
+                                        <i class="bx bx-history me-1"></i> Riwayat
+                                    </a>
                                 </div>
                             </td>
                         </tr>
@@ -126,6 +129,11 @@
                             class="btn {{ $paket->sudah_presensi_hari_ini ? 'btn-outline-primary' : 'btn-primary' }} flex-fill d-flex align-items-center justify-content-center py-2 fw-semibold">
                                 <i class="bx bx-check-square me-1 fs-5"></i>
                                 {{ $paket->sudah_presensi_hari_ini ? 'Edit Presensi' : 'Input Presensi' }}
+                            </a>
+                            <a href="{{ route('guru.presensi.rekap', $paket->id) }}"
+                            class="btn btn-outline-info d-flex align-items-center justify-content-center py-2 px-3 fw-semibold"
+                            title="Riwayat Pertemuan">
+                                <i class="bx bx-history fs-5"></i>
                             </a>
                         </div>
 

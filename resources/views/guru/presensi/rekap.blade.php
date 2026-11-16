@@ -29,95 +29,6 @@
     </div>
 </div>
 
-<!-- Tabel Rekap Persentase Tiap Generus -->
-<div class="card mb-4">
-    <div class="card-header border-bottom">
-        <h5 class="card-title mb-0">Statistik Kehadiran Generus</h5>
-    </div>
-
-    <!-- Tampilan Desktop (Tabel Generus) -->
-    <div class="table-responsive text-nowrap d-none d-md-block">
-        <table class="table table-hover align-middle">
-            <thead class="table-light">
-                <tr>
-                    <th style="width: 5%">No</th>
-                    <th>Nama Generus</th>
-                    <th>Jenjang Materi</th>
-                    <th class="text-center text-success">Hadir</th>
-                    <th class="text-center text-info">Izin</th>
-                    <th class="text-center text-warning">Sakit</th>
-                    <th class="text-center text-danger">Alfa</th>
-                    <th style="width: 20%">Persentase</th>
-                </tr>
-            </thead>
-            <tbody>
-                @php $rekapList = $rekapGenerus ?? $rekapSantri; @endphp
-                @forelse($rekapList as $index => $row)
-                @php $anak = $row->generus ?? $row->santri; @endphp
-                <tr>
-                    <td>{{ $index + 1 }}</td>
-                    <td><strong>{{ $anak->nama_lengkap }}</strong></td>
-                    <td><span class="badge bg-label-secondary">{{ $anak->tingkatKelas->nama }}</span></td>
-                    <td class="text-center fw-bold">{{ $row->hadir }}</td>
-                    <td class="text-center">{{ $row->izin }}</td>
-                    <td class="text-center">{{ $row->sakit }}</td>
-                    <td class="text-center">{{ $row->alfa }}</td>
-                    <td>
-                        <div class="d-flex align-items-center">
-                            <div class="progress w-100 me-3" style="height: 8px;">
-                                <div class="progress-bar {{ $row->persentase >= 75 ? 'bg-success' : ($row->persentase >= 50 ? 'bg-warning' : 'bg-danger') }}"
-                                     style="width: {{ $row->persentase }}%;"></div>
-                            </div>
-                            <span class="fw-bold">{{ $row->persentase }}%</span>
-                        </div>
-                    </td>
-                </tr>
-                @empty
-                <tr>
-                    <td colspan="8" class="text-center py-4 text-muted">Belum ada data anggota generus di paket kelas ini.</td>
-                </tr>
-                @endforelse
-            </tbody>
-        </table>
-    </div>
-
-    <!-- Tampilan Mobile (Kartu Generus) -->
-    <div class="d-block d-md-none p-3 pt-2">
-        @forelse($rekapList as $index => $row)
-            @php $anak = $row->generus ?? $row->santri; @endphp
-            <div class="mobile-item-card shadow-sm mb-3">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                    <div>
-                        <strong class="text-dark d-block">{{ $anak->nama_lengkap }}</strong>
-                        <small class="text-muted">{{ $anak->tingkatKelas->nama }}</small>
-                    </div>
-                    <strong class="{{ $row->persentase >= 75 ? 'text-success' : ($row->persentase >= 50 ? 'text-warning' : 'text-danger') }}">
-                        {{ $row->persentase }}%
-                    </strong>
-                </div>
-
-                <div class="p-2 bg-light rounded small">
-                    <div class="progress mb-2" style="height: 6px;">
-                        <div class="progress-bar {{ $row->persentase >= 75 ? 'bg-success' : ($row->persentase >= 50 ? 'bg-warning' : 'bg-danger') }}"
-                             style="width: {{ $row->persentase }}%;"></div>
-                    </div>
-                    <div class="d-flex justify-content-between text-center pt-1 border-top">
-                        <span class="text-success fw-bold">{{ $row->hadir }} Hadir</span>
-                        <span class="text-info">{{ $row->izin }} Izin</span>
-                        <span class="text-warning text-dark">{{ $row->sakit }} Sakit</span>
-                        <span class="text-danger">{{ $row->alfa }} Alfa</span>
-                    </div>
-                </div>
-            </div>
-        @empty
-            <div class="text-center py-4 text-muted">
-                <i class="bx bx-user-x fs-2 mb-2 d-block"></i>
-                Belum ada data anggota generus di paket kelas ini.
-            </div>
-        @endforelse
-    </div>
-</div>
-
 <!-- Riwayat Sesi Pertemuan -->
 <div class="card">
     <div class="card-header d-flex flex-wrap justify-content-between align-items-center gap-2 border-bottom">
@@ -153,7 +64,7 @@
                     <th>Hadir</th>
                     <th>Izin/Sakit</th>
                     <th>Alfa</th>
-                    <th class="text-center" style="width: 10%">Aksi</th>
+                    <th class="text-center" style="width: 12%">Aksi</th>
                 </tr>
             </thead>
             <tbody>
@@ -178,9 +89,18 @@
                     <td><span class="badge bg-label-warning">{{ $sesi->details->filter(fn($d) => in_array(strtoupper(trim($d->status)), ['IZIN', 'SAKIT']))->count() }} Generus</span></td>
                     <td><span class="badge bg-label-danger">{{ $sesi->details->filter(fn($d) => strtoupper(trim($d->status)) === 'ALFA')->count() }} Generus</span></td>
                     <td class="text-center">
-                        <a href="{{ route('guru.presensi.create', $paketKelas->id) }}?tanggal={{ \Carbon\Carbon::parse($sesi->tanggal)->format('Y-m-d') }}" class="btn btn-sm btn-icon btn-outline-warning" title="Ubah / Lihat Presensi Sesi Ini">
-                            <i class="bx bx-edit-alt fs-5"></i>
-                        </a>
+                        <div class="d-inline-flex align-items-center gap-1">
+                            <a href="{{ route('guru.presensi.create', $paketKelas->id) }}?tanggal={{ \Carbon\Carbon::parse($sesi->tanggal)->format('Y-m-d') }}" class="btn btn-sm btn-icon btn-outline-warning" title="Ubah / Lihat Presensi Sesi Ini">
+                                <i class="bx bx-edit-alt fs-5"></i>
+                            </a>
+                            @if($sesi->canBeDeletedBy(auth()->user()))
+                                @include('guru.presensi.partials.delete-form', [
+                                    'kehadiran' => $sesi,
+                                    'redirectTo' => 'rekap',
+                                    'iconOnly' => true,
+                                ])
+                            @endif
+                        </div>
                     </td>
                 </tr>
                 @empty
@@ -222,10 +142,20 @@
                     <span class="text-danger">{{ $sesi->details->filter(fn($d) => strtoupper(trim($d->status)) === 'ALFA')->count() }} Alfa</span>
                 </div>
 
-                <a href="{{ route('guru.presensi.create', $paketKelas->id) }}?tanggal={{ \Carbon\Carbon::parse($sesi->tanggal)->format('Y-m-d') }}"
-                   class="btn btn-outline-warning btn-sm w-100 py-2 d-flex align-items-center justify-content-center fw-semibold">
-                    <i class="bx bx-edit-alt me-1 fs-5"></i> Ubah / Lihat Presensi Sesi Ini
-                </a>
+                <div class="d-flex align-items-stretch gap-2">
+                    <a href="{{ route('guru.presensi.create', $paketKelas->id) }}?tanggal={{ \Carbon\Carbon::parse($sesi->tanggal)->format('Y-m-d') }}"
+                       class="btn btn-outline-warning btn-sm flex-fill py-2 d-flex align-items-center justify-content-center fw-semibold">
+                        <i class="bx bx-edit-alt me-1 fs-5"></i> Ubah / Lihat
+                    </a>
+                    @if($sesi->canBeDeletedBy(auth()->user()))
+                        @include('guru.presensi.partials.delete-form', [
+                            'kehadiran' => $sesi,
+                            'redirectTo' => 'rekap',
+                            'btnClass' => 'btn btn-outline-danger btn-sm h-100 py-2 px-3 d-flex align-items-center justify-content-center fw-semibold',
+                            'label' => 'Hapus',
+                        ])
+                    @endif
+                </div>
             </div>
         @empty
             <div class="text-center py-4 text-muted">

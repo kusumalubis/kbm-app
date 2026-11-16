@@ -7,6 +7,7 @@ use App\Models\Generus;
 use App\Models\Kehadiran;
 use App\Models\KehadiranDetail;
 use App\Models\PaketKelas;
+use Carbon\Carbon;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 
@@ -40,7 +41,7 @@ class PresensiController extends Controller
     {
         $rawTanggal = $request->get('tanggal', date('Y-m-d'));
         try {
-            $tanggal = \Carbon\Carbon::parse($rawTanggal)->format('Y-m-d');
+            $tanggal = Carbon::parse($rawTanggal)->format('Y-m-d');
         } catch (\Exception $e) {
             $tanggal = date('Y-m-d');
         }
@@ -53,7 +54,7 @@ class PresensiController extends Controller
                   ->orWhere('tanggal', $tanggal)
                   ->orWhere('tanggal', 'like', $tanggal . '%');
             })
-            ->with(['details', 'guru'])
+            ->with(['details', 'guru', 'paketKelas'])
             ->first();
 
         // Ambil generus anggota Paket Kelas (campuran jenjang/tingkat_kelas)
@@ -174,7 +175,7 @@ class PresensiController extends Controller
 
         // 3. Ambil riwayat pertemuan dengan paginasi sesuai per_page pilihan
         $riwayatPertemuan = Kehadiran::where('paket_kelas_id', $paketKelas->id)
-            ->with(['details', 'guru'])
+            ->with(['details', 'guru', 'paketKelas'])
             ->orderBy('tanggal', 'desc')
             ->orderBy('id', 'desc')
             ->paginate($perPage)
@@ -219,5 +220,39 @@ class PresensiController extends Controller
             'rekapSantri',
             'perPage'
         ));
+    }
+
+    /**
+     * Hapus sesi presensi pada tanggal tertentu (beserta seluruh detail kehadiran generusnya).
+     */
+    public function destroy(Request $request, Kehadiran $kehadiran)
+    {
+        $kehadiran->loadMissing('paketKelas');
+
+        if (!$kehadiran->canBeDeletedBy(auth()->user())) {
+            abort(403, 'Anda tidak berhak menghapus sesi presensi ini.');
+        }
+
+        $paketKelasId = $kehadiran->paket_kelas_id;
+        $paketNama = $kehadiran->paketKelas?->nama ?? 'Paket Kelas';
+        $tanggalCarbon = Carbon::parse($kehadiran->tanggal);
+        $tanggalYmd = $tanggalCarbon->format('Y-m-d');
+        $tanggalLabel = $tanggalCarbon->translatedFormat('l, d F Y');
+
+        DB::transaction(function () use ($kehadiran) {
+            $kehadiran->details()->delete();
+            $kehadiran->delete();
+        });
+
+        $pesan = "Presensi {$paketNama} pada tanggal {$tanggalLabel} berhasil dihapus.";
+
+        return match ($request->input('redirect_to')) {
+            'form' => redirect()->route('guru.presensi.create', [
+                'paketKelas' => $paketKelasId,
+                'tanggal'    => $tanggalYmd,
+            ])->with('success', $pesan),
+            default => redirect()->route('guru.presensi.rekap', $paketKelasId)
+                ->with('success', $pesan),
+        };
     }
 }

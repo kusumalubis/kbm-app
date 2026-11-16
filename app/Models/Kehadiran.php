@@ -30,6 +30,23 @@ class Kehadiran extends Model
     }
 
     /**
+     * Cek apakah user berhak menghapus sesi presensi ini.
+     */
+    public function canBeDeletedBy(?User $user): bool
+    {
+        if (!$user) {
+            return false;
+        }
+
+        if ($user->hasAnyRole(['admin', 'pengurus'])) {
+            return true;
+        }
+
+        return (int) $this->guru_id === (int) $user->id
+            || (int) $this->paketKelas?->guru_id === (int) $user->id;
+    }
+
+    /**
      * Sesi diambil dari Paket Kelas terkait
      */
     public function getSesiAttribute()
