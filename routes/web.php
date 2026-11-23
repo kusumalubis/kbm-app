@@ -13,6 +13,7 @@ use App\Http\Controllers\Admin\SantriController;
 use App\Http\Controllers\Admin\MateriController as AdminMateriController;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\LaporanPresensiController;
+use App\Http\Controllers\LaporanPengurusController;
 use App\Http\Controllers\RoleSwitchController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\DashboardController;
@@ -116,6 +117,14 @@ Route::middleware('auth')->group(function () {
     Route::middleware('role:admin|pengurus|guru')->group(function () {
         Route::get('/laporan/presensi', [LaporanPresensiController::class, 'index'])->name('laporan.presensi.index');
         Route::get('/laporan/presensi/{paketKelas}', [LaporanPresensiController::class, 'detail'])->name('laporan.presensi.detail');
+    });
+
+    // --- LAPORAN PENGURUS ---
+    Route::middleware('role:admin|pengurus')->prefix('pengurus')->name('pengurus.')->group(function () {
+        Route::resource('laporan', LaporanPengurusController::class)->parameters(['laporan' => 'laporanPengurus']);
+        Route::get('/laporan/{laporanPengurus}/preview', [LaporanPengurusController::class, 'preview'])->name('laporan.preview');
+        Route::post('/laporan/program/{programKerja}/status', [LaporanPengurusController::class, 'updateProgramStatus'])->name('laporan.program.status');
+        Route::get('/laporan/dokumentasi/{dokumentasi}/gambar', [LaporanPengurusController::class, 'imageProxy'])->name('laporan.dokumentasi.gambar');
     });
 
 

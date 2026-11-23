@@ -107,6 +107,16 @@
             </a>
         </li>
 
+        <!-- Laporan Pengurus (Admin & Pengurus saja) -->
+        @if(in_array($activeRole, ['admin', 'pengurus']))
+        <li class="menu-item {{ request()->is('pengurus/laporan*') ? 'active' : '' }}">
+            <a href="{{ route('pengurus.laporan.index') }}" class="menu-link">
+                <i class="menu-icon tf-icons bx bx-clipboard"></i>
+                <div>Laporan Pengurus</div>
+            </a>
+        </li>
+        @endif
+
         <!-- Ceklis Kelulusan Materi (Khusus Guru & Admin) -->
         @if(in_array($activeRole, ['admin', 'guru']))
         <li class="menu-item {{ request()->is('guru/progres*') ? 'active' : '' }}">

@@ -216,6 +216,7 @@
         }
     </style>
     @stack('page-css')
+    @stack('styles')
 </head>
 
 <body>
@@ -256,5 +257,6 @@
     <script src="{{ asset('assets/vendor/js/menu.js') }}"></script>
     <script src="{{ asset('assets/js/main.js') }}"></script>
     @stack('page-js')
+    @stack('scripts')
 </body>
 </html>
