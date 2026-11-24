@@ -12,7 +12,7 @@
 <div class="card">
     <div class="card-header border-bottom">
         <h5 class="card-title mb-0">Ubah Materi Kurikulum Silabus</h5>
-        <small class="text-muted">Perbarui rincian target capaian silabus: <strong>{{ $materi->judul }}</strong></small>
+        <small class="text-muted">Perbarui rincian target materi: <strong>{{ $materi->judul }}</strong></small>
     </div>
     <div class="card-body pt-4">
         @if ($errors->any())

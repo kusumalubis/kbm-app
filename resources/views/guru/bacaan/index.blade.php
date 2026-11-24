@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Simakan Bacaan - Pilih Paket Kelas')
+@section('hide_global_alert', true)
 
 @section('content')
 <div class="row">
@@ -9,9 +10,9 @@
             <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
                 <div>
                     <h5 class="mb-0 fw-bold text-dark">
-                        <i class="bx bx-book-reader text-info me-2"></i>Jurnal Simakan Bacaan (Tilawaty & Al-Qur'an)
+                        <i class="bx bx-book-reader text-info me-2"></i>Jurnal Penyimakan (Tilawaty & Al-Qur'an)
                     </h5>
-                    <small class="text-muted">Pilih Paket Kelas untuk mencatat simakan bacaan generus dan memantau penderesan di rumah</small>
+                    <small class="text-muted">Pilih Paket Kelas untuk mencatat bacaan generus dan memantau penderesan di rumah</small>
                 </div>
             </div>
 

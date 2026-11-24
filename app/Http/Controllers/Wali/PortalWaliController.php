@@ -235,31 +235,38 @@ class PortalWaliController extends Controller
         if ($logBacaan->tipe_bacaan === 'TILAWATI') {
             $validated = $request->validate([
                 'halaman_dideres' => 'required|integer|min:1|max:44',
+                'pengulangan'     => 'required|integer|min:1|max:99',
                 'catatan_wali'    => 'nullable|string|max:500',
             ], [
                 'halaman_dideres.required' => 'Halaman yang dideres wajib diisi.',
                 'halaman_dideres.max'      => 'Halaman Tilawaty maksimal 44.',
+                'pengulangan.required'     => 'Jumlah pengulangan wajib diisi.',
+                'pengulangan.min'          => 'Jumlah pengulangan minimal 1 kali.',
             ]);
         } else {
             $validated = $request->validate([
                 'ayat_awal_dideres'  => 'required|integer|min:1',
                 'ayat_akhir_dideres' => 'required|integer|gte:ayat_awal_dideres',
+                'pengulangan'        => 'required|integer|min:1|max:99',
                 'catatan_wali'       => 'nullable|string|max:500',
             ], [
                 'ayat_awal_dideres.required'  => 'Ayat awal yang dideres wajib diisi.',
                 'ayat_akhir_dideres.required' => 'Ayat akhir yang dideres wajib diisi.',
                 'ayat_akhir_dideres.gte'      => 'Ayat akhir harus lebih besar atau sama dengan ayat awal.',
+                'pengulangan.required'        => 'Jumlah pengulangan wajib diisi.',
+                'pengulangan.min'             => 'Jumlah pengulangan minimal 1 kali.',
             ]);
         }
 
         Penderesan::updateOrCreate(
             ['log_bacaan_id' => $logBacaan->id],
             [
-                'wali_id'       => auth()->id(),
+                'wali_id'            => auth()->id(),
                 'tipe_bacaan'        => $logBacaan->tipe_bacaan,
                 'halaman_dideres'    => $validated['halaman_dideres'] ?? null,
                 'ayat_awal_dideres'  => $validated['ayat_awal_dideres'] ?? null,
                 'ayat_akhir_dideres' => $validated['ayat_akhir_dideres'] ?? null,
+                'pengulangan'        => $validated['pengulangan'] ?? 1,
                 'sudah_dideres'      => true,
                 'waktu_nderes'       => now(),
                 'catatan_wali'       => $validated['catatan_wali'] ?? null,

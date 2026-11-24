@@ -864,9 +864,6 @@
                         <p class="small text-muted mb-3">
                             Tambahkan link foto Google Drive atau upload foto melalui menu <strong>Edit Laporan</strong>.
                         </p>
-                        <a href="{{ route('pengurus.laporan.edit', $laporanPengurus) }}" class="btn btn-sm btn-outline-success">
-                            <i class="bx bx-plus me-1"></i> Tambah Foto di Edit Laporan
-                        </a>
                     </div>
                 @endif
             </div>

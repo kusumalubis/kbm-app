@@ -13,11 +13,6 @@
             <i class="bx bx-arrow-back me-1"></i> Kembali
         </a>
     @endif
-    <div>
-        <a href="{{ route('guru.bacaan.show', $generus->id) }}" class="btn btn-sm btn-primary">
-            <i class="bx bx-book-reader me-1"></i> Simakan Bacaan ({{ $generus->posisi_bacaan_aktif }})
-        </a>
-    </div>
 </div>
 
 <!-- Header Info Generus & Pemilih Riwayat Semester -->
@@ -33,11 +28,6 @@
                     </div>
                     <div>
                         <h4 class="card-title mb-1 text-primary fw-bold">{{ $generus->nama_lengkap }}</h4>
-                        <div class="text-muted small">
-                            NISN: <strong>{{ $generus->nisn ?? '-' }}</strong> &bull;
-                            Jenjang Aktif: <span class="badge bg-label-primary">{{ $generus->tingkatKelas->nama }}</span> &bull;
-                            Bacaan: <a href="{{ route('guru.bacaan.show', $generus->id) }}" class="badge bg-label-info text-decoration-none" title="Buka Simakan"><i class="bx bx-book-reader me-1"></i>{{ $generus->posisi_bacaan_aktif }}</a>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -87,6 +77,8 @@
                             <span class="badge bg-label-warning ms-1"><i class="bx bx-history me-1"></i>Riwayat Semester Sebelumnya</span>
                         @endif
                     </div>
+                </div>
+                <div>
                     <span class="fw-bold {{ $persentase >= 100 ? 'text-success' : 'text-primary' }}">
                         {{ $totalLulus }} dari {{ $totalMateri }} Materi Selesai ({{ $persentase }}%)
                     </span>

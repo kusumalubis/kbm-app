@@ -67,7 +67,7 @@ class DashboardController extends Controller
                 ->take(5)
                 ->get();
 
-            // Aktivitas Simakan Bacaan Terbaru
+            // Aktivitas Penyimakan Terbaru
             $data['simakanTerbaru'] = LogBacaan::with(['generus', 'guru', 'tilawaty', 'suratQuran'])
                 ->orderBy('tanggal', 'desc')
                 ->orderBy('id', 'desc')
@@ -103,7 +103,7 @@ class DashboardController extends Controller
             $data['presensiHariIniIds']      = $presensiHariIniIds;
             $data['kelasBelumPresensiCount'] = $myPaketKelas->whereNotIn('id', $presensiHariIniIds)->count();
 
-            // Simakan bacaan yang dicatat oleh guru ini
+            // Penyimakan bacaan yang dicatat oleh guru ini
             $data['myRecentBacaan'] = LogBacaan::where('guru_id', $user->id)
                 ->with(['generus', 'tilawaty', 'suratQuran'])
                 ->orderBy('tanggal', 'desc')

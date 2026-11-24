@@ -82,7 +82,9 @@ class MateriProgresController extends Controller
             return $santri;
         });
 
-        return view('guru.progres.kelas', compact('paketKelas', 'anggotaList'));
+        $allTingkatKelas = TingkatKelas::orderBy('urutan')->get();
+
+        return view('guru.progres.kelas', compact('paketKelas', 'anggotaList', 'allTingkatKelas'));
     }
 
     /**
@@ -143,6 +145,8 @@ class MateriProgresController extends Controller
             ];
         });
 
+        $allTingkatKelas = TingkatKelas::orderBy('urutan')->get();
+
         return view('guru.progres.show', compact(
             'generus',
             'tingkatKelasDipilih',
@@ -152,7 +156,8 @@ class MateriProgresController extends Controller
             'totalLulus',
             'persentase',
             'riwayatJenjang',
-            'fromPaket'
+            'fromPaket',
+            'allTingkatKelas'
         ));
     }
 
@@ -180,6 +185,47 @@ class MateriProgresController extends Controller
         );
 
         return back()->with('success', 'Status materi "' . $materi->judul . '" berhasil diperbarui!');
+    }
+
+    /**
+     * Ubah tingkat kelas generus oleh guru
+     */
+    public function updateTingkatKelas(Request $request, Generus $generus)
+    {
+        // Otorisasi: guru hanya dapat mengakses santri di paket kelas yang diampunya (kecuali admin/pengurus)
+        if (!auth()->user()->hasAnyRole(['admin', 'pengurus'])) {
+            $canAccess = $generus->paketKelas()->where('guru_id', auth()->id())->exists();
+            if (!$canAccess) {
+                abort(403, 'Anda tidak berhak mengubah data tingkat kelas santri ini.');
+            }
+        }
+
+        $validated = $request->validate([
+            'tingkat_kelas_id' => 'required|exists:tingkat_kelas,id',
+        ], [
+            'tingkat_kelas_id.required' => 'Tingkat kelas wajib dipilih.',
+            'tingkat_kelas_id.exists'   => 'Tingkat kelas yang dipilih tidak valid.',
+        ]);
+
+        $oldTingkat = $generus->tingkatKelas?->nama ?? 'Belum Ditentukan';
+        $generus->tingkat_kelas_id = $validated['tingkat_kelas_id'];
+
+        if (empty($generus->tingkat_kelas_awal_id)) {
+            $generus->tingkat_kelas_awal_id = $validated['tingkat_kelas_id'];
+        }
+
+        $generus->save();
+
+        $newTingkat = TingkatKelas::find($validated['tingkat_kelas_id'])?->nama ?? '-';
+
+        $message = "Tingkat kelas untuk {$generus->nama_lengkap} berhasil diubah dari \"{$oldTingkat}\" menjadi \"{$newTingkat}\".";
+
+        if ($request->filled('paket_kelas_id')) {
+            return redirect()->route('guru.progres.kelas', $request->paket_kelas_id)
+                ->with('success', $message);
+        }
+
+        return back()->with('success', $message);
     }
 }
 

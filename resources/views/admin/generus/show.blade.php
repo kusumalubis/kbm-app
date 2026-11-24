@@ -98,7 +98,7 @@
 
     <!-- Akademik, Paket Kelas, & Capaian Materi -->
     <div class="col-md-7 mb-4">
-        <!-- Card Capaian Silabus -->
+        <!-- Card Target Materi -->
         <div class="card mb-4">
             <div class="card-header d-flex flex-wrap justify-content-between align-items-center gap-2 border-bottom">
                 <div>

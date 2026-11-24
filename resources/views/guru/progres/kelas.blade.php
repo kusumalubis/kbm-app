@@ -49,7 +49,7 @@
             <h5 class="mb-0 fw-bold text-dark">
                 Daftar Santri / Generus ({{ $anggotaList->count() }} Anak)
             </h5>
-            <small class="text-muted">Pilih santri untuk memantau kelulusan silabus dan mencentang materi yang telah dikuasai</small>
+            <small class="text-muted">Pilih santri untuk memantau target dan mencentang materi yang telah dikuasai</small>
         </div>
         <form method="GET" action="{{ route('guru.progres.kelas', $paketKelas->id) }}" class="d-flex w-100 w-sm-auto">
             <input type="text" name="cari" class="form-control form-control-sm me-2" placeholder="Cari nama santri/NISN..." value="{{ request('cari') }}">
@@ -70,9 +70,9 @@
                     <th style="width: 50px;">No</th>
                     <th>Nama Santri</th>
                     <th>Jenjang / Tingkat Kelas</th>
-                    <th style="min-width: 220px;">Capaian Silabus Materi</th>
+                    <th style="min-width: 220px;">Target Materi</th>
                     <th>Simakan Terakhir</th>
-                    <th class="text-center" style="width: 170px;">Aksi</th>
+                    <th class="text-center" style="width: 260px;">Aksi</th>
                 </tr>
             </thead>
             <tbody class="table-border-bottom-0">
@@ -127,9 +127,22 @@
                         </span>
                     </td>
                     <td class="text-center">
-                        <a href="{{ route('guru.progres.show', $santri->id) }}?from_paket={{ $paketKelas->id }}" class="btn btn-sm btn-primary px-3 shadow-sm d-inline-flex align-items-center">
-                            <i class="bx bx-check-double me-1"></i> Ceklis Materi
-                        </a>
+                        <div class="d-inline-flex gap-1 align-items-center">
+                            <a href="{{ route('guru.progres.show', $santri->id) }}?from_paket={{ $paketKelas->id }}"
+                               class="btn btn-sm btn-primary px-3 shadow-sm d-inline-flex align-items-center"
+                               title="Buka Lembar Ceklis Materi">
+                                <i class="bx bx-check-double me-1"></i> Ceklis Materi
+                            </a>
+                            <button type="button"
+                                    class="btn btn-sm btn-outline-warning px-2 d-inline-flex align-items-center btn-ubah-tingkat"
+                                    data-id="{{ $santri->id }}"
+                                    data-nama="{{ $santri->nama_lengkap }}"
+                                    data-tingkat-id="{{ $santri->tingkat_kelas_id }}"
+                                    data-tingkat-nama="{{ $santri->tingkatKelas?->nama ?? 'Belum Ditentukan' }}"
+                                    title="Ubah Tingkat Kelas Anak">
+                                <i class="bx bx-edit-alt me-1"></i> Ubah Tingkat
+                            </button>
+                        </div>
                     </td>
                 </tr>
                 @empty
@@ -168,7 +181,7 @@
                     <!-- Progress Capaian Materi -->
                     <div class="p-2 rounded bg-lighter mb-3">
                         <div class="d-flex justify-content-between align-items-center mb-1 small">
-                            <span class="text-muted">Capaian Silabus:</span>
+                            <span class="text-muted">Target Materi:</span>
                             <strong>{{ $santri->lulus_materi }}/{{ $santri->total_materi }} Materi ({{ $santri->persen_materi }}%)</strong>
                         </div>
                         <div class="progress" style="height: 6px;">
@@ -179,10 +192,21 @@
                         </div>
                     </div>
 
-                    <a href="{{ route('guru.progres.show', $santri->id) }}?from_paket={{ $paketKelas->id }}" class="btn btn-primary w-100 py-2 d-flex align-items-center justify-content-center fw-semibold shadow-xs">
-                        <i class="bx bx-check-double me-1 fs-5"></i>
-                        Ceklis Materi Santri
-                    </a>
+                    <div class="d-flex gap-2">
+                        <a href="{{ route('guru.progres.show', $santri->id) }}?from_paket={{ $paketKelas->id }}" class="btn btn-primary flex-grow-1 py-2 d-flex align-items-center justify-content-center fw-semibold shadow-xs">
+                            <i class="bx bx-check-double me-1 fs-5"></i>
+                            Ceklis Materi
+                        </a>
+                        <button type="button"
+                                class="btn btn-outline-warning py-2 px-3 d-flex align-items-center justify-content-center fw-semibold btn-ubah-tingkat"
+                                data-id="{{ $santri->id }}"
+                                data-nama="{{ $santri->nama_lengkap }}"
+                                data-tingkat-id="{{ $santri->tingkat_kelas_id }}"
+                                data-tingkat-nama="{{ $santri->tingkatKelas?->nama ?? 'Belum Ditentukan' }}"
+                                title="Ubah Target Kelas Anak">
+                            <i class="bx bx-edit-alt me-1"></i> Ubah Target
+                        </button>
+                    </div>
                 </div>
             </div>
         @empty
@@ -192,6 +216,59 @@
                 <p class="small mb-0">Belum ada anggota santri dalam kelas ini.</p>
             </div>
         @endforelse
+    </div>
+</div>
+
+<!-- Modal Ubah Target Kelas Generus -->
+<div class="modal fade" id="modalUbahTingkat" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <form id="formUbahTingkat" method="POST" action="">
+                @csrf
+                @method('PATCH')
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">
+                        <i class="bx bx-layer me-2 text-warning"></i>Ubah Target Kelas
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3 p-3 rounded bg-light border">
+                        <div class="text-muted small">Nama Santri:</div>
+                        <div class="fw-bold text-dark fs-6" id="modalSantriNama">-</div>
+                        <div class="text-muted small mt-2">
+                            Tingkat Kelas Saat Ini: <span class="badge bg-label-primary fs-7" id="modalTingkatSaatIni">-</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="selectTingkatKelas" class="form-label fw-semibold">
+                            Pilih Tingkat Kelas Baru <span class="text-danger">*</span>
+                        </label>
+                        <select name="tingkat_kelas_id" id="selectTingkatKelas" class="form-select" required>
+                            <option value="">-- Pilih Tingkat Kelas --</option>
+                            @foreach($allTingkatKelas->groupBy('kategori') as $kategori => $daftarTingkat)
+                                <optgroup label="{{ str_replace('_', ' ', $kategori) }}">
+                                    @foreach($daftarTingkat as $tk)
+                                        <option value="{{ $tk->id }}">{{ $tk->nama }}</option>
+                                    @endforeach
+                                </optgroup>
+                            @endforeach
+                        </select>
+                        <div class="form-text small mt-2 text-muted">
+                            <i class="bx bx-info-circle me-1 text-primary"></i>
+                            Target silabus materi capaian santri akan otomatis menyesuaikan dengan tingkat kelas yang dipilih.
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Batal</button>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="bx bx-save me-1"></i> Simpan Perubahan
+                    </button>
+                </div>
+            </form>
+        </div>
     </div>
 </div>
 @endsection
@@ -222,6 +299,33 @@
                 }
             });
         }
+
+        // Modal Ubah Tingkat Kelas
+        const modalEl = document.getElementById('modalUbahTingkat');
+        const modal = modalEl ? new bootstrap.Modal(modalEl) : null;
+        const form = document.getElementById('formUbahTingkat');
+        const modalSantriNama = document.getElementById('modalSantriNama');
+        const modalTingkatSaatIni = document.getElementById('modalTingkatSaatIni');
+        const selectTingkatKelas = document.getElementById('selectTingkatKelas');
+
+        document.querySelectorAll('.btn-ubah-tingkat').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                const generusId = this.dataset.id;
+                const nama = this.dataset.nama;
+                const tingkatId = this.dataset.tingkatId;
+                const tingkatNama = this.dataset.tingkatNama;
+
+                if (modalSantriNama) modalSantriNama.textContent = nama;
+                if (modalTingkatSaatIni) modalTingkatSaatIni.textContent = tingkatNama;
+                if (selectTingkatKelas) selectTingkatKelas.value = tingkatId;
+
+                if (form) {
+                    form.action = `{{ url('/guru/progres/generus') }}/${generusId}/tingkat-kelas?paket_kelas_id={{ $paketKelas->id }}`;
+                }
+
+                if (modal) modal.show();
+            });
+        });
     });
 </script>
 @endpush
