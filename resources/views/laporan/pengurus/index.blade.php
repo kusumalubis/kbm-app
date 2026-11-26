@@ -12,7 +12,7 @@
             <p class="text-muted mb-0">Kelola laporan bulanan pengurus KBM Sarsel</p>
         </div>
         <a href="{{ route('pengurus.laporan.create') }}" class="btn btn-primary">
-            <i class="bx bx-plus me-1"></i> Buat Laporan Baru
+            <i class="bx bx-plus me-1"></i> Laporan Baru
         </a>
     </div>
 

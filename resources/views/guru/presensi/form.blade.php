@@ -80,33 +80,34 @@
                     | Total Generus: <strong>{{ ($generusList ?? $santriList)->count() }} Orang</strong>
                 </span>
             </div>
-            @if($kehadiranAda)
+            {{-- @if($kehadiranAda)
                 <span class="badge bg-label-warning py-2 px-3">
                     <i class="bx bx-check-circle me-1"></i> Presensi Sesi Ini Sudah Tersimpan
                 </span>
-            @endif
+            @endif --}}
         </div>
     </div>
 
     <div class="card-body pt-3">
-        @if($kehadiranAda)
-            <div class="alert alert-info d-flex align-items-center mb-3" role="alert">
-                <i class="bx bx-info-circle fs-4 me-2"></i>
-                <div>
-                    Presensi <strong>{{ \Carbon\Carbon::parse($tanggal)->translatedFormat('l, d F Y') }}</strong>
-                    telah dicatat oleh <strong>{{ $kehadiranAda->guru?->nama_gelar ?? $kehadiranAda->guru?->nama ?? 'Ustadz' }}</strong>
-                    Ubah dan klik simpan untuk memperbarui.
+        <div class="mb-3">
+            @if($kehadiranAda)
+                <div class="alert alert-info d-flex align-items-center mb-3" role="alert">
+                    <i class="bx bx-check-circle fs-4 me-2"></i>
+                    <div>
+                        Presensi <strong>{{ \Carbon\Carbon::parse($tanggal)->translatedFormat('l, d F Y') }}</strong>
+                        telah dicatat oleh <strong>{{ $kehadiranAda->guru?->nama_gelar ?? $kehadiranAda->guru?->nama ?? 'Ustadz' }}</strong>
+                        Ubah dan klik simpan untuk memperbarui.
+                    </div>
                 </div>
-            </div>
-        @else
-            <div class="alert alert-secondary d-flex align-items-center mb-3 py-2" role="alert">
-                <i class="bx bx-calendar-plus fs-5 me-2"></i>
-                <small>
-                    Belum ada presensi tercatat untuk tanggal <strong>{{ \Carbon\Carbon::parse($tanggal)->translatedFormat('l, d F Y') }}</strong>. Seluruh santri otomatis diset awal ke status <strong>Hadir</strong>.
-                </small>
-            </div>
-        @endif
-
+            @else
+                <div class="alert alert-secondary d-flex align-items-center mb-3 py-2" role="alert">
+                    <i class="bx bx-calendar-plus fs-5 me-2"></i>
+                    <small>
+                        Belum ada presensi tercatat untuk tanggal <strong>{{ \Carbon\Carbon::parse($tanggal)->translatedFormat('l, d F Y') }}</strong>. Seluruh santri otomatis diset awal ke status <strong>Hadir</strong>.
+                    </small>
+                </div>
+            @endif
+        </div>
         <form action="{{ route('guru.presensi.store', $paketKelas->id) }}" method="POST" id="formPresensi">
             @csrf
 
@@ -229,14 +230,14 @@
             <!-- Tombol Simpan Desktop -->
             <div class="d-none d-md-block text-end mb-4">
                 <button type="submit" class="btn btn-primary btn-lg px-4">
-                    <i class="bx bx-save me-1"></i> Simpan Presensi Sesi Ini
+                    <i class="bx bx-save me-1"></i> Simpan Presensi
                 </button>
             </div>
 
             <!-- Sticky Tombol Simpan Mobile -->
             <div class="d-block d-md-none sticky-mobile-bottom-bar">
                 <button type="submit" class="btn btn-primary w-100 py-2 fs-6 fw-bold">
-                    <i class="bx bx-save me-1"></i> Simpan Presensi Sesi Ini
+                    <i class="bx bx-save me-1"></i> Simpan Presensi
                 </button>
             </div>
         </form>

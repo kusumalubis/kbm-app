@@ -42,6 +42,7 @@ Route::middleware('auth')->group(function () {
     // Profil & Pengaturan Akun Saya (Ubah Data Diri & Password)
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::put('/profile', [ProfileController::class, 'update'])->name('profile.update');
+    Route::put('/profile/anak/{generus}', [ProfileController::class, 'updateAnak'])->name('profile.anak.update');
     Route::get('/profil', function () {
         return redirect()->route('profile.edit');
     });

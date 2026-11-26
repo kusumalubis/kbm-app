@@ -17,16 +17,18 @@ class PenderesanController extends Controller
     {
         $user = auth()->user();
 
-        // Ambil daftar anak dari wali murid ini (atau seluruh generus jika admin)
+        // Ambil daftar anak aktif dari wali murid ini (atau seluruh generus aktif jika admin)
         if ($user->hasRole('admin')) {
-            $anakList = Generus::with([
-                'tingkatKelas',
-                'latestLogBacaan.tilawaty',
-                'latestLogBacaan.suratQuran',
-                'latestLogBacaan.penderesan',
-            ])->orderBy('nama_lengkap')->get();
+            $anakList = Generus::where('is_active', true)
+                ->with([
+                    'tingkatKelas',
+                    'latestLogBacaan.tilawaty',
+                    'latestLogBacaan.suratQuran',
+                    'latestLogBacaan.penderesan',
+                ])->orderBy('nama_lengkap')->get();
         } else {
             $anakList = Generus::where('wali_id', $user->id)
+                ->where('is_active', true)
                 ->with([
                     'tingkatKelas',
                     'latestLogBacaan.tilawaty',

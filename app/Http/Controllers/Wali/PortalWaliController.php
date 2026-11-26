@@ -19,15 +19,18 @@ class PortalWaliController extends Controller
     {
         $user = auth()->user();
 
-        // Jika admin, tampilkan seluruh generus agar admin dapat memantau portal orang tua
+        // Jika admin, tampilkan seluruh generus aktif agar admin dapat memantau portal orang tua
         if ($user->hasRole('admin')) {
-            $anakList = Generus::with(['tingkatKelas.materi', 'progres', 'paketKelas'])
+            $anakList = Generus::where('is_active', true)
+                ->with(['tingkatKelas.materi', 'progres', 'paketKelas'])
                 ->orderBy('nama_lengkap')
                 ->get();
         } else {
-            // Ambil semua anak yang terhubung ke akun wali ini
+            // Ambil semua anak aktif yang terhubung ke akun wali ini
             $anakList = Generus::where('wali_id', $user->id)
+                ->where('is_active', true)
                 ->with(['tingkatKelas.materi', 'progres', 'paketKelas'])
+                ->orderBy('nama_lengkap')
                 ->get();
         }
 
@@ -79,9 +82,13 @@ class PortalWaliController extends Controller
     // Detail Monitoring Per Anak (Capaian Materi & Histori Absensi)
     public function detail(Request $request, Generus $generus)
     {
-        // Pastikan hanya bisa melihat anak sendiri (kecuali admin)
+        // Pastikan hanya bisa melihat anak sendiri (kecuali admin) dan generus masih aktif
         if (!auth()->user()->hasRole('admin') && $generus->wali_id !== auth()->id()) {
             abort(403, 'Anda tidak berhak mengakses data generus ini.');
+        }
+
+        if (!$generus->is_active && !auth()->user()->hasRole('admin')) {
+            abort(404, 'Data generus tidak aktif.');
         }
 
         $generus->load([

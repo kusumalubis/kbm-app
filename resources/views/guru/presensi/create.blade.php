@@ -153,14 +153,14 @@
             <!-- Tombol Simpan Desktop -->
             <div class="mt-4 d-none d-md-block">
                 <button type="submit" class="btn btn-primary btn-lg">
-                    <i class="bx bx-check me-1"></i> Simpan Presensi Pertemuan
+                    <i class="bx bx-check me-1"></i> Simpan Presensi
                 </button>
             </div>
 
             <!-- Sticky Bottom Action Bar di Mobile -->
             <div class="sticky-mobile-bottom-bar d-block d-md-none">
                 <button type="submit" class="btn btn-primary w-100 py-2 fs-6 fw-bold shadow">
-                    <i class="bx bx-check-circle me-1"></i> Simpan Presensi Sekarang
+                    <i class="bx bx-check-circle me-1"></i> Simpan Presensi
                 </button>
             </div>
             @endif

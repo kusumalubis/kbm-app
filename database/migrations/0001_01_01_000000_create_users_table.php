@@ -15,6 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('nama');
             $table->string('nama_panggilan')->nullable();
+            $table->string('username')->unique();
             $table->string('email')->unique();
             $table->enum('jenis_kelamin', ['L', 'P'])->default('L');
             $table->timestamp('email_verified_at')->nullable();
