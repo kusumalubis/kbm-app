@@ -73,6 +73,7 @@ class UserController extends Controller
         $validated = $request->validate([
             'nama'           => 'required|string|max:255',
             'nama_panggilan' => 'nullable|string|max:100',
+            'username'       => ['nullable', 'string', 'max:50', 'regex:/^[a-zA-Z0-9._-]+$/', 'unique:users,username'],
             'email'          => 'required|email|max:255|unique:users,email',
             'password'       => 'required|string|min:5',
             'jenis_kelamin'  => 'required|in:L,P',
@@ -80,6 +81,8 @@ class UserController extends Controller
             'roles.*'        => 'exists:roles,name',
         ], [
             'nama.required'     => 'Nama lengkap wajib diisi.',
+            'username.regex'    => 'Username hanya boleh berisi huruf, angka, titik (.), garis bawah (_), atau tanda hubung (-).',
+            'username.unique'   => 'Username ini sudah digunakan oleh pengguna lain.',
             'email.required'    => 'Alamat email wajib diisi.',
             'email.unique'      => 'Alamat email ini sudah terdaftar oleh pengguna lain.',
             'password.required' => 'Password wajib diisi minimal 5 karakter.',
@@ -90,6 +93,7 @@ class UserController extends Controller
         $user = User::create([
             'nama'           => trim($validated['nama']),
             'nama_panggilan' => !empty($validated['nama_panggilan']) ? trim($validated['nama_panggilan']) : null,
+            'username'       => !empty($validated['username']) ? strtolower(trim($validated['username'])) : null,
             'email'          => strtolower(trim($validated['email'])),
             'password'       => Hash::make($validated['password']),
             'jenis_kelamin'  => $validated['jenis_kelamin'],
@@ -109,21 +113,25 @@ class UserController extends Controller
         $validated = $request->validate([
             'nama'           => 'required|string|max:255',
             'nama_panggilan' => 'nullable|string|max:100',
+            'username'       => ['nullable', 'string', 'max:50', 'regex:/^[a-zA-Z0-9._-]+$/', 'unique:users,username,' . $user->id],
             'email'          => 'required|email|max:255|unique:users,email,' . $user->id,
             'password'       => 'nullable|string|min:5',
             'jenis_kelamin'  => 'required|in:L,P',
             'roles'          => 'required|array|min:1',
             'roles.*'        => 'exists:roles,name',
         ], [
-            'nama.required'  => 'Nama lengkap wajib diisi.',
-            'email.required' => 'Alamat email wajib diisi.',
-            'email.unique'   => 'Alamat email ini sudah digunakan oleh akun lain.',
-            'password.min'   => 'Password minimal 5 karakter.',
-            'roles.required' => 'Pilih minimal satu peran (role) untuk pengguna ini.',
+            'nama.required'   => 'Nama lengkap wajib diisi.',
+            'username.regex'  => 'Username hanya boleh berisi huruf, angka, titik (.), garis bawah (_), atau tanda hubung (-).',
+            'username.unique' => 'Username ini sudah digunakan oleh akun lain.',
+            'email.required'  => 'Alamat email wajib diisi.',
+            'email.unique'    => 'Alamat email ini sudah digunakan oleh akun lain.',
+            'password.min'    => 'Password minimal 5 karakter.',
+            'roles.required'  => 'Pilih minimal satu peran (role) untuk pengguna ini.',
         ]);
 
         $user->nama           = trim($validated['nama']);
         $user->nama_panggilan = !empty($validated['nama_panggilan']) ? trim($validated['nama_panggilan']) : null;
+        $user->username       = !empty($validated['username']) ? strtolower(trim($validated['username'])) : null;
         $user->email          = strtolower(trim($validated['email']));
         $user->jenis_kelamin  = $validated['jenis_kelamin'];
 

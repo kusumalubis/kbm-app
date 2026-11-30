@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Profil & Pengaturan Akun')
+@section('hide_global_alert', true)
 
 @section('content')
 <div class="row justify-content-center">

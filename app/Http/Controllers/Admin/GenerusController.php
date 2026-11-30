@@ -87,19 +87,27 @@ class GenerusController extends Controller
     {
         $validated = $request->validate([
             'nama_lengkap'          => 'required|string|max:255',
+            'nama_panggilan'        => 'nullable|string|max:100',
             'nisn'                  => 'nullable|string|max:50|unique:generus,nisn',
             'jenis_kelamin'         => 'required|in:L,P',
+            'tanggal_lahir'         => 'nullable|date|before_or_equal:today',
             'tingkat_kelas_id'      => 'required|exists:tingkat_kelas,id',
             'tingkat_kelas_awal_id' => 'nullable|exists:tingkat_kelas,id',
             'wali_id'               => 'nullable|exists:users,id',
             'is_active'             => 'nullable|boolean',
         ], [
-            'nama_lengkap.required'     => 'Nama lengkap generus wajib diisi.',
-            'nisn.unique'               => 'NISN ini sudah terdaftar untuk generus lain.',
-            'jenis_kelamin.required'    => 'Jenis kelamin wajib dipilih.',
-            'tingkat_kelas_id.required' => 'Jenjang tingkat kelas wajib dipilih.',
+            'nama_lengkap.required'         => 'Nama lengkap generus wajib diisi.',
+            'nama_panggilan.max'            => 'Nama panggilan maksimal 100 karakter.',
+            'nisn.unique'                   => 'NISN ini sudah terdaftar untuk generus lain.',
+            'jenis_kelamin.required'        => 'Jenis kelamin wajib dipilih.',
+            'tanggal_lahir.date'            => 'Format tanggal lahir tidak valid.',
+            'tanggal_lahir.before_or_equal' => 'Tanggal lahir tidak boleh melebihi hari ini.',
+            'tingkat_kelas_id.required'     => 'Jenjang tingkat kelas wajib dipilih.',
         ]);
 
+        $validated['nama_lengkap'] = trim($validated['nama_lengkap']);
+        $validated['nama_panggilan'] = !empty($validated['nama_panggilan']) ? trim($validated['nama_panggilan']) : null;
+        $validated['tanggal_lahir'] = $validated['tanggal_lahir'] ?? null;
         $validated['is_active'] = $request->boolean('is_active', true);
         if (empty($validated['tingkat_kelas_awal_id'])) {
             $validated['tingkat_kelas_awal_id'] = $validated['tingkat_kelas_id'];
@@ -187,19 +195,27 @@ class GenerusController extends Controller
     {
         $validated = $request->validate([
             'nama_lengkap'          => 'required|string|max:255',
+            'nama_panggilan'        => 'nullable|string|max:100',
             'nisn'                  => 'nullable|string|max:50|unique:generus,nisn,' . $generus->id,
             'jenis_kelamin'         => 'required|in:L,P',
+            'tanggal_lahir'         => 'nullable|date|before_or_equal:today',
             'tingkat_kelas_id'      => 'required|exists:tingkat_kelas,id',
             'tingkat_kelas_awal_id' => 'nullable|exists:tingkat_kelas,id',
             'wali_id'               => 'nullable|exists:users,id',
             'is_active'             => 'nullable|boolean',
         ], [
-            'nama_lengkap.required'     => 'Nama lengkap generus wajib diisi.',
-            'nisn.unique'               => 'NISN ini sudah terdaftar untuk generus lain.',
-            'jenis_kelamin.required'    => 'Jenis kelamin wajib dipilih.',
-            'tingkat_kelas_id.required' => 'Jenjang tingkat kelas wajib dipilih.',
+            'nama_lengkap.required'         => 'Nama lengkap generus wajib diisi.',
+            'nama_panggilan.max'            => 'Nama panggilan maksimal 100 karakter.',
+            'nisn.unique'                   => 'NISN ini sudah terdaftar untuk generus lain.',
+            'jenis_kelamin.required'        => 'Jenis kelamin wajib dipilih.',
+            'tanggal_lahir.date'            => 'Format tanggal lahir tidak valid.',
+            'tanggal_lahir.before_or_equal' => 'Tanggal lahir tidak boleh melebihi hari ini.',
+            'tingkat_kelas_id.required'     => 'Jenjang tingkat kelas wajib dipilih.',
         ]);
 
+        $validated['nama_lengkap'] = trim($validated['nama_lengkap']);
+        $validated['nama_panggilan'] = !empty($validated['nama_panggilan']) ? trim($validated['nama_panggilan']) : null;
+        $validated['tanggal_lahir'] = $validated['tanggal_lahir'] ?? null;
         $validated['is_active'] = $request->has('is_active') ? $request->boolean('is_active') : false;
         if (empty($validated['tingkat_kelas_awal_id'])) {
             $validated['tingkat_kelas_awal_id'] = $generus->tingkat_kelas_awal_id ?? $validated['tingkat_kelas_id'];
