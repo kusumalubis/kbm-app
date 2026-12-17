@@ -14,6 +14,7 @@ class User extends Authenticatable
     protected $fillable = [
         'nama',
         'nama_panggilan',
+        'username',
         'email',
         'jenis_kelamin',
         'password',
@@ -143,11 +144,19 @@ class User extends Authenticatable
     }
 
     /**
-     * Relasi ke Generus jika user berperan sebagai Wali Generus
+     * Relasi ke Generus jika user berperan sebagai Wali Generus (seluruh anak)
      */
     public function anak()
     {
         return $this->hasMany(Generus::class, 'wali_id');
+    }
+
+    /**
+     * Relasi ke Generus aktif jika user berperan sebagai Wali Generus
+     */
+    public function anakAktif()
+    {
+        return $this->hasMany(Generus::class, 'wali_id')->where('is_active', true);
     }
 
     /**

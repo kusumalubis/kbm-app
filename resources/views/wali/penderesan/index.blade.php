@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Jurnal Penderesan Bacaan di Rumah - KBM Sarsel')
+@section('hide_global_alert', true)
 
 @section('content')
 <!-- ========================================================================= -->
@@ -241,6 +242,9 @@
                                         <strong class="fs-6 text-success d-block mb-1">Alhamdulillah, penderesan ini sudah dikonfirmasi!</strong>
                                         <div class="small text-dark">
                                             <div>Materi Dideres: <strong>{{ $latestNderes->ringkasan_deres }}</strong></div>
+                                            @if($latestNderes->pengulangan)
+                                                <div>Pengulangan: <span class="badge bg-label-info fw-bold">{{ $latestNderes->pengulangan }}x diulang</span></div>
+                                            @endif
                                             <div>Waktu Konfirmasi: <strong>{{ \Carbon\Carbon::parse($latestNderes->waktu_nderes)->translatedFormat('d F Y, H:i') }} WIB</strong> ({{ \Carbon\Carbon::parse($latestNderes->waktu_nderes)->diffForHumans() }})</div>
                                             @if($latestNderes->catatan_wali)
                                                 <div class="mt-1 pt-1 border-top border-success border-opacity-25 fst-italic">
@@ -275,17 +279,21 @@
 
                                         @if($latestLogBacaan->tipe_bacaan === 'TILAWATI')
                                             @php
-                                                $defaultHalamanDideres = $latestNderes->halaman_dideres ?? (
-                                                    $latestLogBacaan->status_bacaan === 'LANJUT'
-                                                        ? min(44, ($latestLogBacaan->halaman_tilawaty ?? 1) + 1)
-                                                        : ($latestLogBacaan->halaman_tilawaty ?? 1)
-                                                );
+                                                $isLanjut = $latestLogBacaan->status_bacaan === 'LANJUT';
+                                                $halSimakan = (int) ($latestLogBacaan->halaman_tilawaty ?? 1);
+                                                $halBerikutnya = min(44, $halSimakan + 1);
+
+                                                if ($isSudahDideres && !empty($latestNderes->halaman_dideres)) {
+                                                    $defaultHalamanDideres = $latestNderes->halaman_dideres;
+                                                } else {
+                                                    $defaultHalamanDideres = $isLanjut ? $halBerikutnya : $halSimakan;
+                                                }
                                             @endphp
-                                            <!-- Form Khusus Tilawaty: Halaman -->
+                                            <!-- Form Khusus Tilawaty: Halaman & Pengulangan -->
                                             <div class="row g-3">
-                                                <div class="col-md-4 col-12">
+                                                <div class="col-md-3 col-6">
                                                     <label class="form-label fw-bold small text-dark">
-                                                        Halaman yang Dideres <span class="text-danger">*</span>
+                                                        Halaman Dideres <span class="text-danger">*</span>
                                                     </label>
                                                     <div class="input-group">
                                                         <span class="input-group-text bg-light text-muted">Hal.</span>
@@ -297,13 +305,35 @@
                                                                value="{{ old('halaman_dideres', $defaultHalamanDideres) }}"
                                                                required>
                                                     </div>
-                                                    @if($latestLogBacaan->status_bacaan === 'LANJUT' && !$latestNderes)
+                                                    @if($isLanjut && !$isSudahDideres)
                                                         <small class="text-success mt-1 d-block" style="font-size: 0.72rem;">
-                                                            <i class="bx bx-check me-1"></i>Otomatis ke halaman lanjutan (Hal. {{ $defaultHalamanDideres }}).
+                                                            <i class="bx bx-check me-1"></i>Status di KBM <strong>Lancar (Lanjut)</strong>: ke halaman berikutnya (Hal. {{ $defaultHalamanDideres }}).
+                                                        </small>
+                                                    @elseif(!$isLanjut && !$isSudahDideres)
+                                                        <small class="text-warning mt-1 d-block" style="font-size: 0.72rem;">
+                                                            <i class="bx bx-info-circle me-1"></i>Status di KBM <strong>Perlu Diulang</strong>: silakan dideres kembali halaman ini (Hal. {{ $defaultHalamanDideres }}).
                                                         </small>
                                                     @endif
                                                 </div>
-                                                <div class="col-md-8 col-12">
+                                                <div class="col-md-3 col-6">
+                                                    <label class="form-label fw-bold small text-dark">
+                                                        Pengulangan <span class="text-danger">*</span>
+                                                    </label>
+                                                    <div class="input-group">
+                                                        <input type="number"
+                                                               name="pengulangan"
+                                                               class="form-control form-control-lg fw-bold text-primary text-center"
+                                                               min="1"
+                                                               max="99"
+                                                               value="{{ old('pengulangan', $latestNderes->pengulangan ?? 1) }}"
+                                                               required>
+                                                        <span class="input-group-text bg-light text-muted">kali</span>
+                                                    </div>
+                                                    <small class="text-muted mt-1 d-block" style="font-size: 0.72rem;">
+                                                        Berapa kali mengulang halaman.
+                                                    </small>
+                                                </div>
+                                                <div class="col-md-6 col-12">
                                                     <label class="form-label fw-bold small text-dark">
                                                         Catatan Orang Tua (Opsional)
                                                     </label>
@@ -317,23 +347,21 @@
                                         @else
                                             @php
                                                 $isLanjut = $latestLogBacaan->status_bacaan === 'LANJUT';
-                                                $defaultAyatAwal = $latestNderes->ayat_awal_dideres ?? (
-                                                    ($isLanjut && $latestLogBacaan->ayat_akhir)
-                                                        ? ($latestLogBacaan->ayat_akhir + 1)
-                                                        : ($latestLogBacaan->ayat_awal ?? 1)
-                                                );
-                                                $rentangAyat = ($latestLogBacaan->ayat_akhir && $latestLogBacaan->ayat_awal)
-                                                    ? max(1, $latestLogBacaan->ayat_akhir - $latestLogBacaan->ayat_awal)
-                                                    : 9;
-                                                $defaultAyatAkhir = $latestNderes->ayat_akhir_dideres ?? (
-                                                    ($isLanjut && $latestLogBacaan->ayat_akhir)
-                                                        ? ($defaultAyatAwal + $rentangAyat)
-                                                        : ($latestLogBacaan->ayat_akhir ?? 10)
-                                                );
+                                                $ayatAwalSimakan = (int) ($latestLogBacaan->ayat_awal ?? 1);
+                                                $ayatAkhirSimakan = (int) ($latestLogBacaan->ayat_akhir ?? 10);
+                                                $rentangAyat = max(1, $ayatAkhirSimakan - $ayatAwalSimakan);
+
+                                                if ($isSudahDideres && !empty($latestNderes->ayat_awal_dideres)) {
+                                                    $defaultAyatAwal = $latestNderes->ayat_awal_dideres;
+                                                    $defaultAyatAkhir = $latestNderes->ayat_akhir_dideres ?? ($defaultAyatAwal + $rentangAyat);
+                                                } else {
+                                                    $defaultAyatAwal = $isLanjut ? ($ayatAkhirSimakan + 1) : $ayatAwalSimakan;
+                                                    $defaultAyatAkhir = $isLanjut ? ($defaultAyatAwal + $rentangAyat) : $ayatAkhirSimakan;
+                                                }
                                             @endphp
-                                            <!-- Form Khusus Al-Qur'an: Ayat Awal - Ayat Akhir -->
+                                            <!-- Form Khusus Al-Qur'an: Ayat Awal - Ayat Akhir & Pengulangan -->
                                             <div class="row g-3">
-                                                <div class="col-md-3 col-6">
+                                                <div class="col-md-3 col-4">
                                                     <label class="form-label fw-bold small text-dark">
                                                         Ayat Awal <span class="text-danger">*</span>
                                                     </label>
@@ -344,7 +372,7 @@
                                                            value="{{ old('ayat_awal_dideres', $defaultAyatAwal) }}"
                                                            required>
                                                 </div>
-                                                <div class="col-md-3 col-6">
+                                                <div class="col-md-3 col-4">
                                                     <label class="form-label fw-bold small text-dark">
                                                         Ayat Akhir <span class="text-danger">*</span>
                                                     </label>
@@ -355,7 +383,22 @@
                                                            value="{{ old('ayat_akhir_dideres', $defaultAyatAkhir) }}"
                                                            required>
                                                 </div>
-                                                <div class="col-md-6 col-12">
+                                                <div class="col-md-2 col-4">
+                                                    <label class="form-label fw-bold small text-dark">
+                                                        Pengulangan <span class="text-danger">*</span>
+                                                    </label>
+                                                    <div class="input-group">
+                                                        <input type="number"
+                                                               name="pengulangan"
+                                                               class="form-control form-control-lg fw-bold text-primary text-center"
+                                                               min="1"
+                                                               max="99"
+                                                               value="{{ old('pengulangan', $latestNderes->pengulangan ?? 1) }}"
+                                                               required>
+                                                        <span class="input-group-text bg-light text-muted px-2">x</span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4 col-12">
                                                     <label class="form-label fw-bold small text-dark">
                                                         Catatan Orang Tua (Opsional)
                                                     </label>
@@ -366,6 +409,15 @@
                                                            placeholder="Contoh: Dibaca tartil ba'da Maghrib, tajwid sudah rapi.">
                                                 </div>
                                             </div>
+                                            @if($isLanjut && !$isSudahDideres)
+                                                <small class="text-success mt-2 d-block" style="font-size: 0.72rem;">
+                                                    <i class="bx bx-check me-1"></i>Status di KBM <strong>Lancar (Lanjut)</strong>: melanjutkan ke ayat {{ $defaultAyatAwal }}–{{ $defaultAyatAkhir }}.
+                                                </small>
+                                            @elseif(!$isLanjut && !$isSudahDideres)
+                                                <small class="text-warning mt-2 d-block" style="font-size: 0.72rem;">
+                                                    <i class="bx bx-info-circle me-1"></i>Status di KBM <strong>Perlu Diulang</strong>: silakan dideres kembali ayat {{ $defaultAyatAwal }}–{{ $defaultAyatAkhir }}.
+                                                </small>
+                                            @endif
                                         @endif
 
                                         <div class="mt-3 pt-2 text-end">
@@ -383,7 +435,7 @@
                         <div class="card-body">
                             <i class="bx bx-book-reader fs-1 text-muted mb-2 d-block"></i>
                             <h6 class="fw-bold text-dark mb-1">Belum Ada Simakan dari Guru Hari Ini</h6>
-                            <p class="text-muted small mb-0">Tugas penderesan rumah akan otomatis muncul di sini setelah ustadz mengisi catatan simakan santri di KBM.</p>
+                            <p class="text-muted small mb-0">Tugas penderesan rumah akan muncul di sini setelah ustadz mengisi catatan simakan santri di KBM.</p>
                         </div>
                     </div>
                 @endif
@@ -471,9 +523,16 @@
                                         </td>
                                         <td>
                                             @if($deres && $deres->sudah_dideres)
-                                                <span class="badge bg-label-success mb-1">
-                                                    <i class="bx bx-check-double me-1"></i>Sudah Dideres
-                                                </span>
+                                                <div class="d-flex flex-wrap gap-1 align-items-center mb-1">
+                                                    <span class="badge bg-label-success">
+                                                        <i class="bx bx-check-double me-1"></i>Sudah Dideres
+                                                    </span>
+                                                    @if($deres->pengulangan)
+                                                        <span class="badge bg-label-info" style="font-size: 0.7rem;">
+                                                            {{ $deres->pengulangan }}x diulang
+                                                        </span>
+                                                    @endif
+                                                </div>
                                                 <small class="d-block text-muted" style="font-size: 0.75rem;">
                                                     {{ $deres->ringkasan_deres }}
                                                     @if($deres->catatan_wali)
@@ -534,7 +593,10 @@
                                     <div class="d-flex justify-content-between align-items-center p-2 rounded {{ $deres && $deres->sudah_dideres ? 'bg-label-success' : 'bg-label-warning' }}">
                                         <small class="fw-bold">
                                             <i class="bx {{ $deres && $deres->sudah_dideres ? 'bx-check-double text-success' : 'bx-time-five text-warning' }} me-1"></i>
-                                            {{ $deres && $deres->sudah_dideres ? 'Sudah Dideres di Rumah' : 'Belum Dikonfirmasi' }}
+                                            {{ $deres && $deres->sudah_dideres ? 'Sudah Dideres' : 'Belum Dikonfirmasi' }}
+                                            @if($deres && $deres->pengulangan)
+                                                <span class="badge bg-white text-success ms-1" style="font-size: 0.65rem;">{{ $deres->pengulangan }}x diulang</span>
+                                            @endif
                                         </small>
                                         @if($deres && $deres->sudah_dideres)
                                             <small class="text-muted">{{ $deres->ringkasan_deres }}</small>

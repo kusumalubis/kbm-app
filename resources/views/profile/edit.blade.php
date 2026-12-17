@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Profil & Pengaturan Akun')
+@section('hide_global_alert', true)
 
 @section('content')
 <div class="row justify-content-center">
@@ -43,9 +44,6 @@
                     <div class="flex-grow-1">
                         <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-sm-start gap-2 mb-1">
                             <h4 class="mb-0 fw-bold text-dark">{{ $user->namaGelar }}</h4>
-                            <span class="badge bg-primary text-uppercase" style="font-size: 0.72rem;">
-                                Peran: {{ $user->getActiveRoleLabel() }}
-                            </span>
                         </div>
                         <p class="text-muted mb-2 small">
                             <i class="bx bx-envelope me-1"></i> {{ $user->email }}
@@ -64,7 +62,7 @@
 
                             @if($user->anak && $user->anak->count() > 0)
                                 <span class="badge bg-label-success" style="font-size: 0.68rem;">
-                                    <i class="bx bx-home-heart me-1"></i> {{ $user->anak->count() }} Generus Asuhan
+                                    <i class="bx bx-home-heart me-1"></i> {{ $user->anak->count() }} Generus
                                 </span>
                             @endif
 
@@ -92,7 +90,6 @@
                             </div>
                             <div>
                                 <h5 class="mb-0 fw-bold text-dark">Data Diri & Identitas</h5>
-                                <small class="text-muted">Informasi identitas akun dan nama panggilan Anda</small>
                             </div>
                         </div>
 
@@ -136,6 +133,44 @@
                                 @enderror
                             </div>
 
+                            <!-- Alamat Email (Login) -->
+                            <div class="col-md-6 col-12">
+                                <label class="form-label fw-bold" for="email">
+                                    Alamat Email
+                                </label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light text-muted"><i class="bx bx-envelope"></i></span>
+                                    <input type="email"
+                                           id="email"
+                                           class="form-control bg-lighter"
+                                           value="{{ $user->email }}"
+                                           readonly
+                                           disabled>
+                                </div>
+                                <div class="form-text text-muted small mt-1">
+                                    Identitas email akun (tidak dapat diubah).
+                                </div>
+                            </div>
+
+                            <!-- Username (Tidak dapat diubah) -->
+                            <div class="col-md-6 col-12">
+                                <label class="form-label fw-bold" for="username">
+                                    Username
+                                </label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light text-muted"><i class="bx bx-at"></i></span>
+                                    <input type="text"
+                                           id="username"
+                                           class="form-control bg-lighter"
+                                           value="{{ $user->username ?? '-' }}"
+                                           readonly
+                                           disabled>
+                                </div>
+                                <div class="form-text text-muted small mt-1">
+                                    Username login akun (tidak dapat diubah).
+                                </div>
+                            </div>
+
                             <!-- Jenis Kelamin (Selector Modern Touch-Friendly) -->
                             <div class="col-md-6 col-12">
                                 <label class="form-label fw-bold d-block">
@@ -159,33 +194,7 @@
                                         </label>
                                     </div>
                                 </div>
-                                <div class="form-text text-muted small mt-1">
-                                    <i class="bx bx-info-circle me-1"></i> Menentukan sapaan otomatis sistem: <em>Ustadz/Bapak</em> atau <em>Ustadzah/Ibu</em>.
-                                </div>
                                 @error('jenis_kelamin')
-                                    <div class="text-danger small mt-1">{{ $message }}</div>
-                                @enderror
-                            </div>
-
-                            <!-- Alamat Email (Login) -->
-                            <div class="col-md-6 col-12">
-                                <label class="form-label fw-bold" for="email">
-                                    Alamat Email (Username Login) <span class="text-danger">*</span>
-                                </label>
-                                <div class="input-group">
-                                    <span class="input-group-text bg-light text-muted"><i class="bx bx-envelope"></i></span>
-                                    <input type="email"
-                                           id="email"
-                                           name="email"
-                                           class="form-control @error('email') is-invalid @enderror"
-                                           value="{{ old('email', $user->email) }}"
-                                           placeholder="contoh@sarsel.id"
-                                           required>
-                                </div>
-                                <div class="form-text text-muted small mt-1">
-                                    Digunakan sebagai identitas saat masuk ke sistem.
-                                </div>
-                                @error('email')
                                     <div class="text-danger small mt-1">{{ $message }}</div>
                                 @enderror
                             </div>
@@ -210,7 +219,7 @@
                         <div class="alert alert-secondary py-2 px-3 mb-3 d-flex align-items-center rounded border-0" style="background-color: #f8f9fa;">
                             <i class="bx bx-shield-quarter fs-5 me-2 text-warning flex-shrink-0"></i>
                             <span class="small text-muted">
-                                <strong>Catatan:</strong> Kosongkan kolom password di bawah ini jika Anda <strong>tidak ingin mengubah password</strong> saat ini.
+                                <strong>Catatan:</strong> Kosongkan jika Anda <strong>tidak ingin mengubah password</strong> saat ini.
                             </span>
                         </div>
 
@@ -256,7 +265,7 @@
                 </div>
 
                 <!-- Footer Aksi Tombol -->
-                <div class="card-footer bg-light border-top p-3 p-md-4 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+                <div class="card-footer bg-lighter border-top p-3 p-md-4 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
                     <a href="{{ route('dashboard') }}" class="btn btn-outline-secondary w-100 w-sm-auto order-2 order-sm-1 py-2 px-3">
                         <i class="bx bx-arrow-back me-1"></i> Kembali
                     </a>
@@ -275,18 +284,46 @@
                 <div class="card shadow-sm border-0 h-100">
                     <div class="card-header border-bottom py-2 px-3 bg-white">
                         <h6 class="card-title mb-0 fw-bold text-success d-flex align-items-center">
-                            <i class="bx bx-home-heart me-2 fs-5"></i> Putra / Putri Generus Asuhan ({{ $user->anak->count() }})
+                            <i class="bx bx-home-heart me-2 fs-5"></i> Putra / Putri Generus ({{ $user->anak->count() }})
                         </h6>
                     </div>
                     <div class="card-body p-0">
                         <div class="list-group list-group-flush">
                             @foreach($user->anak as $anak)
-                            <div class="list-group-item d-flex justify-content-between align-items-center px-3 py-2">
+                            <div class="list-group-item d-flex justify-content-between align-items-center gap-2 px-3 py-2">
                                 <div>
-                                    <strong class="text-dark d-block">{{ $anak->nama_lengkap }}</strong>
-                                    <small class="text-muted">{{ $anak->nisn ? 'NISN: ' . $anak->nisn : 'Generus Aktif' }}</small>
+                                    <strong class="text-dark d-block">
+                                        {{ $anak->nama_lengkap }}
+                                        @if($anak->nama_panggilan)
+                                            <span class="text-muted fw-normal">({{ $anak->nama_panggilan }})</span>
+                                        @endif
+                                    </strong>
+                                    <small class="text-muted">
+                                        {{ $anak->jenis_kelamin === 'L' ? 'Laki-laki' : 'Perempuan' }}
+                                        @if($anak->tanggal_lahir)
+                                            &bull; {{ \Carbon\Carbon::parse($anak->tanggal_lahir)->translatedFormat('d M Y') }}
+                                        @endif
+                                        @if($anak->nisn)
+                                            &bull; NISN: {{ $anak->nisn }}
+                                        @endif
+                                    </small>
                                 </div>
-                                <span class="badge bg-label-info">{{ $anak->tingkatKelas?->nama ?? 'Generus' }}</span>
+                                <div class="d-flex align-items-center gap-2 flex-shrink-0">
+                                    <span class="badge bg-label-info">{{ $anak->tingkatKelas?->nama ?? 'Generus' }}</span>
+                                    <button type="button"
+                                            class="btn btn-sm btn-outline-primary btn-edit-anak-profil"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#modalEditAnakProfil"
+                                            data-id="{{ $anak->id }}"
+                                            data-url="{{ route('profile.anak.update', $anak->id) }}"
+                                            data-nama-lengkap="{{ $anak->nama_lengkap }}"
+                                            data-nama-panggilan="{{ $anak->nama_panggilan }}"
+                                            data-jenis-kelamin="{{ $anak->jenis_kelamin }}"
+                                            data-tanggal-lahir="{{ $anak->tanggal_lahir ? \Carbon\Carbon::parse($anak->tanggal_lahir)->format('Y-m-d') : '' }}"
+                                            title="Ubah data generus">
+                                        <i class="bx bx-edit-alt me-1"></i> Ubah
+                                    </button>
+                                </div>
                             </div>
                             @endforeach
                         </div>
@@ -325,7 +362,115 @@
     </div>
 </div>
 
+<!-- Modal Ubah Data Generus -->
+<div class="modal fade" id="modalEditAnakProfil" tabindex="-1" aria-labelledby="modalEditAnakProfilLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <form id="formEditAnakProfil"
+                  action="{{ old('generus_id') ? route('profile.anak.update', old('generus_id')) : '' }}"
+                  method="POST">
+                @csrf
+                @method('PUT')
+                <input type="hidden" name="generus_id" id="profil_generus_id" value="{{ old('generus_id') }}">
+
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="modalEditAnakProfilLabel">
+                        <i class="bx bx-edit-alt me-1 text-primary"></i> Ubah Data Generus
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body">
+                    @if($errors->editAnak->any())
+                        <div class="alert alert-danger alert-dismissible" role="alert">
+                            <ul class="mb-0 ps-3">
+                                @foreach($errors->editAnak->all() as $error)
+                                    <li>{{ $error }}</li>
+                                @endforeach
+                            </ul>
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button>
+                        </div>
+                    @endif
+
+                    <div class="mb-3">
+                        <label for="profil_anak_nama_lengkap" class="form-label fw-bold">Nama Lengkap <span class="text-danger">*</span></label>
+                        <input type="text"
+                               class="form-control @if($errors->editAnak->has('nama_lengkap')) is-invalid @endif"
+                               id="profil_anak_nama_lengkap"
+                               name="nama_lengkap"
+                               value="{{ old('nama_lengkap') }}"
+                               required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="profil_anak_nama_panggilan" class="form-label fw-bold">Nama Panggilan</label>
+                        <input type="text"
+                               class="form-control @if($errors->editAnak->has('nama_panggilan')) is-invalid @endif"
+                               id="profil_anak_nama_panggilan"
+                               name="nama_panggilan"
+                               value="{{ old('nama_panggilan') }}"
+                               placeholder="Opsional">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="profil_anak_jenis_kelamin" class="form-label fw-bold">Jenis Kelamin <span class="text-danger">*</span></label>
+                        <select class="form-select @if($errors->editAnak->has('jenis_kelamin')) is-invalid @endif"
+                                id="profil_anak_jenis_kelamin"
+                                name="jenis_kelamin"
+                                required>
+                            <option value="L" {{ old('jenis_kelamin') === 'L' ? 'selected' : '' }}>Laki-laki</option>
+                            <option value="P" {{ old('jenis_kelamin') === 'P' ? 'selected' : '' }}>Perempuan</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-0">
+                        <label for="profil_anak_tanggal_lahir" class="form-label fw-bold">Tanggal Lahir</label>
+                        <input type="date"
+                               class="form-control @if($errors->editAnak->has('tanggal_lahir')) is-invalid @endif"
+                               id="profil_anak_tanggal_lahir"
+                               name="tanggal_lahir"
+                               max="{{ date('Y-m-d') }}"
+                               value="{{ old('tanggal_lahir') }}">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Batal</button>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="bx bx-save me-1"></i> Simpan Perubahan
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
 <script>
+document.addEventListener('DOMContentLoaded', function () {
+    const form = document.getElementById('formEditAnakProfil');
+    const idInput = document.getElementById('profil_generus_id');
+    const namaLengkapInput = document.getElementById('profil_anak_nama_lengkap');
+    const namaPanggilanInput = document.getElementById('profil_anak_nama_panggilan');
+    const jenisKelaminInput = document.getElementById('profil_anak_jenis_kelamin');
+    const tanggalLahirInput = document.getElementById('profil_anak_tanggal_lahir');
+
+    document.querySelectorAll('.btn-edit-anak-profil').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            form.action = btn.dataset.url || '';
+            idInput.value = btn.dataset.id || '';
+            namaLengkapInput.value = btn.dataset.namaLengkap || '';
+            namaPanggilanInput.value = btn.dataset.namaPanggilan || '';
+            jenisKelaminInput.value = btn.dataset.jenisKelamin || 'L';
+            tanggalLahirInput.value = btn.dataset.tanggalLahir || '';
+        });
+    });
+
+    @if($errors->editAnak->any() && old('generus_id'))
+        const modalEl = document.getElementById('modalEditAnakProfil');
+        if (modalEl) {
+            new bootstrap.Modal(modalEl).show();
+        }
+    @endif
+});
+
 function togglePasswordVisibility(inputId, btn) {
     const input = document.getElementById(inputId);
     const icon = btn.querySelector('i');

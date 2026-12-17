@@ -20,6 +20,27 @@
     <link rel="stylesheet" href="{{ asset('assets/css/demo.css') }}" />
     <link rel="stylesheet" href="{{ asset('assets/css/theme-teal.css?v=2.3') }}" />
     <link rel="stylesheet" href="{{ asset('assets/vendor/css/pages/page-auth.css') }}" />
+
+    <style>
+        body {
+            min-height: 100vh;
+            background-color: #f4f7f6;
+            background-image:
+                radial-gradient(at 15% 15%, rgba(13, 148, 136, 0.13) 0px, transparent 50%),
+                radial-gradient(at 85% 20%, rgba(217, 119, 6, 0.09) 0px, transparent 45%),
+                radial-gradient(at 75% 85%, rgba(13, 148, 136, 0.10) 0px, transparent 50%),
+                linear-gradient(135deg, #f0fdfa 0%, #f8fafc 55%, #fffbeb 100%);
+            background-attachment: fixed;
+        }
+
+        .authentication-inner .card {
+            border: 1px solid rgba(13, 148, 136, 0.14);
+            border-radius: 1rem;
+            box-shadow: 0 14px 36px rgba(13, 148, 136, 0.09), 0 4px 12px rgba(15, 23, 42, 0.04);
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(8px);
+        }
+    </style>
 </head>
 
 <body>
@@ -67,8 +88,8 @@
                         <form id="formAuthentication" class="mb-3" action="{{ route('login') }}" method="POST">
                             @csrf
                             <div class="mb-3">
-                                <label for="email" class="form-label">Email</label>
-                                <input type="email" class="form-control @error('email') is-invalid @enderror" id="email" name="email" value="{{ old('email') }}" placeholder="Masukkan email Anda" autofocus required />
+                                <label for="email" class="form-label">Username</label>
+                                <input type="email" class="form-control @error('email') is-invalid @enderror" id="email" name="email" value="{{ old('email') }}" placeholder="Masukkan username Anda" autofocus required />
                             </div>
 
                             <div class="mb-3 form-password-toggle">

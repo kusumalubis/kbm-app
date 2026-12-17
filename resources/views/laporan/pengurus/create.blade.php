@@ -9,7 +9,7 @@
             <i class="bx bx-arrow-back"></i>
         </a>
         <div>
-            <h4 class="fw-bold mb-0"><i class="bx bx-plus-circle me-2 text-primary"></i>Buat Laporan Baru</h4>
+            <h4 class="fw-bold mb-0"><i class="bx bx-plus-circle me-2 text-primary"></i> Laporan Baru</h4>
             <p class="text-muted mb-0 small">Buat laporan bulanan pengurus KBM Sarsel</p>
         </div>
     </div>

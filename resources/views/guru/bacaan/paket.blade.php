@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Log Bacaan - ' . $paketKelas->nama)
+@section('hide_global_alert', true)
 
 @section('content')
 <!-- Tombol Navigasi -->

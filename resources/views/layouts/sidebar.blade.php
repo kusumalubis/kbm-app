@@ -130,7 +130,7 @@
         <li class="menu-item {{ request()->is('guru/bacaan*') ? 'active' : '' }}">
             <a href="{{ route('guru.bacaan.index') }}" class="menu-link">
                 <i class="menu-icon tf-icons bx bx-book-reader"></i>
-                <div>Simakan Bacaan</div>
+                <div>Penyimakan Bacaan</div>
             </a>
         </li>
 

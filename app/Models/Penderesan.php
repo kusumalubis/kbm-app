@@ -13,6 +13,7 @@ class Penderesan extends Model
     protected $casts = [
         'waktu_nderes' => 'datetime',
         'sudah_dideres' => 'boolean',
+        'pengulangan' => 'integer',
     ];
 
     public function logBacaan(): BelongsTo
@@ -27,17 +28,19 @@ class Penderesan extends Model
 
     public function getRingkasanDeresAttribute(): string
     {
+        $ulang = $this->pengulangan ? " ({$this->pengulangan}x)" : "";
+
         if ($this->tipe_bacaan === 'QURAN') {
             if ($this->ayat_awal_dideres && $this->ayat_akhir_dideres) {
-                return "Ayat {$this->ayat_awal_dideres}-{$this->ayat_akhir_dideres}";
+                return "Ayat {$this->ayat_awal_dideres}-{$this->ayat_akhir_dideres}{$ulang}";
             }
-            return "Sesuai tugas KBM";
+            return "Sesuai tugas KBM{$ulang}";
         }
 
         if ($this->halaman_dideres) {
-            return "Halaman {$this->halaman_dideres}";
+            return "Halaman {$this->halaman_dideres}{$ulang}";
         }
 
-        return "Sesuai halaman KBM";
+        return "Sesuai halaman KBM{$ulang}";
     }
 }

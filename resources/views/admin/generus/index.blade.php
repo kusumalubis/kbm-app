@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Manajemen Daftar Generus')
+@section('hide_global_alert', true)
 
 @section('content')
 @php

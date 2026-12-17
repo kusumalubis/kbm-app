@@ -31,7 +31,7 @@
             @csrf
             <div class="row g-3">
                 <!-- Nama Lengkap -->
-                <div class="col-md-6">
+                <div class="col-md-5">
                     <label class="form-label fw-bold">Nama Lengkap Generus <span class="text-danger">*</span></label>
                     <input type="text" name="nama_lengkap" class="form-control @error('nama_lengkap') is-invalid @enderror" value="{{ old('nama_lengkap') }}" placeholder="Contoh: Muhammad Zaid" required>
                     @error('nama_lengkap')
@@ -39,11 +39,28 @@
                     @enderror
                 </div>
 
+                <!-- Nama Panggilan -->
+                <div class="col-md-3">
+                    <label class="form-label fw-bold">Nama Panggilan</label>
+                    <input type="text" name="nama_panggilan" class="form-control @error('nama_panggilan') is-invalid @enderror" value="{{ old('nama_panggilan') }}" placeholder="Opsional">
+                    @error('nama_panggilan')
+                        <div class="invalid-feedback">{{ $message }}</div>
+                    @enderror
+                </div>
+
+                <!-- Tanggal Lahir -->
+                <div class="col-md-2">
+                    <label class="form-label fw-bold">Tanggal Lahir</label>
+                    <input type="date" name="tanggal_lahir" class="form-control @error('tanggal_lahir') is-invalid @enderror" max="{{ date('Y-m-d') }}" value="{{ old('tanggal_lahir') }}">
+                    @error('tanggal_lahir')
+                        <div class="invalid-feedback">{{ $message }}</div>
+                    @enderror
+                </div>
+
                 <!-- NISN -->
-                <div class="col-md-6">
-                    <label class="form-label fw-bold">NISN / Nomor Induk Generus</label>
-                    <input type="text" name="nisn" class="form-control @error('nisn') is-invalid @enderror" value="{{ old('nisn') }}" placeholder="Contoh: G001 (opsional)">
-                    <small class="text-muted">Dapat dikosongkan jika generus belum memiliki nomor induk resmi.</small>
+                <div class="col-md-2">
+                    <label class="form-label fw-bold">NISN / No. Induk</label>
+                    <input type="text" name="nisn" class="form-control @error('nisn') is-invalid @enderror" value="{{ old('nisn') }}" placeholder="Contoh: G001">
                     @error('nisn')
                         <div class="invalid-feedback">{{ $message }}</div>
                     @enderror

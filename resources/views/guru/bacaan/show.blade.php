@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Lembar Simakan Bacaan: ' . $generus->nama_lengkap)
+@section('title', 'Lembar Penyimakan: ' . $generus->nama_lengkap)
+@section('hide_global_alert', true)
 
 @section('content')
 @php
@@ -103,7 +104,7 @@
                     </li>
                 </ul>
 
-                <div class="tab-content p-0">
+                <div class="tab-content p-0 border-0 shadow-none bg-transparent">
                     <!-- ================= TAB 1: FORM TILAWATI ================= -->
                     <div class="tab-pane fade {{ $defaultTipe === 'TILAWATI' ? 'show active' : '' }}" id="tab-form-tilawaty" role="tabpanel">
                         <form action="{{ route('guru.bacaan.store', $generus->id) }}" method="POST">
@@ -168,7 +169,7 @@
 
                                 <div class="col-12 mt-4 text-end">
                                     <button type="submit" class="btn btn-primary w-100 w-sm-auto py-2 fs-6 fw-semibold">
-                                        <i class="bx bx-save me-1"></i> Simpan Simakan Tilawaty
+                                        <i class="bx bx-save me-1"></i> Simpan Penyimakan
                                     </button>
                                 </div>
                             </div>
@@ -248,8 +249,8 @@
                                 </div>
 
                                 <div class="col-12 mt-4 text-end">
-                                    <button type="submit" class="btn btn-success w-100 w-sm-auto py-2 fs-6 fw-semibold">
-                                        <i class="bx bx-save me-1"></i> Simpan Simakan Al-Qur'an
+                                    <button type="submit" class="btn btn-primary w-100 w-sm-auto py-2 fs-6 fw-semibold">
+                                        <i class="bx bx-save me-1"></i> Simpan Penyimakan
                                     </button>
                                 </div>
                             </div>
@@ -425,4 +426,14 @@
     </div>
 </div>
 @endsection
+
+@push('page-css')
+<style>
+    .card .tab-content {
+        border: none !important;
+        box-shadow: none !important;
+        background: transparent !important;
+    }
+</style>
+@endpush
 

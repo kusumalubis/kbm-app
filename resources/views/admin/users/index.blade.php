@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Manajemen Pengguna & Hak Akses')
+@section('hide_global_alert', true)
 
 @section('content')
 <div class="mb-4 d-flex flex-wrap justify-content-between align-items-center gap-2">
@@ -253,6 +254,9 @@
                     </td>
                     <td>
                         <span class="font-monospace text-secondary small">{{ $user->email }}</span>
+                        @if($user->username)
+                            <small class="text-muted d-block font-monospace">{{ $user->username }}</small>
+                        @endif
                     </td>
                     <td>
                         @if($user->jenis_kelamin == 'P')
@@ -463,9 +467,15 @@
                         </div>
                     </div>
 
-                    <div class="mb-3">
-                        <label class="form-label fw-bold">Alamat Email <span class="text-danger">*</span></label>
-                        <input type="email" name="email" class="form-control" placeholder="Contoh: dicky@sarsel.id" required>
+                    <div class="row g-2 mb-3">
+                        <div class="col-md-6 col-12">
+                            <label class="form-label fw-bold">Alamat Email <span class="text-danger">*</span></label>
+                            <input type="email" name="email" class="form-control" placeholder="Contoh: dicky@sarsel.id" required>
+                        </div>
+                        <div class="col-md-6 col-12">
+                            <label class="form-label fw-semibold">Username (Opsional)</label>
+                            <input type="text" name="username" class="form-control" placeholder="Contoh: dicky24">
+                        </div>
                     </div>
 
                     <div class="mb-3">
@@ -716,9 +726,15 @@
                         </div>
                     </div>
 
-                    <div class="mb-3">
-                        <label class="form-label fw-bold">Alamat Email <span class="text-danger">*</span></label>
-                        <input type="email" name="email" class="form-control" value="{{ $user->email }}" required>
+                    <div class="row g-2 mb-3">
+                        <div class="col-md-6 col-12">
+                            <label class="form-label fw-bold">Alamat Email <span class="text-danger">*</span></label>
+                            <input type="email" name="email" class="form-control" value="{{ $user->email }}" required>
+                        </div>
+                        <div class="col-md-6 col-12">
+                            <label class="form-label fw-semibold">Username</label>
+                            <input type="text" name="username" class="form-control" value="{{ $user->username }}" placeholder="Contoh: dicky24">
+                        </div>
                     </div>
 
                     <div class="mb-3">

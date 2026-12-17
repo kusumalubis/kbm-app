@@ -14,7 +14,7 @@ use Illuminate\Http\Request;
 class LogBacaanController extends Controller
 {
     /**
-     * Tampilkan daftar Paket Kelas untuk Simakan Bacaan (persis konsep /guru/presensi)
+     * Tampilkan daftar Paket Kelas untuk Penyimakan Bacaan (persis konsep /guru/presensi)
      */
     public function index(Request $request)
     {
@@ -75,7 +75,7 @@ class LogBacaanController extends Controller
     }
 
     /**
-     * Halaman lembar simakan bacaan generus (Form Tilawaty & Form Al-Qur'an terpisah).
+     * Halaman lembar penyimakan generus (Form Tilawaty & Form Al-Qur'an terpisah).
      */
     public function show(Generus $generus)
     {
@@ -185,25 +185,39 @@ class LogBacaanController extends Controller
 
         $log = LogBacaan::create($validated);
 
+        $isLanjut = ($validated['status_bacaan'] ?? '') === 'LANJUT';
+        $halamanDeresDraft = $isLanjut && $log->halaman_tilawaty
+            ? min(44, $log->halaman_tilawaty + 1)
+            : $log->halaman_tilawaty;
+
+        $ayatAwalDeresDraft = $log->ayat_awal;
+        $ayatAkhirDeresDraft = $log->ayat_akhir;
+        if ($isLanjut && $log->ayat_akhir) {
+            $rentang = max(1, $log->ayat_akhir - ($log->ayat_awal ?? 1));
+            $ayatAwalDeresDraft = $log->ayat_akhir + 1;
+            $ayatAkhirDeresDraft = $ayatAwalDeresDraft + $rentang;
+        }
+
         // Buat record draft penderesan rumah (menunggu konfirmasi orang tua)
         Penderesan::create([
             'log_bacaan_id'       => $log->id,
-            'wali_id'        => $generus->wali_id,
+            'wali_id'             => $generus->wali_id,
             'tipe_bacaan'         => $tipe,
-            'halaman_dideres'     => $log->halaman_tilawaty,
-            'ayat_awal_dideres'   => $log->ayat_awal,
-            'ayat_akhir_dideres'  => $log->ayat_akhir,
+            'halaman_dideres'     => $halamanDeresDraft,
+            'ayat_awal_dideres'   => $ayatAwalDeresDraft,
+            'ayat_akhir_dideres'  => $ayatAkhirDeresDraft,
+            'pengulangan'         => 1,
             'sudah_dideres'       => false,
             'catatan_wali'        => null,
         ]);
 
         if ($request->filled('from_paket')) {
             return redirect()->route('guru.presensi.bacaan', $request->from_paket)
-                ->with('success', "Log simakan bacaan {$generus->nama_lengkap} berhasil disimpan!");
+                ->with('success', "Log penyimakan bacaan {$generus->nama_lengkap} berhasil disimpan!");
         }
 
         return redirect()->route('guru.bacaan.show', $generus->id)
-            ->with('success', "Log simakan bacaan {$generus->nama_lengkap} berhasil disimpan!");
+            ->with('success', "Log penyimakan bacaan {$generus->nama_lengkap} berhasil disimpan!");
     }
 
     /**
@@ -213,7 +227,7 @@ class LogBacaanController extends Controller
     {
         // Pastikan hanya guru pembuat log, admin, atau pengurus yang berhak menghapus
         if (!auth()->user()->hasAnyRole(['admin', 'pengurus']) && $logBacaan->guru_id !== auth()->id()) {
-            abort(403, 'Anda hanya berhak menghapus catatan simakan yang Anda input sendiri.');
+            abort(403, 'Anda hanya berhak menghapus catatan penyimakan yang Anda input sendiri.');
         }
 
         $generusId = $logBacaan->generus_id;
