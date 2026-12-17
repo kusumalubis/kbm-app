@@ -89,7 +89,7 @@
                             @csrf
                             <div class="mb-3">
                                 <label for="email" class="form-label">Username</label>
-                                <input type="email" class="form-control @error('email') is-invalid @enderror" id="email" name="email" value="{{ old('email') }}" placeholder="Masukkan email Anda" autofocus required />
+                                <input type="email" class="form-control @error('email') is-invalid @enderror" id="email" name="email" value="{{ old('email') }}" placeholder="Masukkan username Anda" autofocus required />
                             </div>
 
                             <div class="mb-3 form-password-toggle">
