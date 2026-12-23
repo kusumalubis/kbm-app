@@ -20,7 +20,7 @@ class UserRoleSeeder extends Seeder
         // 2. Akun Admin
         $admin = User::firstOrCreate(
             ['email' => 'admin@sarsel.id'],
-            ['nama' => 'Administrator', 'username' => 'dicky92', 'jenis_kelamin' => 'L', 'password' => Hash::make('s@rsel2026')]
+            ['nama' => 'Administrator', 'username' => 'admin', 'jenis_kelamin' => 'L', 'password' => Hash::make('s@rsel2026')]
         );
         $admin->assignRole($roleAdmin);
 
@@ -87,35 +87,35 @@ class UserRoleSeeder extends Seeder
         $penguruses = [
                     [
                         'nama' => 'Falah Akmal Qizazi',
-                        'email' => 'falah60',
+                        'username' => 'falah60',
                         'email' => 'falah@sarsel.id',
                         'password' => Hash::make('srs2026'),
                         'jenis_kelamin' => 'L',
                     ],
                     [
-                        'username' => 'saeful59',
                         'nama' => 'Saeful',
+                        'username' => 'saeful59',
                         'email' => 'saeful@sarsel.id',
                         'password' => Hash::make('srs2026'),
                         'jenis_kelamin' => 'L',
                     ],
                     [
-                        'username' => 'sunarto37',
                         'nama' => 'Sunarto',
+                        'username' => 'sunarto37',
                         'email' => 'sunarto@sarsel.id',
                         'password' => Hash::make('srs2026'),
                         'jenis_kelamin' => 'L',
                     ],
                     [
-                        'username' => 'fauzi16',
                         'nama' => 'M Fauzi',
+                        'username' => 'fauzi16',
                         'email' => 'fauzi@sarsel.id',
                         'password' => Hash::make('srs2026'),
                         'jenis_kelamin' => 'L',
                     ],
                     [
-                        'username' => 'dicky92',
                         'nama' => 'Dicky Iqbal Lubis',
+                        'username' => 'dicky92',
                         'email' => 'dicky@sarsel.id',
                         'password' => Hash::make('s@rsel2026'),
                         'jenis_kelamin' => 'L',
